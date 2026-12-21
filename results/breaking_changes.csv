@@ -1,0 +1,362 @@
+﻿release_tag,commit_date,path,qualname,kind,detail,sha
+0.1,2010-04-08,flask.py,jsonified,removed,public API removed: jsonified(**values),3b36bef2e6165bb4dad73d17f23ee1879e99f497
+0.1,2010-04-10,flask.py,Flask.add_url_rule,required_param_added,rule,3d719f35f5c1ee4ce3dc01fb2167ef49c0180cf6
+0.1,2010-04-11,flask.py,Flask.test,renamed,flask.py::Flask.test -> flask.py::Flask.test_client,f2dc38cda61f76c64b97ab9f730accc986a4b188
+0.1,2010-04-11,flask.py,FlaskRequest.__init__,removed,"public API removed: __init__(self, environ)",03148dba6b26a2694da1d466584f50189c52e7b3
+0.1,2010-04-16,flask.py,Flask.request_init,removed,"public API removed: request_init(self, f)",fb2d2e446bdd806ea3de7b869c7371e2dae57a23
+0.1,2010-04-16,flask.py,Flask.request_shutdown,removed,"public API removed: request_shutdown(self, f)",fb2d2e446bdd806ea3de7b869c7371e2dae57a23
+0.2,2010-04-21,flask.py,Request.__init__,removed,"public API removed: __init__(self, environ)",3eacc1d06816b2544e0242665fe909b24b027b21
+0.2,2010-04-23,flask.py,Flask.match_request,removed,public API removed: match_request(self),444e6425312a16589130ff36f2830b6f97fbbd4f
+0.2,2010-04-23,flask.py,Module.__init__,param_removed,package_name,2f181e19496a1fe693d9b20260fe961bb406c53b
+0.2,2010-04-24,flask.py,Module.__init__,required_param_added,import_name,67f4b0f31538832f06b9351d15e30c85f449ac7e
+0.2,2010-04-24,flask.py,Flask.__init__,param_renamed,package_name -> import_name,67f4b0f31538832f06b9351d15e30c85f449ac7e
+0.3,2010-05-18,flask.py,Flask.__init__,param_removed,config,4d16486132c349cdc7d473ef3c238dfa3f9d5385
+0.3,2010-05-27,flask.py,Config.from_module,removed,"public API removed: from_module(self, module)",35fd6eb22c4dec893770dd5720a51608a06fb8cd
+0.5,2010-07-04,flask.py,Request.module,moved,flask.py::Request.module -> flask/wrappers.py::Request.module,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,url_for,moved,flask.py::url_for -> flask/helpers.py::url_for,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,get_template_attribute,moved,flask.py::get_template_attribute -> flask/helpers.py::get_template_attribute,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,flash,moved,flask.py::flash -> flask/helpers.py::flash,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,get_flashed_messages,moved,flask.py::get_flashed_messages -> flask/helpers.py::get_flashed_messages,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,jsonify,moved,flask.py::jsonify -> flask/helpers.py::jsonify,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,send_file,moved,flask.py::send_file -> flask/helpers.py::send_file,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,render_template,moved,flask.py::render_template -> flask/helpers.py::render_template,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,render_template_string,moved,flask.py::render_template_string -> flask/helpers.py::render_template_string,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Module.__init__,moved,flask.py::Module.__init__ -> flask/module.py::Module.__init__,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Module.route,moved,flask.py::Module.route -> flask/module.py::Module.route,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Module.add_url_rule,moved,flask.py::Module.add_url_rule -> flask/module.py::Module.add_url_rule,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Module.before_request,moved,flask.py::Module.before_request -> flask/module.py::Module.before_request,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Module.before_app_request,moved,flask.py::Module.before_app_request -> flask/module.py::Module.before_app_request,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Module.after_request,moved,flask.py::Module.after_request -> flask/module.py::Module.after_request,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Module.after_app_request,moved,flask.py::Module.after_app_request -> flask/module.py::Module.after_app_request,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Module.context_processor,moved,flask.py::Module.context_processor -> flask/module.py::Module.context_processor,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Module.app_context_processor,moved,flask.py::Module.app_context_processor -> flask/module.py::Module.app_context_processor,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Module.app_errorhandler,moved,flask.py::Module.app_errorhandler -> flask/module.py::Module.app_errorhandler,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,ConfigAttribute.__init__,moved,flask.py::ConfigAttribute.__init__ -> flask/conf.py::ConfigAttribute.__init__,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,ConfigAttribute.__get__,moved,flask.py::ConfigAttribute.__get__ -> flask/conf.py::ConfigAttribute.__get__,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,ConfigAttribute.__set__,moved,flask.py::ConfigAttribute.__set__ -> flask/conf.py::ConfigAttribute.__set__,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Config.__init__,moved,flask.py::Config.__init__ -> flask/conf.py::Config.__init__,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Config.from_envvar,moved,flask.py::Config.from_envvar -> flask/conf.py::Config.from_envvar,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Config.from_pyfile,moved,flask.py::Config.from_pyfile -> flask/conf.py::Config.from_pyfile,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Config.from_object,moved,flask.py::Config.from_object -> flask/conf.py::Config.from_object,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Config.__repr__,moved,flask.py::Config.__repr__ -> flask/conf.py::Config.__repr__,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Flask.logger,moved,flask.py::Flask.logger -> flask/app.py::Flask.logger,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Flask.update_template_context,moved,flask.py::Flask.update_template_context -> flask/app.py::Flask.update_template_context,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Flask.run,moved,flask.py::Flask.run -> flask/app.py::Flask.run,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Flask.test_client,moved,flask.py::Flask.test_client -> flask/app.py::Flask.test_client,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Flask.open_session,moved,flask.py::Flask.open_session -> flask/app.py::Flask.open_session,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Flask.save_session,moved,flask.py::Flask.save_session -> flask/app.py::Flask.save_session,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Flask.register_module,moved,flask.py::Flask.register_module -> flask/app.py::Flask.register_module,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Flask.add_url_rule,moved,flask.py::Flask.add_url_rule -> flask/app.py::Flask.add_url_rule,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Flask.route,moved,flask.py::Flask.route -> flask/app.py::Flask.route,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Flask.errorhandler,moved,flask.py::Flask.errorhandler -> flask/app.py::Flask.errorhandler,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Flask.template_filter,moved,flask.py::Flask.template_filter -> flask/app.py::Flask.template_filter,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Flask.before_request,moved,flask.py::Flask.before_request -> flask/app.py::Flask.before_request,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Flask.after_request,moved,flask.py::Flask.after_request -> flask/app.py::Flask.after_request,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Flask.context_processor,moved,flask.py::Flask.context_processor -> flask/app.py::Flask.context_processor,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Flask.handle_http_exception,moved,flask.py::Flask.handle_http_exception -> flask/app.py::Flask.handle_http_exception,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Flask.handle_exception,moved,flask.py::Flask.handle_exception -> flask/app.py::Flask.handle_exception,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Flask.dispatch_request,moved,flask.py::Flask.dispatch_request -> flask/app.py::Flask.dispatch_request,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Flask.make_response,moved,flask.py::Flask.make_response -> flask/app.py::Flask.make_response,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Flask.preprocess_request,moved,flask.py::Flask.preprocess_request -> flask/app.py::Flask.preprocess_request,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Flask.process_response,moved,flask.py::Flask.process_response -> flask/app.py::Flask.process_response,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Flask.wsgi_app,moved,flask.py::Flask.wsgi_app -> flask/app.py::Flask.wsgi_app,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Flask.request_context,moved,flask.py::Flask.request_context -> flask/app.py::Flask.request_context,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Flask.test_request_context,moved,flask.py::Flask.test_request_context -> flask/app.py::Flask.test_request_context,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Flask.__call__,moved,flask.py::Flask.__call__ -> flask/app.py::Flask.__call__,81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Request.json,removed,public API removed: json(self),81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Flask.__init__,removed,"public API removed: __init__(self, import_name)",81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Flask.create_jinja_environment,removed,public API removed: create_jinja_environment(self),81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Flask.create_jinja_loader,removed,public API removed: create_jinja_loader(self),81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask.py,Flask.init_jinja_globals,removed,public API removed: init_jinja_globals(self),81148db5b649c2db9b3ea1156d684ecdf6ab9938
+0.5,2010-07-04,flask/conf.py,ConfigAttribute.__init__,moved,flask/conf.py::ConfigAttribute.__init__ -> flask/config.py::ConfigAttribute.__init__,4f8ee8f12946b224e5003405be99aa4e454bdeee
+0.5,2010-07-04,flask/conf.py,ConfigAttribute.__get__,moved,flask/conf.py::ConfigAttribute.__get__ -> flask/config.py::ConfigAttribute.__get__,4f8ee8f12946b224e5003405be99aa4e454bdeee
+0.5,2010-07-04,flask/conf.py,ConfigAttribute.__set__,moved,flask/conf.py::ConfigAttribute.__set__ -> flask/config.py::ConfigAttribute.__set__,4f8ee8f12946b224e5003405be99aa4e454bdeee
+0.5,2010-07-04,flask/conf.py,Config.__init__,moved,flask/conf.py::Config.__init__ -> flask/config.py::Config.__init__,4f8ee8f12946b224e5003405be99aa4e454bdeee
+0.5,2010-07-04,flask/conf.py,Config.from_envvar,moved,flask/conf.py::Config.from_envvar -> flask/config.py::Config.from_envvar,4f8ee8f12946b224e5003405be99aa4e454bdeee
+0.5,2010-07-04,flask/conf.py,Config.from_pyfile,moved,flask/conf.py::Config.from_pyfile -> flask/config.py::Config.from_pyfile,4f8ee8f12946b224e5003405be99aa4e454bdeee
+0.5,2010-07-04,flask/conf.py,Config.from_object,moved,flask/conf.py::Config.from_object -> flask/config.py::Config.from_object,4f8ee8f12946b224e5003405be99aa4e454bdeee
+0.5,2010-07-04,flask/conf.py,Config.__repr__,moved,flask/conf.py::Config.__repr__ -> flask/config.py::Config.__repr__,4f8ee8f12946b224e5003405be99aa4e454bdeee
+0.5,2010-07-04,flask/helpers.py,get_pkg_resources,removed,public API removed: get_pkg_resources(),fedc06c2950a4c9930082a014d0f8da6ee0193be
+0.5,2010-07-04,flask/app.py,Flask.create_jinja_loader,removed,public API removed: create_jinja_loader(self),a38dcd5e2bed1bcf2c1fc319fa9c3bc35e360fe0
+0.5,2010-07-04,flask/helpers.py,render_template,removed,"public API removed: render_template(template_name, **context)",a3c9494f67a0e89d44f459dac9eb9d0bc9b9025b
+0.5,2010-07-04,flask/helpers.py,render_template_string,removed,"public API removed: render_template_string(source, **context)",a3c9494f67a0e89d44f459dac9eb9d0bc9b9025b
+0.7,2011-05-29,flask/blueprints.py,BlueprintSetupState.__init__,required_param_added,first_registration,f7e71b518f30923f494750e476f30d91c415723e
+0.7,2011-06-05,flask/app.py,Flask.errorhandler,param_renamed,code -> code_or_exception,f5ec9952decda8731a1f40ba788ba06d12c0229b
+0.7,2011-06-16,flask/app.py,Flask.create_jinja_loader,renamed,flask/app.py::Flask.create_jinja_loader -> flask/app.py::Flask.create_global_jinja_loader,abe1378caec759cc8c6fc0afeaad248677c4420f
+0.7,2011-06-16,flask/templating.py,Environment.join_path,removed,"public API removed: join_path(self, template, parent)",abe1378caec759cc8c6fc0afeaad248677c4420f
+0.8,2011-08-05,flask/debughelpers.py,make_enctype_error_multidict,renamed,flask/debughelpers.py::make_enctype_error_multidict -> flask/debughelpers.py::attach_enctype_error_multidict,ac99cd33a827f0694d718dae5f2699430263ed7e
+0.8,2011-08-10,flask/helpers.py,get_package_path,renamed,flask/helpers.py::get_package_path -> flask/helpers.py::get_root_path,c3844d11026f84400d5a088dd5c24c6a4a04dcd1
+0.8,2011-08-10,flask/helpers.py,get_root_path,param_renamed,name -> import_name,1d6f86bc87253c1dc1cf0c156f421214c38c3202
+0.9,2012-02-24,flask/templating.py,render_template,param_renamed,template_name -> template_name_or_list,0b3369355dadb39ac1ce9580d95004233031a287
+0.9,2012-04-24,flask/app.py,Flask.get_send_file_options,removed,"public API removed: get_send_file_options(self, filename)",26da6a5365e1fd229932f167a299128f30fae154
+0.9,2012-05-08,flask/app.py,Flask.handle_build_error,removed,"public API removed: handle_build_error(self, error, endpoint, **values)",2053d04db0f303430f5f6c5bc6e97b8bec46c399
+0.10,2012-10-07,flask/helpers.py,jsonify,removed,"public API removed: jsonify(*args, **kwargs)",b146d8277ab90cf6d43ea54113383076e4fd0318
+0.10,2013-05-23,flask/exceptions.py,JSONHTTPException.get_body,removed,"public API removed: get_body(self, environ)",4c27f7a8c4bbe6621681178be716e6270067a3ad
+0.10,2013-05-23,flask/exceptions.py,JSONHTTPException.get_headers,removed,"public API removed: get_headers(self, environ)",4c27f7a8c4bbe6621681178be716e6270067a3ad
+0.11,2014-04-28,flask/run.py,prepare_exec_for_file,moved,flask/run.py::prepare_exec_for_file -> flask/cli.py::prepare_exec_for_file,3bdb90f06b9d3167320180d4a5055dcd949bf72f
+0.11,2014-04-28,flask/run.py,locate_app,moved,flask/run.py::locate_app -> flask/cli.py::locate_app,3bdb90f06b9d3167320180d4a5055dcd949bf72f
+0.11,2014-04-28,flask/run.py,DispatchingApp.__init__,moved,flask/run.py::DispatchingApp.__init__ -> flask/cli.py::DispatchingApp.__init__,3bdb90f06b9d3167320180d4a5055dcd949bf72f
+0.11,2014-04-28,flask/run.py,DispatchingApp.__call__,moved,flask/run.py::DispatchingApp.__call__ -> flask/cli.py::DispatchingApp.__call__,3bdb90f06b9d3167320180d4a5055dcd949bf72f
+0.11,2014-04-28,flask/run.py,find_best_app,removed,public API removed: find_best_app(module),3bdb90f06b9d3167320180d4a5055dcd949bf72f
+0.11,2014-04-28,flask/run.py,run_application,removed,"public API removed: run_application(app_id, host='127.0.0.1', port=5000, debug=None, use_reloader=False, use_debugger=False, use_eager_loading=None, magic_app_id=True, **options)",3bdb90f06b9d3167320180d4a5055dcd949bf72f
+0.11,2014-04-28,flask/run.py,main,removed,public API removed: main(as_module=False),3bdb90f06b9d3167320180d4a5055dcd949bf72f
+0.11,2014-05-01,flask/cli.py,FlaskClickGroup.__init__,moved,flask/cli.py::FlaskClickGroup.__init__ -> flask/cli.py::FlaskGroup.__init__,e059bf311c6a75150275b434c53544f7528749bc
+0.11,2014-05-01,flask/cli.py,FlaskClickGroup.get_command,moved,flask/cli.py::FlaskClickGroup.get_command -> flask/cli.py::FlaskGroup.get_command,e059bf311c6a75150275b434c53544f7528749bc
+0.11,2014-05-01,flask/cli.py,FlaskClickGroup.list_commands,moved,flask/cli.py::FlaskClickGroup.list_commands -> flask/cli.py::FlaskGroup.list_commands,e059bf311c6a75150275b434c53544f7528749bc
+0.11,2014-05-01,flask/cli.py,FlaskClickGroup.invoke_subcommand,moved,flask/cli.py::FlaskClickGroup.invoke_subcommand -> flask/cli.py::FlaskGroup.invoke_subcommand,e059bf311c6a75150275b434c53544f7528749bc
+0.11,2014-05-07,flask/cli.py,DispatchingApp.__init__,param_renamed,app_id -> loader,4532e89efe9ef1161d4cdbd12687dac0c19c49b7
+0.11,2014-05-07,flask/cli.py,DispatchingApp.__init__,param_removed,debug,4532e89efe9ef1161d4cdbd12687dac0c19c49b7
+0.11,2014-05-07,flask/cli.py,ScriptInfo.__init__,param_renamed,load_callback -> create_app,81576c236a4dde33aeed13c84abed0ad2e796c2f
+0.11,2014-05-07,flask/cli.py,FlaskGroup.__init__,param_renamed,help -> add_default_options,81576c236a4dde33aeed13c84abed0ad2e796c2f
+0.11,2014-05-07,flask/cli.py,ScriptInfo.get_app_import_path,removed,public API removed: get_app_import_path(self),81576c236a4dde33aeed13c84abed0ad2e796c2f
+0.11,2014-05-07,flask/cli.py,ContextGroupMixin.get_command,removed,"public API removed: get_command(self, ctx, name)",81576c236a4dde33aeed13c84abed0ad2e796c2f
+0.11,2014-05-07,flask/cli.py,ContextGroupMixin.list_commands,removed,"public API removed: list_commands(self, ctx)",81576c236a4dde33aeed13c84abed0ad2e796c2f
+0.11,2014-05-07,flask/cli.py,ContextGroupMixin.invoke_subcommand,removed,"public API removed: invoke_subcommand(self, ctx, cmd, cmd_name, args)",81576c236a4dde33aeed13c84abed0ad2e796c2f
+0.11,2014-05-07,flask/cli.py,locate_app,param_removed,debug,3569fc24415f8bac7b269ec041bd1f6bc23038ce
+0.11,2014-05-07,flask/cli.py,FlaskGroup.__init__,param_removed,add_default_options,3569fc24415f8bac7b269ec041bd1f6bc23038ce
+0.11,2014-05-07,flask/cli.py,ScriptInfo.make_wsgi_app,removed,"public API removed: make_wsgi_app(self, use_eager_loading=False)",3569fc24415f8bac7b269ec041bd1f6bc23038ce
+0.11,2014-05-07,flask/cli.py,FlaskGroup.add_app_option,removed,public API removed: add_app_option(self),3569fc24415f8bac7b269ec041bd1f6bc23038ce
+0.11,2014-05-07,flask/cli.py,FlaskGroup.add_debug_option,removed,public API removed: add_debug_option(self),3569fc24415f8bac7b269ec041bd1f6bc23038ce
+0.11,2014-05-12,flask/cli.py,make_default_cli,removed,public API removed: make_default_cli(app),7321a480ea60ee212b06cd6698e1e3ab62b5e7f5
+0.11,2014-05-12,flask/cli.py,cli,removed,public API removed: cli(**params),7321a480ea60ee212b06cd6698e1e3ab62b5e7f5
+0.11,2014-08-12,flask/cli.py,set_debug_value,required_param_added,param,f6d25bbc4f95112e9f5f85096d12a61ed43b38b8
+0.11,2014-08-12,flask/cli.py,set_app_value,required_param_added,param,f6d25bbc4f95112e9f5f85096d12a61ed43b38b8
+0.11,2014-08-25,flask/cli.py,ScriptInfo.conditional_context,removed,"public API removed: conditional_context(self, with_context=True)",932f7d7cbb5a4e04fd0922c3272a6e32d408abe8
+0.11,2014-08-25,flask/cli.py,without_appcontext,removed,public API removed: without_appcontext(f),932f7d7cbb5a4e04fd0922c3272a6e32d408abe8
+0.11,2014-08-25,flask/cli.py,FlaskGroup.invoke_subcommand,removed,"public API removed: invoke_subcommand(self, ctx, cmd, cmd_name, args)",932f7d7cbb5a4e04fd0922c3272a6e32d408abe8
+0.11,2014-08-26,flask/cli.py,AppGroup.__init__,removed,"public API removed: __init__(self, app)",2f601248941c7a90ed62f2bd5adbb04c402e2d4e
+0.11,2014-08-27,flask/app.py,Flask.register_module,removed,"public API removed: register_module(self, module, **options)",817b72d484d353800d907b3580c899314bf7f3c6
+0.11,2014-08-27,flask/module.py,blueprint_is_module,removed,public API removed: blueprint_is_module(bp),817b72d484d353800d907b3580c899314bf7f3c6
+0.11,2014-08-27,flask/module.py,Module.__init__,removed,"public API removed: __init__(self, import_name, name=None, url_prefix=None, static_path=None, subdomain=None)",817b72d484d353800d907b3580c899314bf7f3c6
+0.11,2014-08-27,flask/logging.py,should_log_for,renamed,flask/logging.py::should_log_for -> flask/logging.py::_should_log_for,7c16054d81ce9af44a4875650b506c9ec2403588
+1.0,2017-05-25,flask/cli.py,find_best_app,required_param_added,script_info,31174fecd2dccd48aa56d4eefc7c808ae93d9262
+1.0,2017-05-25,flask/cli.py,locate_app,required_param_added,script_info,31174fecd2dccd48aa56d4eefc7c808ae93d9262
+1.0,2017-05-25,flask/cli.py,ScriptInfo.__init__,param_removed,debug,31174fecd2dccd48aa56d4eefc7c808ae93d9262
+1.0,2017-05-25,flask/cli.py,FlaskGroup.__init__,param_removed,add_app_option,31174fecd2dccd48aa56d4eefc7c808ae93d9262
+1.0,2017-05-25,flask/cli.py,FlaskGroup.__init__,param_removed,add_debug_option,31174fecd2dccd48aa56d4eefc7c808ae93d9262
+1.0,2017-05-25,flask/helpers.py,safe_join,param_renamed,filename -> pathnames,31174fecd2dccd48aa56d4eefc7c808ae93d9262
+1.0,2017-05-25,flask/sessions.py,total_seconds,moved,flask/sessions.py::total_seconds -> flask/helpers.py::total_seconds,31174fecd2dccd48aa56d4eefc7c808ae93d9262
+1.0,2017-05-25,flask/app.py,Flask.modules,removed,public API removed: modules(self),31174fecd2dccd48aa56d4eefc7c808ae93d9262
+1.0,2017-05-25,flask/cli.py,set_debug_value,removed,"public API removed: set_debug_value(ctx, param, value)",31174fecd2dccd48aa56d4eefc7c808ae93d9262
+1.0,2017-05-25,flask/cli.py,set_app_value,removed,"public API removed: set_app_value(ctx, param, value)",31174fecd2dccd48aa56d4eefc7c808ae93d9262
+1.0,2017-05-25,flask/cli.py,script_info_option,removed,"public API removed: script_info_option(*args, **kwargs)",31174fecd2dccd48aa56d4eefc7c808ae93d9262
+1.0,2017-05-25,flask/views.py,MethodViewType.__new__,removed,"public API removed: __new__(cls, name, bases, d)",31174fecd2dccd48aa56d4eefc7c808ae93d9262
+1.0,2017-05-25,flask/cli.py,call_factory,param_renamed,func -> app_factory,090109b63772669f838d4786ce9a2483e75478c0
+1.0,2017-05-29,flask/helpers.py,patch_vary_header,removed,"public API removed: patch_vary_header(response, value)",b7eca826aa94d87b85a998916f1ccc0d3b4591c6
+1.0,2017-06-02,flask/json.py,JSONEncoder.default,moved,flask/json.py::JSONEncoder.default -> flask/json/__init__.py::JSONEncoder.default,62406e667c8004cf0367a3ec5bcbed980cbc32bb
+1.0,2017-06-02,flask/json.py,dumps,moved,flask/json.py::dumps -> flask/json/__init__.py::dumps,62406e667c8004cf0367a3ec5bcbed980cbc32bb
+1.0,2017-06-02,flask/json.py,dump,moved,flask/json.py::dump -> flask/json/__init__.py::dump,62406e667c8004cf0367a3ec5bcbed980cbc32bb
+1.0,2017-06-02,flask/json.py,loads,moved,flask/json.py::loads -> flask/json/__init__.py::loads,62406e667c8004cf0367a3ec5bcbed980cbc32bb
+1.0,2017-06-02,flask/json.py,load,moved,flask/json.py::load -> flask/json/__init__.py::load,62406e667c8004cf0367a3ec5bcbed980cbc32bb
+1.0,2017-06-02,flask/json.py,htmlsafe_dumps,moved,flask/json.py::htmlsafe_dumps -> flask/json/__init__.py::htmlsafe_dumps,62406e667c8004cf0367a3ec5bcbed980cbc32bb
+1.0,2017-06-02,flask/json.py,htmlsafe_dump,moved,flask/json.py::htmlsafe_dump -> flask/json/__init__.py::htmlsafe_dump,62406e667c8004cf0367a3ec5bcbed980cbc32bb
+1.0,2017-06-02,flask/json.py,jsonify,moved,flask/json.py::jsonify -> flask/json/__init__.py::jsonify,62406e667c8004cf0367a3ec5bcbed980cbc32bb
+1.0,2017-06-02,flask/json.py,tojson_filter,moved,flask/json.py::tojson_filter -> flask/json/__init__.py::tojson_filter,62406e667c8004cf0367a3ec5bcbed980cbc32bb
+1.0,2017-06-02,flask/sessions.py,TaggedJSONSerializer.dumps,removed,"public API removed: dumps(self, value)",62406e667c8004cf0367a3ec5bcbed980cbc32bb
+1.0,2017-06-02,flask/sessions.py,TaggedJSONSerializer.loads,removed,"public API removed: loads(self, value)",62406e667c8004cf0367a3ec5bcbed980cbc32bb
+1.0,2017-06-26,flask/app.py,Flask.init_jinja_globals,removed,public API removed: init_jinja_globals(self),c5d3f806d761432e87398d3ecab2f042a3ab617e
+1.0,2017-06-26,flask/app.py,Flask.__init__,param_removed,static_path,4c564779d159acadacc078988f7a40a3e5794eed
+1.0,2017-06-26,flask/wrappers.py,Request.module,removed,public API removed: module(self),4c564779d159acadacc078988f7a40a3e5794eed
+1.0,2017-06-26,flask/ext/__init__.py,setup,removed,public API removed: setup(),bce8ec75ebde8a7f49fbc3a9825e667d7327c64d
+1.0,2017-06-26,flask/exthook.py,ExtensionImporter.__init__,removed,"public API removed: __init__(self, module_choices, wrapper_module)",bce8ec75ebde8a7f49fbc3a9825e667d7327c64d
+1.0,2017-06-26,flask/exthook.py,ExtensionImporter.__eq__,removed,"public API removed: __eq__(self, other)",bce8ec75ebde8a7f49fbc3a9825e667d7327c64d
+1.0,2017-06-26,flask/exthook.py,ExtensionImporter.__ne__,removed,"public API removed: __ne__(self, other)",bce8ec75ebde8a7f49fbc3a9825e667d7327c64d
+1.0,2017-06-26,flask/exthook.py,ExtensionImporter.install,removed,public API removed: install(self),bce8ec75ebde8a7f49fbc3a9825e667d7327c64d
+1.0,2017-06-26,flask/exthook.py,ExtensionImporter.find_module,removed,"public API removed: find_module(self, fullname, path=None)",bce8ec75ebde8a7f49fbc3a9825e667d7327c64d
+1.0,2017-06-26,flask/exthook.py,ExtensionImporter.load_module,removed,"public API removed: load_module(self, fullname)",bce8ec75ebde8a7f49fbc3a9825e667d7327c64d
+1.0,2017-06-26,flask/exthook.py,ExtensionImporter.is_important_traceback,removed,"public API removed: is_important_traceback(self, important_module, tb)",bce8ec75ebde8a7f49fbc3a9825e667d7327c64d
+1.0,2017-06-26,flask/exthook.py,ExtensionImporter.is_important_frame,removed,"public API removed: is_important_frame(self, important_module, tb)",bce8ec75ebde8a7f49fbc3a9825e667d7327c64d
+1.0,2017-07-14,flask/cli.py,locate_app,param_renamed,app_id -> module_name,77b98a2762b358b1e90c350a33971a91f8a9375d
+1.0,2017-07-14,flask/cli.py,locate_app,required_param_added,app_name,77b98a2762b358b1e90c350a33971a91f8a9375d
+1.0,2017-07-14,flask/cli.py,prepare_exec_for_file,removed,public API removed: prepare_exec_for_file(filename),77b98a2762b358b1e90c350a33971a91f8a9375d
+1.0,2017-07-14,flask/cli.py,find_default_import_path,removed,public API removed: find_default_import_path(),77b98a2762b358b1e90c350a33971a91f8a9375d
+1.0,2017-10-10,flask/cli.py,call_factory,required_param_added,script_info,0932d8f428ae6c7cb6615a6a146e417eb182ec4d
+1.0,2017-10-10,flask/cli.py,call_factory,param_removed,script_info,0932d8f428ae6c7cb6615a6a146e417eb182ec4d
+1.0,2017-10-10,flask/cli.py,find_app_by_string,param_removed,string,0932d8f428ae6c7cb6615a6a146e417eb182ec4d
+1.0,2017-10-10,flask/cli.py,find_app_by_string,required_param_added,app_name,0932d8f428ae6c7cb6615a6a146e417eb182ec4d
+1.0,2018-01-06,flask/helpers.py,get_debug_flag,param_removed,default,2433522d2967b8a5e46f16de587a8fac5088a47c
+1.0,2018-01-23,flask/cli.py,run_command,required_param_added,cert,8ff0cef6b9ecee2c0bc31774b33cb88632dc79db
+1.0,2018-04-18,flask/cli.py,show_server_banner,required_param_added,eager_loading,e102e5cb3328e6a13aa8c1a1a492c54c4f6d7aba
+1.1.0,2019-05-18,flask/wrappers.py,JSONMixin.is_json,removed,public API removed: is_json(self),5a49b96d0e15f423ce8f2abc27a0ac280e69f726
+1.1.0,2019-05-18,flask/wrappers.py,JSONMixin.json,removed,public API removed: json(self),5a49b96d0e15f423ce8f2abc27a0ac280e69f726
+1.1.0,2019-05-18,flask/wrappers.py,JSONMixin.get_json,removed,"public API removed: get_json(self, force=False, silent=False, cache=True)",5a49b96d0e15f423ce8f2abc27a0ac280e69f726
+1.1.0,2019-05-24,flask/cli.py,run_command,required_param_added,extra_files,2616d97f326504b494304fe744cdd5adfc9c6d91
+1.1.0,2019-05-31,flask/testing.py,make_test_environ_builder,param_removed,app,5e15850532be5521dac7082b155b15b83e1236e8
+1.1.0,2019-05-31,flask/testing.py,make_test_environ_builder,param_removed,path,5e15850532be5521dac7082b155b15b83e1236e8
+1.1.0,2019-05-31,flask/testing.py,make_test_environ_builder,param_removed,base_url,5e15850532be5521dac7082b155b15b83e1236e8
+1.1.0,2019-05-31,flask/testing.py,make_test_environ_builder,param_removed,subdomain,5e15850532be5521dac7082b155b15b83e1236e8
+1.1.0,2019-05-31,flask/testing.py,make_test_environ_builder,param_removed,url_scheme,5e15850532be5521dac7082b155b15b83e1236e8
+2.0.0rc1,2020-04-04,flask/app.py,Flask.open_session,removed,"public API removed: open_session(self, request)",cd8a3745047a4413387f1e8a6877fd35859e21be
+2.0.0rc1,2020-04-04,flask/app.py,Flask.save_session,removed,"public API removed: save_session(self, session, response)",cd8a3745047a4413387f1e8a6877fd35859e21be
+2.0.0rc1,2020-04-04,flask/app.py,Flask.make_null_session,removed,public API removed: make_null_session(self),cd8a3745047a4413387f1e8a6877fd35859e21be
+2.0.0rc1,2020-04-04,flask/config.py,Config.from_json,removed,"public API removed: from_json(self, filename, silent=False)",cd8a3745047a4413387f1e8a6877fd35859e21be
+2.0.0rc1,2020-04-04,flask/testing.py,make_test_environ_builder,removed,"public API removed: make_test_environ_builder(*args, **kwargs)",cd8a3745047a4413387f1e8a6877fd35859e21be
+2.0.0rc1,2020-04-07,flask/json/__init__.py,detect_encoding,removed,public API removed: detect_encoding(data),e69b49bd3d2df261316c1c5dbdd53b96d93d2f56
+2.0.0rc1,2020-04-07,flask/cli.py,call_factory,param_renamed,arguments -> args,2062d984abd3364557a6dcbd3300cfe3e4ecf156
+2.0.0rc1,2020-08-01,flask/app.py,setupmethod,removed,public API removed: setupmethod(f),632f85b65354ad573bb33c54a0a9dd3ffcef371f
+2.0.0rc1,2020-08-01,flask/blueprints.py,Blueprint.route,removed,"public API removed: route(self, rule, **options)",632f85b65354ad573bb33c54a0a9dd3ffcef371f
+2.0.0rc1,2020-08-01,flask/blueprints.py,Blueprint.endpoint,removed,"public API removed: endpoint(self, endpoint)",632f85b65354ad573bb33c54a0a9dd3ffcef371f
+2.0.0rc1,2020-08-01,flask/blueprints.py,Blueprint.before_request,removed,"public API removed: before_request(self, f)",632f85b65354ad573bb33c54a0a9dd3ffcef371f
+2.0.0rc1,2020-08-01,flask/blueprints.py,Blueprint.after_request,removed,"public API removed: after_request(self, f)",632f85b65354ad573bb33c54a0a9dd3ffcef371f
+2.0.0rc1,2020-08-01,flask/blueprints.py,Blueprint.teardown_request,removed,"public API removed: teardown_request(self, f)",632f85b65354ad573bb33c54a0a9dd3ffcef371f
+2.0.0rc1,2020-08-01,flask/blueprints.py,Blueprint.context_processor,removed,"public API removed: context_processor(self, f)",632f85b65354ad573bb33c54a0a9dd3ffcef371f
+2.0.0rc1,2020-08-01,flask/blueprints.py,Blueprint.url_value_preprocessor,removed,"public API removed: url_value_preprocessor(self, f)",632f85b65354ad573bb33c54a0a9dd3ffcef371f
+2.0.0rc1,2020-08-01,flask/blueprints.py,Blueprint.url_defaults,removed,"public API removed: url_defaults(self, f)",632f85b65354ad573bb33c54a0a9dd3ffcef371f
+2.0.0rc1,2020-08-01,flask/blueprints.py,Blueprint.errorhandler,removed,"public API removed: errorhandler(self, code_or_exception)",632f85b65354ad573bb33c54a0a9dd3ffcef371f
+2.0.0rc1,2020-08-01,flask/blueprints.py,Blueprint.register_error_handler,removed,"public API removed: register_error_handler(self, code_or_exception, f)",632f85b65354ad573bb33c54a0a9dd3ffcef371f
+2.0.0rc1,2020-11-05,flask/helpers.py,send_file,param_renamed,filename_or_fp -> path_or_file,bbb273bb761461ab329f03ff2d9002f6cb81e2a4
+2.0.0rc1,2020-11-05,flask/helpers.py,send_file,param_removed,conditional,bbb273bb761461ab329f03ff2d9002f6cb81e2a4
+2.0.0rc1,2020-11-05,flask/helpers.py,send_file,param_removed,last_modified,bbb273bb761461ab329f03ff2d9002f6cb81e2a4
+2.0.0rc1,2020-11-05,flask/helpers.py,send_from_directory,param_renamed,filename -> path,bbb273bb761461ab329f03ff2d9002f6cb81e2a4
+2.0.0rc1,2020-11-05,flask/helpers.py,send_from_directory,param_renamed,options -> kwargs,bbb273bb761461ab329f03ff2d9002f6cb81e2a4
+2.0.0rc1,2021-02-01,flask/cli.py,main,param_removed,as_module,9f7ac04aaf008305770b04ec64b671e916994749
+2.0.0rc1,2021-02-01,flask/wrappers.py,JSONMixin.on_json_loading_failed,moved,flask/wrappers.py::JSONMixin.on_json_loading_failed -> flask/wrappers.py::Request.on_json_loading_failed,9f7ac04aaf008305770b04ec64b671e916994749
+2.0.0rc1,2021-02-01,flask/json/__init__.py,tojson_filter,removed,"public API removed: tojson_filter(obj, **kwargs)",192f4ae0b2a4e7d73c0b0472e53e33250175d786
+2.0.0rc1,2021-03-10,flask/helpers.py,get_root_path,moved,flask/helpers.py::get_root_path -> flask/scaffold.py::get_root_path,510c38cc63fd1d88772d6680713c38dd83e277b4
+2.0.0rc1,2021-03-10,flask/helpers.py,find_package,removed,public API removed: find_package(import_name),510c38cc63fd1d88772d6680713c38dd83e277b4
+2.0.0rc1,2021-04-14,flask/blueprints.py,Blueprint.register,param_removed,first_registration,64213fc0214c1044fa2c9e60d0e2683e75d125c0
+2.0.0rc1,2021-04-15,flask/helpers.py,locked_cached_property.__init__,param_renamed,func -> fget,f3ed1322a6d28470c259d6948906acd93bddb78b
+2.0.0rc2,2021-04-27,flask/config.py,ConfigAttribute.__get__,param_renamed,type -> owner,1a8549debb914eecc85cf63034093b55792c7e8f
+2.0.0rc2,2021-04-27,flask/config.py,Config.from_mapping,param_kind_changed,mapping: var_positional -> positional_or_keyword,1a8549debb914eecc85cf63034093b55792c7e8f
+2.0.0rc2,2021-04-27,flask/scaffold.py,get_root_path,moved,flask/scaffold.py::get_root_path -> flask/helpers.py::get_root_path,1ccf063f80a7f104d6f7ee62fc9bedb4b94b249c
+2.0.0rc2,2021-05-03,flask/blueprints.py,Blueprint.ensure_sync,removed,"public API removed: ensure_sync(self, f: t.Callable) -> t.Callable",47f0e799db8d8e379a1fd9bf48ce3a8b7d5bfe73
+2.0.0rc2,2021-05-03,flask/helpers.py,run_async,removed,"public API removed: run_async(func: t.Callable[..., t.Coroutine]) -> t.Callable[..., t.Any]",47f0e799db8d8e379a1fd9bf48ce3a8b7d5bfe73
+2.0.0rc2,2021-05-03,flask/scaffold.py,Scaffold.ensure_sync,removed,"public API removed: ensure_sync(self, func: t.Callable) -> t.Callable",47f0e799db8d8e379a1fd9bf48ce3a8b7d5bfe73
+2.1.0,2021-11-12,flask/cli.py,find_best_app,param_removed,script_info,7620cb70dbcbf71bca651e6f2eef3cbb05999272
+2.1.0,2021-11-12,flask/cli.py,find_app_by_string,param_removed,script_info,7620cb70dbcbf71bca651e6f2eef3cbb05999272
+2.1.0,2021-11-12,flask/cli.py,locate_app,param_removed,script_info,7620cb70dbcbf71bca651e6f2eef3cbb05999272
+2.1.0,2021-11-12,flask/cli.py,call_factory,removed,"public API removed: call_factory(script_info, app_factory, args=None, kwargs=None)",7620cb70dbcbf71bca651e6f2eef3cbb05999272
+2.1.0,2021-11-12,flask/config.py,Config.from_json,removed,"public API removed: from_json(self, filename: str, silent: bool=False) -> bool",7620cb70dbcbf71bca651e6f2eef3cbb05999272
+2.1.0,2021-11-12,flask/helpers.py,safe_join,removed,"public API removed: safe_join(directory: str, *pathnames) -> str",7620cb70dbcbf71bca651e6f2eef3cbb05999272
+2.1.0,2021-11-12,flask/helpers.py,total_seconds,removed,public API removed: total_seconds(td: timedelta) -> int,7620cb70dbcbf71bca651e6f2eef3cbb05999272
+2.1.0,2021-11-15,flask/testing.py,FlaskClient.open,param_removed,as_tuple,ea66c685537c437e38b2ff3627fb7733e37fa4cd
+2.1.0,2021-11-16,flask/typing.py,ErrorHandlerCallable.__call__,removed,"public API removed: __call__(self, error: GenericException) -> ResponseReturnValue",6b0c8cdac1fb9bbec88de3a514907c19e372c72a
+2.1.0,2022-02-09,flask/cli.py,run_command,required_param_added,exclude_patterns,48ee204dd5bdc47f397553fb45b5fe37003c07d1
+2.2.0,2022-06-06,flask/app.py,Flask.try_trigger_before_first_request_functions,removed,public API removed: try_trigger_before_first_request_functions(self) -> None,aab1d9935e17e40104a28c89d4c669f7ab3cc579
+2.2.0,2022-06-06,flask/views.py,MethodView.dispatch_request,param_removed,args,db3187fd7ab324d9175d8a1dd8c3919cec58d3b9
+2.2.0,2022-06-06,flask/views.py,MethodViewType.__init__,removed,"public API removed: __init__(cls, name, bases, d)",db3187fd7ab324d9175d8a1dd8c3919cec58d3b9
+2.2.0,2022-06-15,flask/cli.py,FlaskGroup.main,removed,"public API removed: main(self, *args, **kwargs)",fe4003b3c998fde4c9ad8b2340f773f50079ede1
+2.2.0,2022-06-15,flask/debughelpers.py,explain_ignored_app_run,removed,public API removed: explain_ignored_app_run() -> None,fe4003b3c998fde4c9ad8b2340f773f50079ede1
+2.2.0,2022-07-01,flask/app.py,Flask.preserve_context_on_exception,removed,public API removed: preserve_context_on_exception(self) -> bool,6916697a982df775a66a1ac9971985e5fa213f2b
+2.2.0,2022-07-01,flask/helpers.py,send_file,param_removed,attachment_filename,c99f07d3e4b463174d1b25cc813e2df76c182773
+2.2.0,2022-07-01,flask/helpers.py,send_file,param_removed,add_etags,c99f07d3e4b463174d1b25cc813e2df76c182773
+2.2.0,2022-07-01,flask/helpers.py,send_file,param_removed,cache_timeout,c99f07d3e4b463174d1b25cc813e2df76c182773
+2.2.0,2022-07-01,flask/helpers.py,send_from_directory,param_removed,filename,c99f07d3e4b463174d1b25cc813e2df76c182773
+2.2.0,2022-07-01,flask/ctx.py,RequestContext.g,removed,public API removed: g(self) -> _AppCtxGlobals,c99f07d3e4b463174d1b25cc813e2df76c182773
+2.2.0,2022-07-01,flask/ctx.py,RequestContext.g#2,removed,"public API removed: g(self, value: _AppCtxGlobals) -> None",c99f07d3e4b463174d1b25cc813e2df76c182773
+2.2.0,2022-07-08,flask/ctx.py,RequestContext.auto_pop,removed,"public API removed: auto_pop(self, exc: t.Optional[BaseException]) -> None",cbebdae698272eeea2739988ccce54b1f14a1a67
+2.2.0,2022-07-13,flask/json/__init__.py,dumps,param_kind_changed,app: positional_or_keyword -> keyword_only,67310ab49613be97a121053dfbbced14657b96eb
+2.2.0,2022-07-13,flask/json/__init__.py,dump,param_kind_changed,app: positional_or_keyword -> keyword_only,67310ab49613be97a121053dfbbced14657b96eb
+2.2.0,2022-07-13,flask/json/__init__.py,loads,param_kind_changed,app: positional_or_keyword -> keyword_only,67310ab49613be97a121053dfbbced14657b96eb
+2.2.0,2022-07-13,flask/json/__init__.py,load,param_kind_changed,app: positional_or_keyword -> keyword_only,67310ab49613be97a121053dfbbced14657b96eb
+2.2.0,2022-08-01,flask/cli.py,show_server_banner,param_removed,eager_loading,633f421031c9c18b56177b0d42adcb505b4627b1
+2.2.0,2022-08-01,flask/cli.py,run_command,param_removed,eager_loading,633f421031c9c18b56177b0d42adcb505b4627b1
+2.2.0,2022-08-01,flask/cli.py,DispatchingApp.__init__,removed,"public API removed: __init__(self, loader, use_eager_loading=None)",633f421031c9c18b56177b0d42adcb505b4627b1
+2.2.0,2022-08-01,flask/cli.py,DispatchingApp.__call__,removed,"public API removed: __call__(self, environ, start_response)",633f421031c9c18b56177b0d42adcb505b4627b1
+2.2.0,2022-08-01,flask/cli.py,show_server_banner,param_removed,env,98ca00d54532bfdf858fe663f8fb3cc260c2048b
+2.3.0,2023-02-23,flask/json/__init__.py,dumps,param_removed,app,1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/json/__init__.py,dump,param_removed,app,1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/json/__init__.py,loads,param_removed,app,1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/json/__init__.py,load,param_removed,app,1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/app.py,Flask.session_cookie_name,removed,public API removed: session_cookie_name(self) -> str,1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/app.py,Flask.session_cookie_name#2,removed,"public API removed: session_cookie_name(self, value: str) -> None",1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/app.py,Flask.send_file_max_age_default,removed,public API removed: send_file_max_age_default(self) -> t.Optional[timedelta],1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/app.py,Flask.send_file_max_age_default#2,removed,"public API removed: send_file_max_age_default(self, value: t.Union[int, timedelta, None]) -> None",1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/app.py,Flask.use_x_sendfile,removed,public API removed: use_x_sendfile(self) -> bool,1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/app.py,Flask.use_x_sendfile#2,removed,"public API removed: use_x_sendfile(self, value: bool) -> None",1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/app.py,Flask.json_encoder,removed,public API removed: json_encoder(self) -> t.Type[json.JSONEncoder],1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/app.py,Flask.json_encoder#2,removed,"public API removed: json_encoder(self, value: t.Type[json.JSONEncoder]) -> None",1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/app.py,Flask.json_decoder,removed,public API removed: json_decoder(self) -> t.Type[json.JSONDecoder],1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/app.py,Flask.json_decoder#2,removed,"public API removed: json_decoder(self, value: t.Type[json.JSONDecoder]) -> None",1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/app.py,Flask.propagate_exceptions,removed,public API removed: propagate_exceptions(self) -> bool,1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/app.py,Flask.templates_auto_reload,removed,public API removed: templates_auto_reload(self) -> bool,1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/app.py,Flask.templates_auto_reload#2,removed,"public API removed: templates_auto_reload(self, value: bool) -> None",1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/app.py,Flask.env,removed,public API removed: env(self) -> str,1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/app.py,Flask.env#2,removed,"public API removed: env(self, value: str) -> None",1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/app.py,Flask.before_first_request,removed,"public API removed: before_first_request(self, f: T_before_first_request) -> T_before_first_request",1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/blueprints.py,Blueprint.json_encoder,removed,"public API removed: json_encoder(self) -> t.Union[t.Type[json.JSONEncoder], None]",1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/blueprints.py,Blueprint.json_encoder#2,removed,"public API removed: json_encoder(self, value: t.Union[t.Type[json.JSONEncoder], None]) -> None",1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/blueprints.py,Blueprint.json_decoder,removed,"public API removed: json_decoder(self) -> t.Union[t.Type[json.JSONDecoder], None]",1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/blueprints.py,Blueprint.json_decoder#2,removed,"public API removed: json_decoder(self, value: t.Union[t.Type[json.JSONDecoder], None]) -> None",1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/blueprints.py,Blueprint.before_app_first_request,removed,"public API removed: before_app_first_request(self, f: T_before_first_request) -> T_before_first_request",1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/helpers.py,get_env,removed,public API removed: get_env() -> str,1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/json/__init__.py,JSONEncoder.__init__,removed,"public API removed: __init__(self, **kwargs) -> None",1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/json/__init__.py,JSONEncoder.default,removed,"public API removed: default(self, o: t.Any) -> t.Any",1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/json/__init__.py,JSONDecoder.__init__,removed,"public API removed: __init__(self, **kwargs) -> None",1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/json/__init__.py,htmlsafe_dumps,removed,"public API removed: htmlsafe_dumps(obj: t.Any, **kwargs) -> str",1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-02-23,flask/json/__init__.py,htmlsafe_dump,removed,"public API removed: htmlsafe_dump(obj: t.Any, fp: t.IO[str], **kwargs) -> None",1ee22e1736ffd12c2222cd6215ed04ec1592adaa
+2.3.0,2023-04-13,flask/signals.py,Namespace.signal,removed,"public API removed: signal(self, name: str, doc: t.Optional[str]=None) -> ""_FakeSignal""",a05c0c6b7232aac38899234a6c4f071f9005a502
+2.3.0,2023-04-20,flask/app.py,iscoroutinefunction,removed,public API removed: iscoroutinefunction(func: t.Any) -> bool,b4345cb4eb692c58d00579543228946ee5ad7510
+3.0.0,2023-08-16,flask/__init__.py,__getattr__,removed,public API removed: __getattr__(name),0e0e8ddcdc2bd572cdecd371bc0f309ac62ee9c4
+3.0.0,2023-08-16,flask/app.py,Flask.got_first_request,removed,public API removed: got_first_request(self) -> bool,0e0e8ddcdc2bd572cdecd371bc0f309ac62ee9c4
+3.0.0,2023-08-16,flask/globals.py,__getattr__,removed,public API removed: __getattr__(name: str) -> t.Any,0e0e8ddcdc2bd572cdecd371bc0f309ac62ee9c4
+3.0.0,2023-08-16,flask/helpers.py,locked_cached_property.__init__,removed,"public API removed: __init__(self, fget: t.Callable[[t.Any], t.Any], name: str | None=None, doc: str | None=None) -> None",0e0e8ddcdc2bd572cdecd371bc0f309ac62ee9c4
+3.0.0,2023-08-16,flask/helpers.py,locked_cached_property.__get__,removed,"public API removed: __get__(self, obj: object, type: type=None) -> t.Any",0e0e8ddcdc2bd572cdecd371bc0f309ac62ee9c4
+3.0.0,2023-08-16,flask/helpers.py,locked_cached_property.__set__,removed,"public API removed: __set__(self, obj: object, value: t.Any) -> None",0e0e8ddcdc2bd572cdecd371bc0f309ac62ee9c4
+3.0.0,2023-08-16,flask/helpers.py,locked_cached_property.__delete__,removed,"public API removed: __delete__(self, obj: object) -> None",0e0e8ddcdc2bd572cdecd371bc0f309ac62ee9c4
+3.0.0,2023-08-16,flask/helpers.py,is_ip,removed,public API removed: is_ip(value: str) -> bool,0e0e8ddcdc2bd572cdecd371bc0f309ac62ee9c4
+3.0.0,2023-08-16,flask/signals.py,__getattr__,removed,public API removed: __getattr__(name: str) -> t.Any,0e0e8ddcdc2bd572cdecd371bc0f309ac62ee9c4
+3.0.0,2023-08-20,flask/blueprints.py,BlueprintSetupState.__init__,moved,flask/blueprints.py::BlueprintSetupState.__init__ -> flask/sansio/blueprints.py::BlueprintSetupState.__init__,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/blueprints.py,BlueprintSetupState.add_url_rule,moved,flask/blueprints.py::BlueprintSetupState.add_url_rule -> flask/sansio/blueprints.py::BlueprintSetupState.add_url_rule,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/scaffold.py,setupmethod,moved,flask/scaffold.py::setupmethod -> flask/sansio/scaffold.py::setupmethod,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/scaffold.py,Scaffold.__init__,moved,flask/scaffold.py::Scaffold.__init__ -> flask/sansio/scaffold.py::Scaffold.__init__,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/scaffold.py,Scaffold.__repr__,moved,flask/scaffold.py::Scaffold.__repr__ -> flask/sansio/scaffold.py::Scaffold.__repr__,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/scaffold.py,Scaffold.static_folder,moved,flask/scaffold.py::Scaffold.static_folder -> flask/sansio/scaffold.py::Scaffold.static_folder,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/scaffold.py,Scaffold.static_folder#2,moved,flask/scaffold.py::Scaffold.static_folder#2 -> flask/sansio/scaffold.py::Scaffold.static_folder#2,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/scaffold.py,Scaffold.has_static_folder,moved,flask/scaffold.py::Scaffold.has_static_folder -> flask/sansio/scaffold.py::Scaffold.has_static_folder,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/scaffold.py,Scaffold.static_url_path,moved,flask/scaffold.py::Scaffold.static_url_path -> flask/sansio/scaffold.py::Scaffold.static_url_path,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/scaffold.py,Scaffold.static_url_path#2,moved,flask/scaffold.py::Scaffold.static_url_path#2 -> flask/sansio/scaffold.py::Scaffold.static_url_path#2,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/scaffold.py,Scaffold.get_send_file_max_age,moved,flask/scaffold.py::Scaffold.get_send_file_max_age -> flask/app.py::Flask.get_send_file_max_age,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/scaffold.py,Scaffold.send_static_file,moved,flask/scaffold.py::Scaffold.send_static_file -> flask/app.py::Flask.send_static_file,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/scaffold.py,Scaffold.jinja_loader,moved,flask/scaffold.py::Scaffold.jinja_loader -> flask/sansio/scaffold.py::Scaffold.jinja_loader,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/scaffold.py,Scaffold.open_resource,moved,flask/scaffold.py::Scaffold.open_resource -> flask/app.py::Flask.open_resource,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/scaffold.py,Scaffold.get,moved,flask/scaffold.py::Scaffold.get -> flask/sansio/scaffold.py::Scaffold.get,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/scaffold.py,Scaffold.post,moved,flask/scaffold.py::Scaffold.post -> flask/sansio/scaffold.py::Scaffold.post,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/scaffold.py,Scaffold.put,moved,flask/scaffold.py::Scaffold.put -> flask/sansio/scaffold.py::Scaffold.put,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/scaffold.py,Scaffold.delete,moved,flask/scaffold.py::Scaffold.delete -> flask/sansio/scaffold.py::Scaffold.delete,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/scaffold.py,Scaffold.patch,moved,flask/scaffold.py::Scaffold.patch -> flask/sansio/scaffold.py::Scaffold.patch,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/scaffold.py,Scaffold.route,moved,flask/scaffold.py::Scaffold.route -> flask/sansio/scaffold.py::Scaffold.route,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/scaffold.py,Scaffold.add_url_rule,moved,flask/scaffold.py::Scaffold.add_url_rule -> flask/sansio/scaffold.py::Scaffold.add_url_rule,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/scaffold.py,Scaffold.endpoint,moved,flask/scaffold.py::Scaffold.endpoint -> flask/sansio/scaffold.py::Scaffold.endpoint,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/scaffold.py,Scaffold.before_request,moved,flask/scaffold.py::Scaffold.before_request -> flask/sansio/scaffold.py::Scaffold.before_request,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/scaffold.py,Scaffold.after_request,moved,flask/scaffold.py::Scaffold.after_request -> flask/sansio/scaffold.py::Scaffold.after_request,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/scaffold.py,Scaffold.teardown_request,moved,flask/scaffold.py::Scaffold.teardown_request -> flask/sansio/scaffold.py::Scaffold.teardown_request,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/scaffold.py,Scaffold.context_processor,moved,flask/scaffold.py::Scaffold.context_processor -> flask/sansio/scaffold.py::Scaffold.context_processor,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/scaffold.py,Scaffold.url_value_preprocessor,moved,flask/scaffold.py::Scaffold.url_value_preprocessor -> flask/sansio/scaffold.py::Scaffold.url_value_preprocessor,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/scaffold.py,Scaffold.url_defaults,moved,flask/scaffold.py::Scaffold.url_defaults -> flask/sansio/scaffold.py::Scaffold.url_defaults,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/scaffold.py,Scaffold.errorhandler,moved,flask/scaffold.py::Scaffold.errorhandler -> flask/sansio/scaffold.py::Scaffold.errorhandler,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/scaffold.py,Scaffold.register_error_handler,moved,flask/scaffold.py::Scaffold.register_error_handler -> flask/sansio/scaffold.py::Scaffold.register_error_handler,1d8b53f782570b56296d7682cbbf104b6737e805
+3.0.0,2023-08-20,flask/scaffold.py,find_package,moved,flask/scaffold.py::find_package -> flask/sansio/scaffold.py::find_package,1d8b53f782570b56296d7682cbbf104b6737e805
+3.1.0,2024-01-18,flask/config.py,ConfigAttribute.__get__,default_removed,owner,4df377cfbfc1d15e962a61c18920b22aebc9aa41
+,2024-11-23,flask/__init__.py,__getattr__,removed,public API removed: __getattr__(name: str) -> t.Any,d5b7a05ab2a053c617149cfd4f7e3379bfd279e5
+,2025-08-19,flask/sansio/app.py,App.template_filter,default_removed,name,ed1c9e953e2d67c0994e32e6c8d878291e36d4f7
+,2025-08-19,flask/sansio/app.py,App.template_test,default_removed,name,ed1c9e953e2d67c0994e32e6c8d878291e36d4f7
+,2025-08-19,flask/sansio/app.py,App.template_global,default_removed,name,ed1c9e953e2d67c0994e32e6c8d878291e36d4f7
+,2025-08-19,flask/sansio/blueprints.py,Blueprint.app_template_filter,default_removed,name,ed1c9e953e2d67c0994e32e6c8d878291e36d4f7
+,2025-08-19,flask/sansio/blueprints.py,Blueprint.app_template_test,default_removed,name,ed1c9e953e2d67c0994e32e6c8d878291e36d4f7
+,2025-08-19,flask/sansio/blueprints.py,Blueprint.app_template_global,default_removed,name,ed1c9e953e2d67c0994e32e6c8d878291e36d4f7
+,2025-09-19,flask/ctx.py,RequestContext.__init__,removed,"public API removed: __init__(self, app: Flask, environ: WSGIEnvironment, request: Request | None=None, session: SessionMixin | None=None) -> None",adf363679da2d9a5ddc564bb2da563c7ca083916
+,2025-09-19,flask/ctx.py,RequestContext.copy,removed,public API removed: copy(self) -> RequestContext,adf363679da2d9a5ddc564bb2da563c7ca083916
+,2025-09-19,flask/ctx.py,RequestContext.match_request,removed,public API removed: match_request(self) -> None,adf363679da2d9a5ddc564bb2da563c7ca083916
+,2025-09-19,flask/ctx.py,RequestContext.push,removed,public API removed: push(self) -> None,adf363679da2d9a5ddc564bb2da563c7ca083916
+,2025-09-19,flask/ctx.py,RequestContext.pop,removed,"public API removed: pop(self, exc: BaseException | None=_sentinel) -> None",adf363679da2d9a5ddc564bb2da563c7ca083916
+,2025-09-19,flask/ctx.py,RequestContext.__enter__,removed,public API removed: __enter__(self) -> RequestContext,adf363679da2d9a5ddc564bb2da563c7ca083916
+,2025-09-19,flask/ctx.py,RequestContext.__exit__,removed,"public API removed: __exit__(self, exc_type: type | None, exc_value: BaseException | None, tb: TracebackType | None) -> None",adf363679da2d9a5ddc564bb2da563c7ca083916
+,2025-09-19,flask/ctx.py,RequestContext.__repr__,removed,public API removed: __repr__(self) -> str,adf363679da2d9a5ddc564bb2da563c7ca083916
+,2025-11-17,flask/app.py,Flask.update_template_context,required_param_added,ctx,70d04b5a2620705011e65f79ccfd52caa86f5d6a
+,2025-11-17,flask/app.py,Flask.handle_http_exception,required_param_added,ctx,70d04b5a2620705011e65f79ccfd52caa86f5d6a
+,2025-11-17,flask/app.py,Flask.handle_user_exception,required_param_added,ctx,70d04b5a2620705011e65f79ccfd52caa86f5d6a
+,2025-11-17,flask/app.py,Flask.handle_exception,required_param_added,ctx,70d04b5a2620705011e65f79ccfd52caa86f5d6a
+,2025-11-17,flask/app.py,Flask.log_exception,required_param_added,ctx,70d04b5a2620705011e65f79ccfd52caa86f5d6a
+,2025-11-17,flask/app.py,Flask.dispatch_request,required_param_added,ctx,70d04b5a2620705011e65f79ccfd52caa86f5d6a
+,2025-11-17,flask/app.py,Flask.full_dispatch_request,required_param_added,ctx,70d04b5a2620705011e65f79ccfd52caa86f5d6a
+,2025-11-17,flask/app.py,Flask.finalize_request,required_param_added,ctx,70d04b5a2620705011e65f79ccfd52caa86f5d6a
+,2025-11-17,flask/app.py,Flask.make_default_options_response,required_param_added,ctx,70d04b5a2620705011e65f79ccfd52caa86f5d6a
+,2025-11-17,flask/app.py,Flask.preprocess_request,required_param_added,ctx,70d04b5a2620705011e65f79ccfd52caa86f5d6a
+,2025-11-17,flask/app.py,Flask.process_response,required_param_added,ctx,70d04b5a2620705011e65f79ccfd52caa86f5d6a
+,2025-11-17,flask/app.py,Flask.do_teardown_request,required_param_added,ctx,70d04b5a2620705011e65f79ccfd52caa86f5d6a
+,2025-11-17,flask/app.py,Flask.do_teardown_appcontext,required_param_added,ctx,70d04b5a2620705011e65f79ccfd52caa86f5d6a
+,2026-01-24,flask/sansio/app.py,App.should_ignore_error,removed,"public API removed: should_ignore_error(self, error: BaseException | None) -> bool",4b8bde97d4fa3486e18dce21c3c5f75570d50164
+,2026-02-18,flask/sessions.py,SecureCookieSession.__getitem__,removed,"public API removed: __getitem__(self, key: str) -> t.Any",daca74d93a0edc458e618136de7d14803f06bc28
+,2026-02-18,flask/sessions.py,SecureCookieSession.get,removed,"public API removed: get(self, key: str, default: t.Any=None) -> t.Any",daca74d93a0edc458e618136de7d14803f06bc28
+,2026-02-18,flask/sessions.py,SecureCookieSession.setdefault,removed,"public API removed: setdefault(self, key: str, default: t.Any=None) -> t.Any",daca74d93a0edc458e618136de7d14803f06bc28

@@ -1,0 +1,63 @@
+﻿tag,version,date,prev_tag,prev_version,bump,is_prerelease,loc,sloc,n_files,n_functions,n_public_functions,n_classes,n_public_classes,avg_complexity,median_complexity,max_complexity,avg_n_lines,breaking_count,public_added_count,public_removed_count,deprecated_removed_count,z3_status,z3_rules,z3_unsat_core,z3_explanation
+0.1,0.1.0,2010-04-16,,,,0,663,481,1,34,29,5,3,1.735,1.0,6,14.56,6,35,4,0,skipped,,,预发布版本或首个版本，不纳入 SemVer 校验
+0.2,0.2.0,2010-05-12,0.1,0.1.0,minor,0,1137,838,1,56,42,10,5,2.304,2.0,15,14.88,5,16,2,0,consistent,R1_0x_breaking_requires_at_least_minor,,事实与语义化版本规则相容
+0.3,0.3.0,2010-05-28,0.2,0.2.0,minor,0,1430,1048,1,69,53,12,7,2.188,2.0,15,14.7,2,13,1,0,consistent,R1_0x_breaking_requires_at_least_minor,,事实与语义化版本规则相容
+0.3.1,0.3.1,2010-05-28,0.3,0.3.0,patch,0,1426,1047,1,69,53,12,7,2.188,2.0,15,14.71,0,0,0,0,consistent,R1_0x_breaking_requires_at_least_minor,,事实与语义化版本规则相容
+0.4,0.4.0,2010-06-18,0.3,0.3.0,minor,0,1516,1113,1,70,54,12,7,2.257,2.0,15,15.47,0,1,0,0,consistent,R1_0x_breaking_requires_at_least_minor,,事实与语义化版本规则相容
+0.5,0.5.0,2010-07-06,0.4,0.4.0,minor,0,1970,1435,12,84,61,14,8,2.262,2.0,21,15.0,68,19,9,0,consistent,R1_0x_breaking_requires_at_least_minor,,事实与语义化版本规则相容
+0.6,0.6.0,2010-07-27,0.5,0.5.0,minor,0,2194,1601,13,93,66,16,9,2.204,2.0,22,15.19,0,5,0,0,consistent,R1_0x_breaking_requires_at_least_minor,,事实与语义化版本规则相容
+0.6.1,0.6.1,2010-12-31,0.6,0.6.0,patch,0,2224,1621,13,94,66,16,9,2.255,2.0,22,15.24,0,0,0,0,consistent,R1_0x_breaking_requires_at_least_minor,,事实与语义化版本规则相容
+0.7,0.7.0,2011-06-28,0.6,0.6.0,minor,0,3177,2320,15,142,117,22,18,2.521,2.0,27,15.64,4,50,1,0,consistent,R1_0x_breaking_requires_at_least_minor,,事实与语义化版本规则相容
+0.7.1,0.7.1,2011-06-29,0.7,0.7.0,patch,0,3185,2322,15,142,117,22,18,2.528,2.0,27,15.68,0,0,0,0,consistent,R1_0x_breaking_requires_at_least_minor,,事实与语义化版本规则相容
+0.7.2,0.7.2,2011-07-06,0.7.1,0.7.1,patch,0,3183,2320,15,142,117,22,18,2.521,2.0,27,15.67,0,0,0,0,consistent,R1_0x_breaking_requires_at_least_minor,,事实与语义化版本规则相容
+0.8,0.8.0,2011-09-29,0.7,0.7.0,minor,0,4033,2941,19,186,160,28,25,2.527,2.0,27,14.88,3,44,0,0,consistent,R1_0x_breaking_requires_at_least_minor,,事实与语义化版本规则相容
+0.8.1,0.8.1,2012-07-01,0.8,0.8.0,patch,0,4032,2941,19,186,160,28,25,2.527,2.0,27,14.88,0,0,0,0,consistent,R1_0x_breaking_requires_at_least_minor,,事实与语义化版本规则相容
+0.9,0.9.0,2012-07-01,0.8.1,0.8.1,minor,0,4677,3376,20,205,177,31,28,2.58,2.0,28,16.17,3,19,2,0,consistent,R1_0x_breaking_requires_at_least_minor,,事实与语义化版本规则相容
+0.10,0.10.0,2013-06-13,0.9,0.9.0,minor,0,5354,3882,20,245,202,33,30,2.514,2.0,28,15.63,3,30,3,0,consistent,R1_0x_breaking_requires_at_least_minor,,事实与语义化版本规则相容
+0.10.1,0.10.1,2013-06-14,0.10,0.10.0,patch,0,5374,3899,20,245,202,33,30,2.514,2.0,28,15.71,0,0,0,0,consistent,R1_0x_breaking_requires_at_least_minor,,事实与语义化版本规则相容
+0.11,0.11.0,2016-05-29,0.10.1,0.10.1,minor,0,6450,4704,21,287,227,39,35,2.718,2.0,29,16.3,36,46,19,1,consistent,R1_0x_breaking_requires_at_least_minor,,事实与语义化版本规则相容
+0.11.1,0.11.1,2016-06-07,0.11,0.11.0,patch,0,6450,4704,21,287,227,39,35,2.718,2.0,29,16.3,0,0,0,0,consistent,R1_0x_breaking_requires_at_least_minor,,事实与语义化版本规则相容
+0.12,0.12.0,2016-12-21,0.11.1,0.11.1,minor,0,6536,4769,21,290,230,39,35,2.728,2.0,26,16.34,0,0,0,0,consistent,R1_0x_breaking_requires_at_least_minor,,事实与语义化版本规则相容
+0.12.1,0.12.1,2017-03-31,0.12,0.12.0,patch,0,6545,4775,21,290,230,39,35,2.734,2.0,26,16.37,0,0,0,0,consistent,R1_0x_breaking_requires_at_least_minor,,事实与语义化版本规则相容
+0.12.2,0.12.2,2017-05-16,0.12.1,0.12.1,patch,0,6551,4776,21,290,230,39,35,2.734,2.0,26,16.39,0,0,0,0,consistent,R1_0x_breaking_requires_at_least_minor,,事实与语义化版本规则相容
+0.12.3,0.12.3,2018-04-26,0.12.2,0.12.2,patch,0,6592,4805,21,291,231,39,35,2.766,2.0,27,16.46,0,0,0,0,consistent,R1_0x_breaking_requires_at_least_minor,,事实与语义化版本规则相容
+1.0,1.0.0,2018-04-26,0.12.3,0.12.3,major,0,7712,5556,20,331,272,49,45,2.84,2.0,27,16.9,48,66,21,3,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容
+0.12.4,0.12.4,2018-04-29,0.12.3,0.12.3,patch,0,6592,4805,21,291,231,39,35,2.766,2.0,27,16.46,0,0,0,0,consistent,R1_0x_breaking_requires_at_least_minor,,事实与语义化版本规则相容
+1.0.1,1.0.1,2018-04-29,1.0,1.0.0,patch,0,7732,5573,20,332,273,49,45,2.84,2.0,27,16.89,0,0,0,0,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容
+1.0.2,1.0.2,2018-05-02,1.0.1,1.0.1,patch,0,7739,5579,20,332,273,49,45,2.843,2.0,27,16.91,0,0,0,0,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容
+1.0.3,1.0.3,2019-05-17,1.0.2,1.0.2,patch,0,7808,5632,20,332,273,49,45,2.855,2.0,28,17.11,0,0,0,0,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容
+1.0.4,1.0.4,2019-07-04,1.0.3,1.0.3,patch,0,7883,5689,20,333,273,49,45,2.868,2.0,28,17.16,0,0,0,0,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容
+1.1.0,1.1.0,2019-07-04,1.0.4,1.0.4,minor,0,8321,6038,20,335,279,51,47,2.884,2.0,31,17.9,9,6,3,1,violation,"R1_breaking_requires_major,R2_feature_requires_at_least_minor","R1_breaking_requires_major,fact:breaking=True,fact:bump=minor",违反 R1_breaking_requires_major。冲突事实：是否含破坏性变更 = True（检出 9 项）；实际版本由 1.0.4 升至 1.1.0（minor）。规则：SemVer R1：存在破坏性 API 变更时必须递增主版本号（反事实查询：仅禁用 R1_breaking_requires_major 后约束系统可满足）
+1.1.1,1.1.1,2019-07-08,1.1.0,1.1.0,patch,0,8352,6059,20,340,279,52,47,2.856,2.0,31,17.69,0,0,0,0,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容
+0.12.5,0.12.5,2020-02-10,0.12.4,0.12.4,patch,0,6592,4805,21,291,231,39,35,2.766,2.0,27,16.46,0,0,0,0,consistent,R1_0x_breaking_requires_at_least_minor,,事实与语义化版本规则相容
+1.1.2,1.1.2,2020-04-03,1.1.1,1.1.1,patch,0,8356,6062,20,340,279,52,47,2.859,2.0,31,17.7,0,0,0,0,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容
+2.0.0rc1,2.0.0-rc1,2021-04-16,1.1.2,1.1.2,,1,7932,5729,20,329,288,49,47,2.748,2.0,16,18.05,30,22,19,4,skipped,,,预发布版本或首个版本，不纳入 SemVer 校验
+2.0.0rc2,2.0.0-rc2,2021-05-03,2.0.0rc1,2.0.0-rc1,,1,8251,6025,21,327,286,49,47,2.749,2.0,16,18.67,6,1,3,0,skipped,,,预发布版本或首个版本，不纳入 SemVer 校验
+2.0.0,2.0.0,2021-05-11,2.0.0rc2,2.0.0-rc2,,0,8254,6028,21,327,286,49,47,2.749,2.0,16,18.68,0,0,0,0,skipped,,,预发布版本或首个版本，不纳入 SemVer 校验
+1.1.3,1.1.3,2021-05-13,1.1.2,1.1.2,patch,0,8356,6062,20,340,279,52,47,2.859,2.0,31,17.7,0,0,0,0,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容
+1.1.4,1.1.4,2021-05-13,1.1.3,1.1.3,patch,0,8356,6062,20,340,279,52,47,2.859,2.0,31,17.7,0,0,0,0,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容
+2.0.1,2.0.1,2021-05-21,2.0.0,2.0.0,patch,0,8446,6172,21,332,288,49,47,2.762,2.0,22,18.91,0,0,0,0,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容
+2.0.2,2.0.2,2021-10-04,2.0.1,2.0.1,patch,0,8493,6193,21,333,289,50,48,2.769,2.0,23,18.96,0,0,0,0,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容
+2.0.3,2.0.3,2022-02-14,2.0.2,2.0.2,patch,0,8532,6220,21,332,288,49,47,2.789,2.0,23,19.13,0,0,0,0,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容
+2.1.0,2.1.0,2022-03-28,2.0.3,2.0.3,minor,0,8466,6152,21,331,285,49,47,2.749,2.0,23,18.95,10,4,5,3,violation,"R1_breaking_requires_major,R2_feature_requires_at_least_minor","R1_breaking_requires_major,fact:breaking=True,fact:bump=minor",违反 R1_breaking_requires_major。冲突事实：是否含破坏性变更 = True（检出 10 项）；实际版本由 2.0.3 升至 2.1.0（minor）。规则：SemVer R1：存在破坏性 API 变更时必须递增主版本号（反事实查询：仅禁用 R1_breaking_requires_major 后约束系统可满足）
+2.1.1,2.1.1,2022-03-30,2.1.0,2.1.0,patch,0,8466,6152,21,331,285,49,47,2.749,2.0,23,18.95,0,0,0,0,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容
+2.1.2,2.1.2,2022-04-28,2.1.1,2.1.1,patch,0,8473,6159,21,331,285,49,47,2.749,2.0,23,18.96,0,0,0,0,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容
+2.1.3,2.1.3,2022-07-13,2.1.2,2.1.2,patch,0,8508,6181,21,332,285,49,47,2.768,2.0,23,19.12,0,0,0,0,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容
+2.2.0,2.2.0,2022-08-01,2.1.3,2.1.3,minor,0,9357,6831,22,356,306,50,47,2.702,2.0,23,19.46,22,31,10,2,violation,"R1_breaking_requires_major,R2_feature_requires_at_least_minor","R1_breaking_requires_major,fact:breaking=True,fact:bump=minor",违反 R1_breaking_requires_major。冲突事实：是否含破坏性变更 = True（检出 22 项）；实际版本由 2.1.3 升至 2.2.0（minor）。规则：SemVer R1：存在破坏性 API 变更时必须递增主版本号（反事实查询：仅禁用 R1_breaking_requires_major 后约束系统可满足）
+2.2.1,2.2.1,2022-08-03,2.2.0,2.2.0,patch,0,9479,6950,22,364,314,50,47,2.67,2.0,23,19.39,0,0,0,0,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容
+2.2.2,2.2.2,2022-08-08,2.2.1,2.2.1,patch,0,9472,6944,22,364,314,50,47,2.67,2.0,23,19.37,0,0,0,0,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容
+2.2.3,2.2.3,2023-02-15,2.2.2,2.2.2,patch,0,9523,6983,22,364,314,50,47,2.67,2.0,23,19.5,0,0,0,0,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容
+2.2.4,2.2.4,2023-04-25,2.2.3,2.2.3,patch,0,9528,6987,22,364,314,50,47,2.679,2.0,23,19.52,0,0,0,0,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容
+2.3.0,2.3.0,2023-04-25,2.2.4,2.2.4,minor,0,8799,6419,22,330,286,46,44,2.782,2.0,28,19.72,33,9,29,18,violation,"R1_breaking_requires_major,R2_feature_requires_at_least_minor","R1_breaking_requires_major,fact:breaking=True,fact:bump=minor",违反 R1_breaking_requires_major。冲突事实：是否含破坏性变更 = True（检出 33 项）；实际版本由 2.2.4 升至 2.3.0（minor）。规则：SemVer R1：存在破坏性 API 变更时必须递增主版本号（反事实查询：仅禁用 R1_breaking_requires_major 后约束系统可满足）
+2.3.1,2.3.1,2023-04-25,2.3.0,2.3.0,patch,0,8799,6419,22,330,286,46,44,2.782,2.0,28,19.72,0,0,0,0,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容
+2.3.2,2.3.2,2023-05-01,2.3.1,2.3.1,patch,0,8791,6414,22,330,286,46,44,2.773,2.0,28,19.69,0,0,0,0,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容
+2.2.5,2.2.5,2023-05-02,2.2.4,2.2.4,patch,0,9541,6997,22,364,314,50,47,2.681,2.0,23,19.55,0,0,0,0,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容
+2.3.3,2.3.3,2023-08-21,2.3.2,2.3.2,patch,0,8765,6402,22,330,286,46,44,2.755,2.0,28,19.6,0,0,0,0,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容
+3.0.0,3.0.0,2023-09-30,2.3.3,2.3.3,major,0,8840,6460,24,327,283,46,45,2.758,2.0,23,19.65,40,6,9,6,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容
+3.0.1,3.0.1,2024-01-18,3.0.0,3.0.0,patch,0,8976,6562,24,332,287,46,45,2.75,2.0,23,19.59,0,0,0,0,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容
+3.0.2,3.0.2,2024-02-03,3.0.1,3.0.1,patch,0,8979,6564,24,332,287,46,45,2.75,2.0,23,19.6,0,0,0,0,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容
+3.0.3,3.0.3,2024-04-07,3.0.2,3.0.2,patch,0,9024,6596,24,334,288,46,45,2.74,2.0,23,19.59,0,0,0,0,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容
+3.1.0,3.1.0,2024-11-13,3.0.3,3.0.3,minor,0,9187,6730,24,341,296,46,45,2.748,2.0,23,19.56,1,13,0,0,violation,"R1_breaking_requires_major,R2_feature_requires_at_least_minor","R1_breaking_requires_major,fact:breaking=True,fact:bump=minor",违反 R1_breaking_requires_major。冲突事实：是否含破坏性变更 = True（检出 1 项）；实际版本由 3.0.3 升至 3.1.0（minor）。规则：SemVer R1：存在破坏性 API 变更时必须递增主版本号（反事实查询：仅禁用 R1_breaking_requires_major 后约束系统可满足）
+3.1.1,3.1.1,2025-05-13,3.1.0,3.1.0,patch,0,9195,6738,24,341,296,46,45,2.754,2.0,23,19.57,0,0,0,0,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容
+3.1.2,3.1.2,2025-08-19,3.1.1,3.1.1,patch,0,9202,6740,24,341,296,46,45,2.754,2.0,23,19.59,0,0,0,0,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容
+3.1.3,3.1.3,2026-02-18,3.1.2,3.1.2,patch,0,9199,6744,24,339,294,46,45,2.767,2.0,23,19.7,0,0,0,0,consistent,"R1_breaking_requires_major,R2_feature_requires_at_least_minor",,事实与语义化版本规则相容

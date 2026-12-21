@@ -1,0 +1,874 @@
+﻿author_name,author_email,commits,bugfix_commits,merge_commits,first_date,last_date,insertions,deletions,share,bugfix_ratio
+David Lord,davidism@gmail.com,1865,25,1038,2015-10-30,2026-10-30,51668,50695,0.3351,0.0134
+Armin Ronacher,armin.ronacher@active-4.com,1189,92,214,2010-04-06,2020-07-08,37368,13413,0.2136,0.0774
+Markus Unterwaditzer,markus@unterwaditzer.net,274,12,141,2012-10-16,2018-11-07,16036,16076,0.0492,0.0438
+Ron DuPlain,ron.duplain@gmail.com,122,1,34,2010-05-12,2012-07-04,1825,1179,0.0219,0.0082
+Grey Li,withlihui@gmail.com,105,1,43,2017-03-04,2024-09-22,983,451,0.0189,0.0095
+dependabot-preview[bot],27856297+dependabot-preview[bot]@users.noreply.github.com,91,0,40,2020-05-27,2021-04-28,303,178,0.0163,0.0
+Daniel Neuhäuser,dasdasich@gmail.com,86,4,27,2011-08-26,2014-07-27,631,464,0.0155,0.0465
+dependabot[bot],49699333+dependabot[bot]@users.noreply.github.com,61,0,1,2021-04-28,2024-08-01,223,222,0.011,0.0
+Kenneth Reitz,me@kennethreitz.org,59,0,53,2014-01-23,2017-05-27,19,64,0.0106,0.0
+Kenneth Reitz,me@kennethreitz.com,57,0,44,2010-05-19,2014-03-21,102,91,0.0102,0.0
+pgjones,philip.graham.jones@googlemail.com,50,11,0,2019-03-03,2024-06-05,7855,6115,0.009,0.22
+pre-commit-ci[bot],66853113+pre-commit-ci[bot]@users.noreply.github.com,39,0,0,2020-11-16,2024-08-05,64,65,0.007,0.0
+Keyan Pishdadian,kpishdadian@gmail.com,36,6,4,2015-02-06,2016-04-04,543,517,0.0065,0.1667
+Daniel Neuhäuser,ich@danielneuhaeuser.de,32,0,32,2013-06-22,2014-08-26,0,0,0.0057,0.0
+Adrian,adrian@planetcoding.net,28,2,6,2013-10-15,2021-07-06,250,128,0.005,0.0714
+defuz,defuz.net@gmail.com,26,0,0,2013-09-26,2014-11-05,509,449,0.0047,0.0
+Thomas Waldmann,tw@waldmann-edv.de,23,1,2,2013-05-18,2013-05-30,301,242,0.0041,0.0435
+Hsiaoming Yang,me@lepture.com,22,1,11,2017-12-02,2019-01-12,91,82,0.004,0.0455
+Jeff Widman,jeff@jeffwidman.com,22,0,8,2014-10-25,2020-05-08,189,200,0.004,0.0
+jab,jab@users.noreply.github.com,21,0,14,2017-04-07,2020-08-23,107,15,0.0038,0.0
+Simon Sapin,simon.sapin@exyr.org,18,2,1,2010-05-31,2012-07-12,93,31,0.0032,0.1111
+florentx,florent.xicluna@gmail.com,17,0,1,2010-04-20,2012-04-12,106,89,0.0031,0.0
+lord63,lord63.j@gmail.com,17,0,0,2014-05-11,2016-02-04,38,29,0.0031,0.0
+Adam Byrtek,adambyrtek@gmail.com,13,0,0,2015-03-29,2015-09-28,309,225,0.0023,0.0
+Dag Odenhall,dag.odenhall@gmail.com,13,1,0,2010-06-02,2011-01-12,88,32,0.0023,0.0769
+Petr Zemek,s3rvac@gmail.com,12,0,0,2014-10-27,2014-10-27,26,28,0.0022,0.0
+Phil Schaf,flying-sheep@web.de,12,2,0,2014-12-23,2015-04-11,376,157,0.0022,0.1667
+dawran6,dawran6@gmail.com,10,0,0,2016-06-03,2017-05-23,226,21,0.0018,0.0
+Priit Laes,plaes@plaes.org,9,0,0,2010-08-01,2012-08-01,126,35,0.0016,0.0
+chengkang,1412950785@qq.com,9,2,0,2018-09-17,2018-12-23,50,33,0.0016,0.2222
+Eugene M. Kim,eugene.kim@ntti3.com,8,0,1,2017-06-14,2017-06-14,69,35,0.0014,0.0
+Matt Cooper,mattc@xbox.com,8,1,0,2019-05-04,2019-05-04,151,63,0.0014,0.125
+Tully Rankin,tullyrankin@gmail.com,7,0,0,2017-05-22,2017-05-22,33,11,0.0013,0.0
+wgwz,klawlor419@gmail.com,7,0,0,2016-12-30,2017-04-02,298,180,0.0013,0.0
+Aaron Kavlie,akavlie@gmail.com,6,0,1,2011-03-14,2011-04-27,20,13,0.0011,0.0
+Alexander Pantyukhin,apantykhin@gmail.com,6,0,0,2015-03-24,2015-06-17,64,43,0.0011,0.0
+Anton Sarukhanov,code@ant.sr,6,0,1,2016-06-02,2017-05-22,88,25,0.0011,0.0
+Daniel Pope,mauve@mauveweb.co.uk,6,2,0,2019-05-31,2019-05-31,144,76,0.0011,0.3333
+David Baumgold,david@davidbaumgold.com,6,0,2,2019-05-06,2019-05-19,3912,3561,0.0011,0.0
+Frank Yu,withyuxiaoy@gmail.com,6,0,0,2021-06-18,2021-07-07,22,22,0.0011,0.0
+Hendrik Makait,hendrik.makait@googlemail.com,6,0,0,2017-05-22,2017-05-25,303,131,0.0011,0.0
+Kyle Lawlor,wgwz@users.noreply.github.com,6,1,0,2016-07-05,2016-10-30,1517,1250,0.0011,0.1667
+Lowell Abbott,lowell.abbott@gmail.com,6,0,0,2017-05-22,2017-05-25,207,116,0.0011,0.0
+Mieszko,mieszko.chowaniec@gmail.com,6,0,0,2014-11-03,2014-11-12,18,18,0.0011,0.0
+Sven-Hendrik Haase,sh@lutzhaase.com,6,0,0,2012-07-04,2014-12-02,17,42,0.0011,0.0
+matt swanson,mdswanson@sep.com,6,0,0,2011-03-13,2011-03-13,74,77,0.0011,0.0
+Adam Zapletal,adamzap@gmail.com,5,0,0,2010-06-28,2010-06-28,50,49,0.0009,0.0
+Anthony Plunkett,anthony@thefort.org,5,0,2,2017-05-24,2018-06-13,180,10,0.0009,0.0
+Chris Rebert,code@rebertia.com,5,0,0,2015-02-05,2015-02-06,29,5,0.0009,0.0
+Daniel Haaker,d.haaker@gmail.com,5,0,0,2010-10-28,2010-10-29,6,6,0.0009,0.0
+INADA Naoki,methane@users.noreply.github.com,5,0,0,2014-07-07,2014-12-18,18,16,0.0009,0.0
+Jeffrey Finkelstein,jeffrey.finkelstein@gmail.com,5,0,0,2011-06-26,2012-10-05,85,24,0.0009,0.0
+Jimmy McCarthy,james.mccarthy@corvisa.com,5,0,1,2015-06-08,2015-09-14,60,10,0.0009,0.0
+Jochen Kupperschmidt,homework@nwsnet.de,5,0,0,2013-08-11,2019-11-13,5,5,0.0009,0.0
+Justin Quick,justquick@gmail.com,5,0,0,2010-04-12,2010-07-02,1694,1623,0.0009,0.0
+Matt Campbell,mattcampbell@pobox.com,5,0,0,2010-06-26,2010-06-26,129,133,0.0009,0.0
+Matt Wright,matt@nobien.net,5,0,0,2013-08-07,2014-10-20,124,4,0.0009,0.0
+Maxim G. Ivanov,ivanovmg@gmail.com,5,0,0,2022-12-21,2023-02-09,10,6,0.0009,0.0
+Ori Livneh,ori.livneh@gmail.com,5,0,0,2011-06-25,2011-06-25,141,143,0.0009,0.0
+Pedro Algarvio,pedro@algarvio.me,5,0,1,2010-10-22,2011-08-31,252,9,0.0009,0.0
+Sven-Hendrik Haase,svenstaro@gmail.com,5,1,0,2016-12-19,2017-03-16,24,4,0.0009,0.2
+max demian,mikar@gmx.de,5,0,0,2014-03-15,2014-03-15,14,14,0.0009,0.0
+Abhijeet Kasurde,akasurde@redhat.com,4,0,3,2015-10-20,2015-11-01,13,18,0.0007,0.0
+Alex Couper,alex.couper@glassesdirect.com,4,0,0,2013-02-22,2013-02-22,21,21,0.0007,0.0
+Alex Hedges,ahedges@isi.edu,4,0,0,2021-05-15,2021-05-17,36,11,0.0007,0.0
+Antonio Larrosa,larrosa@kde.org,4,2,0,2017-03-23,2017-04-07,44,17,0.0007,0.5
+Bruce Sutherland,bruces1@gmail.com,4,0,0,2015-01-21,2015-01-22,20,19,0.0007,0.0
+Diggory Blake,diggsey@googlemail.com,4,0,0,2017-03-23,2017-03-31,62,4,0.0007,0.0
+Dmitry Shevchenko,dmishe@gmail.com,4,0,0,2012-02-24,2012-04-08,124,6,0.0007,0.0
+EtiennePelletier,etpelletier93@hotmail.com,4,0,0,2019-05-06,2023-04-24,24,150,0.0007,0.0
+FND,fnd@fnd-oda.(none),4,0,0,2011-12-24,2012-01-31,98,99,0.0007,0.0
+Kevin Burke,kevin@twilio.com,4,0,0,2012-03-11,2013-08-04,54,38,0.0007,0.0
+Leonardo Giordani,giordani.leonardo@gmail.com,4,0,0,2020-06-21,2020-06-23,9,14,0.0007,0.0
+Max,garbados@gmail.com,4,0,0,2012-03-12,2012-03-12,267,245,0.0007,0.0
+Miguel Grinberg,miguel.grinberg@gmail.com,4,1,0,2017-06-15,2021-05-28,93,19,0.0007,0.25
+MikeTheReader,mlundin617@gmail.com,4,0,0,2017-05-22,2017-05-23,80,50,0.0007,0.0
+Ned Jackson Lovely,njl@njl.us,4,0,1,2012-03-12,2012-03-12,14,13,0.0007,0.0
+Pedro Torcatt,pedrotorcattsoto@gmail.com,4,1,0,2021-09-22,2022-07-11,8,7,0.0007,0.25
+RamiC,rami.chousein@gmail.com,4,0,0,2016-06-02,2016-06-08,88,14,0.0007,0.0
+cerickson,basicsafty@gmail.com,4,0,1,2017-05-22,2017-05-23,138,90,0.0007,0.0
+wilsaj,wilson.andrew.j+github@gmail.com,4,0,1,2011-06-21,2012-03-12,3,3,0.0007,0.0
+Alex Vykalyuk,alekzvik@gmail.com,3,0,0,2012-04-21,2012-05-14,2,2,0.0005,0.0
+Andrew Arendt,andrewarendt@gmail.com,3,1,0,2016-09-08,2017-01-10,11,9,0.0005,0.3333
+Christian Becker,christian@dabecka.de,3,1,0,2015-07-15,2015-07-16,16,4,0.0005,0.3333
+Christopher Grebs,cg@webshox.org,3,0,0,2010-06-27,2010-06-27,152,7,0.0005,0.0
+Dave Barker,david@dbark.co.uk,3,0,0,2016-06-14,2016-06-15,20,3,0.0005,0.0
+Dave Shawley,daveshawley@gmail.com,3,1,0,2012-03-01,2012-03-12,55,7,0.0005,0.3333
+Dilan Coss,dilanarma@hotmail.com,3,0,0,2018-05-28,2018-06-11,6,2,0.0005,0.0
+Finbarr O'Callaghan,finbarr.ocallaghan@gmail.com,3,0,0,2012-09-06,2012-09-06,20,20,0.0005,0.0
+Gabriel Saldanha,gabrielcrsaldanha@gmail.com,3,0,0,2018-06-27,2018-06-29,3,7,0.0005,0.0
+Georg Brandl,georg@python.org,3,0,0,2010-05-30,2010-11-08,30,28,0.0005,0.0
+Hsiaoming Yang,sopheryoung@gmail.com,3,0,2,2017-03-07,2017-08-14,11,8,0.0005,0.0
+Isaac To,candleindark@users.noreply.github.com,3,0,0,2020-02-06,2020-02-06,5,4,0.0005,0.0
+Jarek Piórkowski,jarek@piorkowski.ca,3,1,0,2018-11-12,2018-11-13,69,6,0.0005,0.3333
+Kevin Kirsche,kevin.kirsche@one.verizon.com,3,0,0,2021-10-12,2022-08-22,16,13,0.0005,0.0
+Kiss György,kissgyorgy@me.com,3,0,0,2015-04-26,2016-06-25,98,13,0.0005,0.0
+Marc Abramowitz,marc@marc-abramowitz.com,3,0,0,2012-05-27,2014-11-29,35,11,0.0005,0.0
+Max Countryman,maxc@me.com,3,0,0,2012-11-05,2012-11-12,3,3,0.0005,0.0
+Michał Bartoszkiewicz,mbartoszkiewicz@gmail.com,3,2,0,2011-07-12,2011-09-17,6,4,0.0005,0.6667
+Miguel Grinberg,miguelgrinberg50@gmail.com,3,2,0,2014-05-09,2016-05-04,30,7,0.0005,0.6667
+Neil Grey,neil.grey@shotgunsoftware.com,3,0,0,2017-05-22,2017-05-22,121,112,0.0005,0.0
+Paul McMillan,paul.mcmillan@nebula.com,3,0,0,2012-02-26,2012-07-26,5,5,0.0005,0.0
+Paulo Bu,p.bu@tmg.nl,3,0,0,2014-08-28,2014-09-14,35,16,0.0005,0.0
+Rene A. Zelaya,rene.zelaya.f@gmail.com,3,0,1,2017-05-23,2017-05-23,43,43,0.0005,0.0
+Sebastien Estienne,sebastien.estienne@dailymotion.com,3,0,0,2010-04-25,2010-04-25,76,17,0.0005,0.0
+Sourya Vatsyayan,souryavatsyayan@gmail.com,3,0,0,2015-01-03,2015-01-04,201,205,0.0005,0.0
+ThomasWaldmann,tw-public@gmx.de,3,0,0,2011-07-10,2011-09-30,3,3,0.0005,0.0
+Tony Narlock,tony@git-pull.com,3,0,0,2012-10-19,2017-06-12,20,5,0.0005,0.0
+Yourun-Proger,shkrobov.yura@mail.ru,3,2,0,2021-06-16,2022-07-13,34,6,0.0005,0.6667
+Zhao Xiaohong,mrluanma@gmail.com,3,0,0,2010-05-13,2010-08-15,6,6,0.0005,0.0
+accraze,accraze@gmail.com,3,0,0,2015-12-09,2017-12-14,19,3,0.0005,0.0
+awsum,comrad.awsum@gmail.com,3,0,0,2012-01-07,2012-02-21,10,4,0.0005,0.0
+jackwardell,jackwardell@me.com,3,1,0,2020-04-16,2020-07-28,472,290,0.0005,0.3333
+jgraeme,jgraeme+git@gmail.com,3,0,0,2010-06-10,2010-08-03,33,33,0.0005,0.0
+mvantellingen,michaelvantellingen@gmail.com,3,0,0,2011-01-23,2011-03-11,99,3,0.0005,0.0
+wim glenn,wim.glenn@gmail.com,3,0,0,2018-04-26,2018-04-26,3,1,0.0005,0.0
+xtreak,tir.karthi@gmail.com,3,1,0,2018-12-29,2020-10-10,21,17,0.0005,0.3333
+Aadi Bajpai,me@aadibajpai.me,2,0,0,2019-07-07,2019-07-08,9,11,0.0004,0.0
+"Aaron Hall, MBA",aaronchall@yahoo.com,2,0,0,2018-04-30,2018-04-30,2,2,0.0004,0.0
+Abdur-Rahmaan Janhangeer,cryptolabour@gmail.com,2,0,0,2019-04-03,2022-11-27,3,1,0.0004,0.0
+Adam Chainz,me@adamj.eu,2,0,0,2016-05-29,2019-03-23,10,10,0.0004,0.0
+Aku Kotkavuo,aku@hibana.net,2,0,0,2010-07-28,2010-07-28,81,84,0.0004,0.0
+Alan Hamlett,alan.hamlett@gmail.com,2,0,0,2015-06-30,2015-06-30,49,13,0.0004,0.0
+Alex Kahan,alex@zerofox.com,2,0,0,2016-10-31,2016-11-03,18,17,0.0004,0.0
+Alexander Pantyukhin,alexander.pantyukhin@fastdev.se,2,1,0,2015-03-23,2015-03-23,32,8,0.0004,0.5
+Andrew Plummer,plummer574@gmail.com,2,0,0,2014-03-26,2014-03-26,6,9,0.0004,0.0
+Anthony Sottile,asottile@umich.edu,2,1,0,2019-07-01,2019-07-01,471,433,0.0004,0.5
+Armin Ronacher,mitsuhiko@nausicaa.local,2,0,0,2010-04-08,2010-04-09,557,32,0.0004,0.0
+AvivC,avivcohn123@yahoo.com,2,0,0,2015-12-27,2016-01-05,11,8,0.0004,0.0
+Baiju M,baiju.m.mail@gmail.com,2,0,0,2011-02-20,2013-01-04,2,3,0.0004,0.0
+Ben Rousch,brousch@gmail.com,2,0,0,2012-06-12,2012-08-17,4,3,0.0004,0.0
+Benjamin Dopplinger,b.dopplinger@gmail.com,2,0,0,2016-05-09,2016-09-19,6,5,0.0004,0.0
+Bill Mill,bill.mill@gmail.com,2,0,0,2013-07-31,2014-09-21,14,14,0.0004,0.0
+BobStevens,rpstevens@gmail.com,2,0,0,2013-06-27,2013-06-27,2,2,0.0004,0.0
+Brandon Stafford,brandon@pingswept.org,2,0,0,2011-08-04,2011-08-05,5,4,0.0004,0.0
+Bruno Rocha,rochacbruno@gmail.com,2,0,0,2018-04-18,2018-08-31,29,5,0.0004,0.0
+Bryan Stitt,bryan@stitthappens.com,2,0,0,2014-09-19,2014-09-19,7,2,0.0004,0.0
+Camilo,camilo.jimenezc@gmail.com,2,0,0,2017-12-14,2017-12-14,8,1,0.0004,0.0
+Carlos E. Garcia,carlos@cgarcia.org,2,0,0,2014-04-23,2014-09-09,5,5,0.0004,0.0
+Christian Stade-Schuldt,tafkasorg@yahoo.de,2,0,0,2017-05-23,2017-05-24,1233,1261,0.0004,0.0
+Christopher Su,christophersu9@gmail.com,2,0,0,2013-09-19,2013-10-22,4,2,0.0004,0.0
+Clenimar Filemon,clenimar.filemon@gmail.com,2,0,0,2016-10-31,2016-11-01,7,6,0.0004,0.0
+Daniel Opitz,daniel.opitz@mailbox.org,2,0,0,2018-05-03,2018-05-03,14,2,0.0004,0.0
+Daniel Quinn,danielquinn@users.noreply.github.com,2,0,0,2016-04-08,2016-04-11,2,2,0.0004,0.0
+Ed Burnett,eburnett@gmail.com,2,0,0,2013-03-26,2013-03-26,3,2,0.0004,0.0
+Fadhel_Chaabane,fadhel.chaabane@hmhco.com,2,0,0,2018-01-23,2018-01-23,62,5,0.0004,0.0
+Frédéric Chapoton,fchapoton2@gmail.com,2,0,0,2016-05-20,2016-05-31,7,5,0.0004,0.0
+Giampaolo Eusebi,giampaolo.eusebi@gmail.com,2,0,0,2016-06-04,2016-06-04,63,15,0.0004,0.0
+Henry Kobin,henry.kobin@gmail.com,2,0,0,2020-10-11,2021-10-25,8,5,0.0004,0.0
+Hyunchel Kim,hyunchelkim@utexas.edu,2,0,0,2016-06-02,2016-06-05,25,3,0.0004,0.0
+INADA Naoki,inada-n@klab.com,2,0,0,2014-10-15,2014-10-15,43,1,0.0004,0.0
+Ian Connolly,ian@connolly.io,2,0,0,2014-05-11,2014-05-13,4,4,0.0004,0.0
+James Saryerwinnie,jls.npi@gmail.com,2,1,0,2012-03-11,2012-03-12,96,71,0.0004,0.5
+Jannis Leidel,jannis@leidel.info,2,1,0,2016-05-16,2016-11-15,150,2,0.0004,0.5
+Jarek Lipski,pub@loomchild.net,2,0,0,2018-09-19,2018-09-19,2,2,0.0004,0.0
+Jim Rollenhagen,jim@jimrollenhagen.com,2,0,0,2011-11-05,2011-11-05,5,3,0.0004,0.0
+John Moutafis,jg2moutafis@gmail.com,2,0,0,2017-06-23,2017-06-26,0,21,0.0004,0.0
+Jon S. Stumpf,jon.stumpf@gmail.com,2,0,0,2019-05-31,2019-05-31,130,98,0.0004,0.0
+Jonah Lawrence,jonah@freshidea.com,2,0,0,2022-10-30,2022-10-30,16,4,0.0004,0.0
+Jonas Gröger,jonas.groeger@gmail.com,2,0,0,2015-08-22,2015-08-22,18,9,0.0004,0.0
+Jonathan Como,jonathan.como@gmail.com,2,0,0,2014-12-15,2014-12-15,8,6,0.0004,0.0
+Justin W. Flory,git@jwf.io,2,0,0,2018-07-11,2018-07-11,26,17,0.0004,0.0
+Kevin Yap,me@kevinyap.ca,2,0,0,2014-12-12,2014-12-12,101,99,0.0004,0.0
+Kyle Wild,kyle@kylewild.com,2,0,0,2011-10-23,2011-10-23,4,4,0.0004,0.0
+Marat Sharafutdinov,decaz89@gmail.com,2,0,0,2019-10-14,2021-05-25,14,7,0.0004,0.0
+Marian Sigler,mariansigler@gmail.com,2,0,0,2010-05-25,2010-05-25,2,2,0.0004,0.0
+Mark Slater,mark.slater@gmail.com,2,0,0,2014-06-29,2014-06-29,2,2,0.0004,0.0
+Markus Heidelberg,m.heidelberg@cab.de,2,0,0,2025-12-17,2026-01-20,3,9,0.0004,0.0
+Martijn Pieters,mj@zopatista.com,2,1,0,2015-03-23,2015-03-23,46,8,0.0004,0.5
+Martin Michlmayr,tbm@cyrius.com,2,0,0,2019-02-23,2019-02-24,7,7,0.0004,0.0
+Mathias J. Hennig,mathias@adblockplus.org,2,0,0,2015-07-22,2015-07-27,9,18,0.0004,0.0
+Matt Dawson,matthewtdawson@gmail.com,2,0,0,2011-03-14,2012-03-12,85,50,0.0004,0.0
+Matt Iversen,teh.ivo@gmail.com,2,0,0,2014-01-11,2014-02-11,41,30,0.0004,0.0
+Matt Robenolt,matt@ydekproductions.com,2,0,0,2016-03-27,2019-01-03,63,6,0.0004,0.0
+MeViMo,florianlap2@gmail.com,2,0,0,2022-04-08,2022-04-13,5,5,0.0004,0.0
+Michael Bikovitsky,moshe.biko@gmail.com,2,0,0,2013-09-07,2013-09-07,4,2,0.0004,0.0
+Michael Recachinas,mgr3yp@virginia.edu,2,0,0,2016-10-01,2016-10-12,56,5,0.0004,0.0
+Mihir Singh,me@mihirsingh.com,2,0,0,2014-04-16,2014-04-16,90,18,0.0004,0.0
+Mikael Åhlén,mikael.ahlen@gmail.com,2,0,0,2013-12-31,2013-12-31,56,21,0.0004,0.0
+Mitchell Peabody,mitchell.peabody@qrclab.com,2,0,0,2012-10-16,2012-10-17,1,3,0.0004,0.0
+Natan,kuyanatan.nlao@gmail.com,2,0,0,2012-04-17,2012-05-30,5,5,0.0004,0.0
+Ngalim Siregar,ngalim.siregar@gmail.com,2,0,0,2017-12-03,2017-12-03,3,4,0.0004,0.0
+Nick Luchsinger,nluchs@users.noreply.github.com,2,0,0,2014-09-27,2014-09-27,12,12,0.0004,0.0
+Nick Pope,nick.pope@flightdataservices.com,2,2,0,2018-04-19,2018-04-19,21,5,0.0004,1.0
+Oliver Beattie,oliver@obeattie.com,2,0,1,2013-09-09,2013-09-09,1,1,0.0004,0.0
+Ondřej Nový,ondrej.novy@firma.seznam.cz,2,0,0,2017-01-13,2018-09-18,6,3,0.0004,0.0
+Pamela Fox,pamela.fox@gmail.com,2,0,0,2023-03-31,2023-07-01,2,1,0.0004,0.0
+Pascal Corpet,pascal@bayesimpact.org,2,0,0,2021-05-24,2021-05-31,41,14,0.0004,0.0
+Paul Brown,paul90brown@gmail.com,2,0,0,2016-12-30,2016-12-30,20,4,0.0004,0.0
+Prachi Shirish Khadke,pskhadke@us.ibm.com,2,0,0,2016-06-02,2016-06-02,25,5,0.0004,0.0
+Ramiro Gómez,web@ramiro.org,2,0,0,2012-06-17,2012-07-21,3,4,0.0004,0.0
+Raphael Deem,raphael.deem@gmail.com,2,0,0,2016-12-21,2017-01-17,22,18,0.0004,0.0
+Resistor-git,57943791+resistor-git@users.noreply.github.com,2,0,0,2023-10-28,2023-10-28,1,1,0.0004,0.0
+Ronny Pfannschmidt,ronny.pfannschmidt@gmx.de,2,0,0,2010-07-26,2011-05-08,4,6,0.0004,0.0
+Ryan Backman,ryan@ryanbackman.net,2,0,0,2016-06-02,2016-06-06,6,1,0.0004,0.0
+Sean Vieira,thelastfool@gmail.com,2,0,0,2012-04-09,2013-09-03,2,2,0.0004,0.0
+Shipeng Feng,fsp261@gmail.com,2,1,0,2014-06-15,2016-04-02,5,5,0.0004,0.5
+Stephane Wirtel,stephane@wirtel.be,2,0,0,2010-07-29,2019-07-10,2,2,0.0004,0.0
+Tery Lim,kumabotz@users.noreply.github.com,2,0,0,2016-11-02,2016-11-02,4,3,0.0004,0.0
+Timo Furrer,tuxtimo@gmail.com,2,0,0,2015-10-24,2015-10-24,40,8,0.0004,0.0
+Tommaso Allevi,tomallevi@gmail.com,2,0,0,2014-01-11,2014-01-11,2,2,0.0004,0.0
+Torstein Krause Johansen,torstein.k.johansen@gmail.com,2,0,0,2015-03-31,2015-03-31,6,2,0.0004,0.0
+Vik,v1k@protonmail.com,2,0,0,2018-04-27,2018-04-27,2,2,0.0004,0.0
+Wang Haowei,hwwangwang@gmail.com,2,0,0,2014-12-25,2015-05-20,3,2,0.0004,0.0
+Winston Kouch,kwinston05@gmail.com,2,0,0,2015-03-11,2015-03-12,11,0,0.0004,0.0
+Wouter Van Hemel,wouter-github@publica.duodecim.org,2,1,0,2013-09-04,2013-09-06,44,0,0.0004,0.5
+Zev Averbach,zev@averba.ch,2,0,0,2016-06-03,2016-08-20,36,30,0.0004,0.0
+agentultra,james@agentultra.com,2,0,0,2010-09-10,2010-10-06,22,1,0.0004,0.0
+bovarysme,bovarysme@users.noreply.github.com,2,0,0,2017-05-23,2017-05-23,27,30,0.0004,0.0
+cclauss,cclauss@me.com,2,0,0,2019-01-25,2025-11-05,15,6,0.0004,0.0
+cgrinds,cgrinds@gmail.com,2,0,0,2010-04-20,2010-04-21,17,20,0.0004,0.0
+ekoka,verysimple@gmail.com,2,0,0,2012-04-21,2012-04-24,24,1,0.0004,0.0
+hankhank10,m.a.hankinson@gmail.com,2,0,0,2022-06-23,2022-06-26,20,2,0.0004,0.0
+jphilipsen05,jphilipsen@georgefox.edu,2,1,0,2016-06-02,2016-06-03,30,4,0.0004,0.5
+laggardkernel,laggardkernel@gmail.com,2,0,0,2021-05-12,2021-06-01,5,2,0.0004,0.0
+lecovi,leandro.colombo@mercadolibre.com,2,0,0,2022-05-02,2022-05-02,68,11,0.0004,0.0
+lkk7,lukaszlapinski7@gmail.com,2,2,0,2026-07-14,2026-07-14,23,5,0.0004,1.0
+mattc41190,mattc41190@gmail.com,2,0,0,2020-03-24,2020-03-25,2,2,0.0004,0.0
+ongopongo,53710895+ongopongo@users.noreply.github.com,2,0,0,2020-02-28,2020-08-26,2,2,0.0004,0.0
+soulseekah,gennady@kovshenin.com,2,0,0,2012-11-03,2012-11-05,10,3,0.0004,0.0
+tristan fisher,code@tristanfisher.com,2,0,0,2017-06-09,2017-06-09,50,2,0.0004,0.0
+unknown,c:\users\cgrinds\appdata\roaming\the bat!,2,0,0,2010-04-20,2010-04-26,34,4,0.0004,0.0
+venus,venus@venusworld.cn,2,0,0,2019-01-12,2019-01-12,2,2,0.0004,0.0
+=,=,1,0,0,2013-03-26,2013-03-26,7,7,0.0002,0.0
+A Brooks,zab1000+github@gmail.com,1,0,0,2019-05-14,2019-05-14,14,14,0.0002,0.0
+ADITYA SAH,134919531+adityasah104@users.noreply.github.com,1,0,0,2026-01-25,2026-01-25,5,3,0.0002,0.0
+AJ Jordan,alex@strugee.net,1,0,0,2025-05-18,2025-05-18,1,1,0.0002,0.0
+Aaron Schumacher,ajschumacher@gmail.com,1,0,0,2014-08-28,2014-08-28,1,1,0.0002,0.0
+Aayush Kasurde,aayush.kasurde@gmail.com,1,0,0,2015-07-12,2015-07-12,3,0,0.0002,0.0
+Abhinav,abhinav.sagar2016@vitstudent.ac.in,1,0,0,2019-04-23,2019-04-23,17,4,0.0002,0.0
+Abhinav Sagar,40603139+abhinavsagar@users.noreply.github.com,1,0,0,2019-06-30,2019-06-30,1,1,0.0002,0.0
+Adam Dangoor,adamdangoor@gmail.com,1,0,0,2023-03-26,2023-03-26,1,1,0.0002,0.0
+Adam Geitgey,ageitgey@gmail.com,1,0,0,2017-04-04,2017-04-04,1,1,0.0002,0.0
+Adam Obeng,github@binaryeagle.com,1,0,0,2013-08-24,2013-08-24,1,0,0.0002,0.0
+Adam Walsh,adamtwalsh@gmail.com,1,0,0,2018-11-07,2018-11-07,23,20,0.0002,0.0
+Adarsh Sharma,sharmaadarsh563@gmail.com,1,1,0,2018-10-11,2018-10-11,19,3,0.0002,1.0
+Aditya,code.aditya@gmail.com,1,0,0,2018-10-27,2018-10-27,17,17,0.0002,0.0
+Afik,aphex@aphex.cx,1,0,0,2013-12-16,2013-12-16,3,3,0.0002,0.0
+Afonso Queirós,afonso.queiros@deliveryhero.com,1,0,0,2016-09-05,2016-09-05,3,3,0.0002,0.0
+Akai Kitsune,open.standards.needed@gmail.com,1,0,0,2012-07-16,2012-07-16,14,0,0.0002,0.0
+Akbar Ibrahim,iakbar@gmail.com,1,0,0,2016-09-08,2016-09-08,1,1,0.0002,0.0
+Akinola Abiodun Emmanuel,akinolaemmanuel49@gmail.com,1,0,0,2023-10-07,2023-10-07,5,1,0.0002,0.0
+Akshar Raaj,akshar@agiliq.com,1,0,0,2013-05-03,2013-05-03,1,1,0.0002,0.0
+Alan Swenson,alan@alanswenson.dev,1,0,0,2020-06-05,2020-06-05,3,3,0.0002,0.0
+Alejandro Mantecon Guillen,alemangui@gmail.com,1,0,0,2017-08-25,2017-08-25,0,0,0.0002,0.0
+Alex Chan,alex@alexwlchan.net,1,0,0,2015-04-03,2015-04-03,6,6,0.0002,0.0
+Alex Morega,alex@grep.ro,1,0,0,2012-08-20,2012-08-20,1,1,0.0002,0.0
+Alex Pearce,alex@alexpearce.me,1,0,0,2014-02-05,2014-02-05,1,1,0.0002,0.0
+Alexander Thaller,alex.t@gmx.at,1,0,0,2013-04-05,2013-04-05,1,6,0.0002,0.0
+Alexey Shamrin,shamrin@gmail.com,1,0,0,2013-10-03,2013-10-03,2,0,0.0002,0.0
+Alexis Benoist,alexis-benoist@users.noreply.github.com,1,0,0,2018-08-24,2018-08-24,1,2,0.0002,0.0
+Alexis Metaireau,ametaireau@gmail.com,1,0,0,2011-08-13,2011-08-13,1,1,0.0002,0.0
+Alexis Svinartchouk,asvinartchouk@20minutes.fr,1,0,0,2013-10-04,2013-10-04,19,1,0.0002,0.0
+Ali Afshar,aafshar@gmail.com,1,0,0,2010-07-25,2010-07-25,1,1,0.0002,0.0
+Aliaksei Urbanski,mim@mim.pw,1,0,0,2019-10-19,2019-10-19,5,2,0.0002,0.0
+Aly Sivji,alysivji@gmail.com,1,0,0,2018-11-13,2018-11-13,25,0,0.0002,0.0
+Ameya Pandilwar,ameya-pandilwar@users.noreply.github.com,1,0,0,2016-06-22,2016-06-22,3,3,0.0002,0.0
+Amirreza A,45117218+amrear@users.noreply.github.com,1,0,0,2024-07-09,2024-07-09,1,1,0.0002,0.0
+Andre Wobst,wobsta@users.sourceforge.net,1,0,0,2010-06-15,2010-06-15,1,1,0.0002,0.0
+Andrew,andrew.brown.martin@gmail.com,1,0,0,2014-12-11,2014-12-11,2,1,0.0002,0.0
+Andrew Ash,ash211@gmail.com,1,0,0,2012-02-22,2012-02-22,1,1,0.0002,0.0
+Andrew Crouse,amcrouse@data-get.org,1,0,0,2018-11-12,2018-11-12,4,55,0.0002,0.0
+Andrew J Roth,andrew@andrewjroth.com,1,0,0,2021-05-12,2021-05-12,1,0,0.0002,0.0
+Andrey Kislyuk,kislyuk@gmail.com,1,0,0,2017-05-22,2017-05-22,0,2,0.0002,0.0
+Andrii Kolomoiets,andreyk.mad@gmail.com,1,0,0,2023-01-23,2023-01-23,1,1,0.0002,0.0
+Angeline,36949679+awijaya22@users.noreply.github.com,1,0,0,2021-06-07,2021-06-07,45,41,0.0002,0.0
+Antoine Catton,ac@figo.io,1,0,0,2016-06-28,2016-06-28,47,1,0.0002,0.0
+AntoineMath,antoine.mathu@gmail.com,1,0,0,2023-02-22,2023-02-22,23,5,0.0002,0.0
+Anton I. Sipos,aisipos@gmail.com,1,1,0,2012-03-12,2012-03-12,50,38,0.0002,1.0
+Archie Roller,archroller@users.noreply.github.com,1,1,0,2016-06-15,2016-06-15,1,4,0.0002,1.0
+Arie Marie 'Thomas' Dalleis,thomasoflight@lightfaced.org,1,0,0,2017-08-15,2017-08-15,2,2,0.0002,0.0
+Arnav Borborah,arnavborborah11@gmail.com,1,0,0,2019-08-15,2019-08-15,1,1,0.0002,0.0
+Arnout Engelen,arnout@bzzt.net,1,0,0,2023-10-20,2023-10-20,1,1,0.0002,0.0
+Asif Saif Uddin,auvipy@gmail.com,1,0,0,2022-12-01,2022-12-01,2,2,0.0002,0.0
+Augustus D'Souza,augiwan@users.noreply.github.com,1,0,0,2014-10-18,2014-10-18,2,2,0.0002,0.0
+Auke Willem Oosterhoff,orangetux@users.noreply.github.com,1,0,0,2016-08-03,2016-08-03,1,1,0.0002,0.0
+Austen D'Souza,austendsouza@users.noreply.github.com,1,0,0,2016-03-23,2016-03-23,1,1,0.0002,0.0
+Badhreesh,rao@grandperspective.de,1,0,0,2025-05-21,2025-05-21,6,8,0.0002,0.0
+Baptiste Fontaine,b@ptistefontaine.fr,1,0,0,2016-06-19,2016-06-19,3,3,0.0002,0.0
+Bart Broere,2715782+bartbroere@users.noreply.github.com,1,0,0,2020-10-21,2020-10-21,2,3,0.0002,0.0
+Bastian Hoyer,dafire@gmail.com,1,0,0,2011-07-06,2011-07-06,1,1,0.0002,0.0
+Ben,benruns@users.noreply.github.com,1,0,0,2017-03-08,2017-03-08,1,1,0.0002,0.0
+Ben Darnell,ben@bendarnell.com,1,0,0,2014-09-25,2014-09-25,0,22,0.0002,0.0
+Ben Huebscher,ben@hubtech.tv,1,0,0,2023-12-05,2023-12-05,2,2,0.0002,0.0
+Ben Jones,bjones@dresourcesgroup.com,1,0,0,2015-01-22,2015-01-22,24,3,0.0002,0.0
+Benjamin Liebald,benjaminliebald@gmail.com,1,0,0,2016-11-02,2016-11-02,17,3,0.0002,0.0
+Bhushan Mohanraj,50306448+bhushan-mohanraj@users.noreply.github.com,1,0,0,2023-01-06,2023-01-06,2,2,0.0002,0.0
+Bijan Vakili,bijan.vakili@cloverhealth.com,1,0,0,2017-07-07,2017-07-07,56,3,0.0002,0.0
+Bill Fienberg,billfienberg@users.noreply.github.com,1,0,0,2018-06-29,2018-06-29,1,1,0.0002,0.0
+Bo Bayles,bbayles@gmail.com,1,0,0,2022-04-25,2022-04-25,1,1,0.0002,0.0
+Bogdan Alexandru Marginean,bogdanmarginean@ymail.com,1,0,0,2017-10-19,2017-10-19,10,11,0.0002,0.0
+Bogdan Opanchuk,bogdan@opanchuk.net,1,0,0,2020-10-03,2020-10-03,29,1,0.0002,0.0
+Bojan Delić,bojan@delic.rs,1,1,0,2021-10-07,2021-10-07,2,8,0.0002,1.0
+Brandon Sandrowicz,brandon@sandrowicz.org,1,0,0,2015-03-27,2015-03-27,1,1,0.0002,0.0
+Brennan Vincello,brennanv03@gmail.com,1,0,0,2017-08-10,2017-08-10,5,0,0.0002,0.0
+Brett Gerry,brettgerry@gmail.com,1,0,0,2015-01-13,2015-01-13,3,3,0.0002,0.0
+Brett Johnson,brettj@google.com,1,0,0,2017-08-30,2017-08-30,1,1,0.0002,0.0
+Brian Welch,welch18@vt.edu,1,0,0,2016-02-19,2016-02-19,8,10,0.0002,0.0
+Briehan Lombaard,briehan.lombaard@gmail.com,1,0,0,2018-05-16,2018-05-16,4,4,0.0002,0.0
+Bruno Thalmann,mr.thalmann@gmail.com,1,0,0,2016-09-18,2016-09-18,1,1,0.0002,0.0
+Bryce Guinta,bryce.paul.guinta@gmail.com,1,0,0,2017-01-01,2017-01-01,1,1,0.0002,0.0
+Bulat Bochkariov,bulat@bochkariov.com,1,0,0,2014-05-20,2014-05-20,1,1,0.0002,0.0
+Caleb Bron,cbron@azcentral.com,1,0,0,2015-03-12,2015-03-12,1,1,0.0002,0.0
+Cameron Dahl,camnooten@gmail.com,1,0,0,2021-12-30,2021-12-30,0,12,0.0002,0.0
+Caratpine,bepox0531@gmail.com,1,0,0,2017-08-19,2017-08-19,13,0,0.0002,0.0
+Carlos Eduardo Rivera,cerivera@fastmail.fm,1,0,0,2015-01-16,2015-01-16,3,3,0.0002,0.0
+Carson Ip,carsonip@users.noreply.github.com,1,0,0,2019-01-18,2019-01-18,1,1,0.0002,0.0
+CasterWx,1325200471@qq.com,1,0,0,2018-12-08,2018-12-08,1,0,0.0002,0.0
+Catarina Bressan,arthur.bressan@adroll.com,1,0,0,2024-10-22,2024-10-22,1,1,0.0002,0.0
+Cenk Altı,cenkalti@gmail.com,1,0,0,2013-04-24,2013-04-24,2,2,0.0002,0.0
+Charles Chan,charleswhchan@users.noreply.github.com,1,0,0,2015-03-31,2015-03-31,1,0,0.0002,0.0
+Charles Ross,chivalry@mac.com,1,0,0,2019-04-24,2019-04-24,12,6,0.0002,0.0
+Charles-Axel Dein,ca@d3in.org,1,0,0,2014-03-05,2014-03-05,5,3,0.0002,0.0
+Chason Chaffin,cchaffin@mediatemple.net,1,0,0,2013-08-04,2013-08-04,32,2,0.0002,0.0
+Chenwei Xiao,chanvinxiao@163.com,1,0,0,2021-11-07,2021-11-07,1,1,0.0002,0.0
+Chris Edgemon,chrisedgemon@pegasusnews.com,1,0,0,2010-04-19,2010-04-19,58,58,0.0002,0.0
+Chris Hallacy,hallacy@openai.com,1,0,0,2022-05-02,2022-05-02,11,5,0.0002,0.0
+Chris Lamb,lamby@debian.org,1,0,0,2019-10-28,2019-10-28,1,0,0.0002,0.0
+Chris Rebert,github@rebertia.com,1,0,0,2013-07-22,2013-07-22,3,3,0.0002,0.0
+Chris Zimmerman,chris-zimmerman@live.com,1,0,0,2019-08-09,2019-08-09,1,1,0.0002,0.0
+Christoph Heer,christoph.heer@gmail.com,1,0,0,2012-01-17,2012-01-17,35,0,0.0002,0.0
+Christopher Bunn,b11.chris@gmail.com,1,0,0,2015-01-28,2015-01-28,1,1,0.0002,0.0
+Christopher Currie,christopher@currie.com,1,1,0,2011-08-30,2011-08-30,1,3,0.0002,1.0
+Christopher Nguyen,chrisngyn99@gmail.com,1,0,0,2020-07-11,2020-07-11,15,7,0.0002,0.0
+Christopher Sorenson,sorech02@gmail.com,1,0,0,2017-05-22,2017-05-22,20,1,0.0002,0.0
+Chuan Ma,chuan.ma@rubylife.com,1,0,0,2017-08-14,2017-08-14,1,1,0.0002,0.0
+Cody,purring@users.noreply.github.com,1,0,0,2016-10-14,2016-10-14,25,0,0.0002,0.0
+Cody Scott,cody.j.b.scott@gmail.com,1,0,0,2024-01-23,2024-01-23,4,1,0.0002,0.0
+Colin Adams,adamscolinc@gmail.com,1,0,0,2018-12-07,2018-12-07,4,3,0.0002,0.0
+Colin Adams,colin@recidiviz.org,1,0,0,2022-02-16,2022-02-16,2,1,0.0002,0.0
+Constantin,gruentee@users.noreply.github.com,1,0,0,2019-08-25,2019-08-25,1,1,0.0002,0.0
+CoolCat467,52022020+coolcat467@users.noreply.github.com,1,0,0,2024-11-18,2024-11-18,6,0,0.0002,0.0
+Corbin Simpson,mostawesomedude@gmail.com,1,0,0,2012-10-11,2012-10-11,23,0,0.0002,0.0
+Corey Goldberg,corey.goldberg@lookout.com,1,0,0,2016-05-03,2016-05-03,17,18,0.0002,0.0
+Corey Goldberg,cgoldberg@gmail.com,1,0,0,2016-05-04,2016-05-04,5,5,0.0002,0.0
+Cory Li,coryli@mit.edu,1,0,0,2011-11-02,2011-11-02,1,1,0.0002,0.0
+Craig Dennis,craig@idealist.org,1,0,0,2011-11-20,2011-11-20,3,3,0.0002,0.0
+Csirmaz Bendegúz,csirmazbendeguz@gmail.com,1,0,0,2019-07-30,2019-07-30,2,2,0.0002,0.0
+Cyker Way,cykerway@gmail.com,1,0,0,2018-10-29,2018-10-29,1,1,0.0002,0.0
+Daiana Marasquin,daiana.marasquin@gmail.com,1,0,0,2018-04-29,2018-04-29,4,2,0.0002,0.0
+DailyDreaming,lblauvel@ucsc.edu,1,0,0,2022-05-02,2022-05-02,8,1,0.0002,0.0
+DamianSkrzypczak,damian.piotr.skrzypczak@gmail.com,1,0,0,2019-05-03,2019-05-03,2,2,0.0002,0.0
+Dan Callahan,dan.callahan@gmail.com,1,0,0,2011-07-19,2011-07-19,2,2,0.0002,0.0
+Dan Mirsky,mirskiy@gmail.com,1,0,0,2022-06-09,2022-06-09,2,1,0.0002,0.0
+Dan Sully,dsully@linkedin.com,1,0,0,2016-06-02,2016-06-02,14,50,0.0002,0.0
+Daniel D. Beck,me@danieldbeck.com,1,0,0,2010-10-30,2010-10-30,5,5,0.0002,0.0
+Daniel Gerber,daniel.g.gerber@gmail.com,1,1,0,2011-01-06,2011-01-06,1,1,0.0002,1.0
+Daniel Isaac,danielbcbs2@gmail.com,1,0,0,2023-11-13,2023-11-13,3,1,0.0002,0.0
+Daniel Richman,main@danielrichman.co.uk,1,1,0,2013-08-17,2013-08-17,49,3,0.0002,1.0
+Daniel Thul,daniel.thul@gmail.com,1,0,0,2015-11-11,2015-11-11,1,1,0.0002,0.0
+Danny Sepler,dannysepler@gmail.com,1,0,0,2021-05-16,2021-05-16,16,27,0.0002,0.0
+Dave,d4d3vd4v3@users.noreply.github.com,1,0,0,2017-05-25,2017-05-25,1,1,0.0002,0.0
+Dave Chevell,chevell@gmail.com,1,1,0,2018-11-04,2018-11-04,22,6,0.0002,1.0
+Dave Morse,openmorse@users.noreply.github.com,1,0,0,2017-05-24,2017-05-24,103,85,0.0002,0.0
+David,39418842+cheesecake87@users.noreply.github.com,1,0,0,2024-11-06,2024-11-06,2,1,0.0002,0.0
+David Branner,brannerchinese@gmail.com,1,0,0,2014-05-30,2014-05-30,1,1,0.0002,0.0
+David Cole,david.cole@sohonet.com,1,0,0,2014-11-30,2014-11-30,1,1,0.0002,0.0
+David Hou,david.hou314@gmail.com,1,0,0,2016-04-02,2016-04-02,15,3,0.0002,0.0
+Davide Ceretti,dav.ceretti@gmail.com,1,0,0,2014-10-03,2014-10-03,21,0,0.0002,0.0
+Day Barr,github.com@daybarr.com,1,0,0,2013-10-25,2013-10-25,1,1,0.0002,0.0
+Deep R. Ode,ashdeepode@gmail.com,1,0,0,2020-07-03,2020-07-03,3,3,0.0002,0.0
+Dennis Chen,barracks510@gmail.com,1,0,0,2017-01-14,2017-01-14,5,5,0.0002,0.0
+Devon Mizelle,dev@devon.so,1,0,0,2013-02-17,2013-02-17,1,1,0.0002,0.0
+Diego Alberto Torres Quintanilla,diegoalbertotorres@gmail.com,1,0,0,2019-05-31,2019-05-31,8,3,0.0002,0.0
+Dillon Barnes,dillonb07dev@gmail.com,1,0,0,2022-08-17,2022-08-17,2,2,0.0002,0.0
+Doron Horwitz,doron@milktek.com,1,0,0,2019-09-24,2019-09-24,73,5,0.0002,0.0
+Dosenpfand,m@sad.bz,1,0,0,2022-11-27,2022-11-27,1,1,0.0002,0.0
+Dougal Matthews,dougal@dougalmatthews.com,1,0,0,2015-12-03,2015-12-03,1,1,0.0002,0.0
+Douglas Thor,dougthor42@users.noreply.github.com,1,0,0,2016-09-24,2016-09-24,4,4,0.0002,0.0
+Douglas Thor,doug.thor@gmail.com,1,0,0,2018-07-06,2018-07-06,42,0,0.0002,0.0
+Drew Vogel,dvogel@lukahn.sidejump.net,1,0,0,2011-03-09,2011-03-09,4,4,0.0002,0.0
+EJ Lee,hdformat@gmail.com,1,0,0,2014-06-02,2014-06-02,4,0,0.0002,0.0
+Earl C. Ruby III,earlruby@users.noreply.github.com,1,0,0,2022-07-08,2022-07-08,1,1,0.0002,0.0
+Ebonne Cabarrus,42730922+ebonnecab@users.noreply.github.com,1,0,0,2020-06-29,2020-06-29,245,288,0.0002,0.0
+Ebram Shehata,ebram96@gmail.com,1,0,0,2020-09-26,2020-09-26,1,1,0.0002,0.0
+Ed Brannin,edbrannin@gmail.com,1,1,0,2017-03-21,2017-03-21,3,1,0.0002,1.0
+Ed Brannin,ed.brannin@thomsonreuters.com,1,0,0,2017-03-21,2017-03-21,1,1,0.0002,0.0
+Edward Z. Yang,ezyang@cs.stanford.edu,1,1,0,2015-02-07,2015-02-07,2,6,0.0002,1.0
+Eido95,eido95@users.noreply.github.com,1,0,0,2019-08-13,2019-08-13,1,1,0.0002,0.0
+Elad Moshe,eladm26@gmail.com,1,0,0,2019-02-24,2019-02-24,41,24,0.0002,0.0
+Elahi-cs,elijahshellsanchez@outlook.com,1,0,0,2021-07-07,2021-07-07,2,2,0.0002,0.0
+Eliseo Ocampos,roskoff@gmail.com,1,0,0,2014-03-04,2014-03-04,1,0,0.0002,0.0
+Elliott King,8884571+elliott-king@users.noreply.github.com,1,0,0,2021-01-27,2021-01-27,1,1,0.0002,0.0
+Elton Law,eltonlaw296@gmail.com,1,0,0,2017-03-05,2017-03-05,2,2,0.0002,0.0
+Emil Sadek,esadek@hotmail.com,1,0,0,2021-08-08,2021-08-08,1,1,0.0002,0.0
+Emily Manders,manders.emily@gmail.com,1,0,0,2016-06-02,2016-06-02,2,0,0.0002,0.0
+Emlyn Price,emlyn.je.price@gmail.com,1,0,0,2019-01-04,2019-01-04,5,0,0.0002,0.0
+Eric Dill,edill@bnl.gov,1,0,0,2016-02-09,2016-02-09,1,1,0.0002,0.0
+Eric Radman,ericshane@eradman.com,1,0,0,2013-07-26,2013-07-26,27,6,0.0002,0.0
+Eric Yang,windfarer@gmail.com,1,0,0,2015-11-04,2015-11-04,1,1,0.0002,0.0
+Erik Rose,erik@mozilla.com,1,0,0,2012-12-11,2012-12-11,1,1,0.0002,0.0
+Erik Rose,grinch@grinchcentral.com,1,0,0,2014-04-28,2014-04-28,1,1,0.0002,0.0
+Eruvanos,maic@siemering.tech,1,0,0,2019-05-13,2019-05-13,26,5,0.0002,0.0
+Ethan Rogers,erogers6264@gmail.com,1,0,0,2016-03-11,2016-03-11,1,1,0.0002,0.0
+Evgeny Mozhaev,mozhaevevgeny@gmail.com,1,0,0,2023-03-04,2023-03-04,10,0,0.0002,0.0
+Evgeny Prigorodov,eprigorodov@gmail.com,1,0,0,2022-05-26,2022-05-26,47,11,0.0002,0.0
+Fantix King,fantix@uchicago.edu,1,1,0,2019-04-16,2019-04-16,29,6,0.0002,1.0
+Felix Hummel,git@felixhummel.de,1,0,0,2011-07-14,2011-07-14,3,2,0.0002,0.0
+Fernanda Guimarães,fernandaguimaraes28@gmail.com,1,0,0,2019-10-28,2019-10-28,8,2,0.0002,0.0
+Filip Ristić,filip@brdo.org,1,0,0,2012-03-20,2012-03-20,1,1,0.0002,0.0
+Filipe Filardi,filipefilardi@hotmail.com,1,0,0,2018-04-22,2018-04-22,1,0,0.0002,0.0
+Florian Sachs,florian.sachs@gmx.at,1,1,0,2017-01-08,2017-01-08,34,2,0.0002,1.0
+Ford Hurley,ford.hurley@gmail.com,1,0,0,2015-05-01,2015-05-01,2,0,0.0002,0.0
+Francisco Souza,francisco@franciscosouza.net,1,0,0,2010-10-31,2010-10-31,2,2,0.0002,0.0
+Frank Yu,1032897296@qq.com,1,0,0,2021-06-18,2021-06-18,3,3,0.0002,0.0
+Frankie Liu,frankieliu@doordash.com,1,0,0,2019-05-06,2019-05-06,15,2,0.0002,0.0
+Frost Ming,mianghong@gmail.com,1,0,0,2020-02-12,2020-02-12,3,1,0.0002,0.0
+Gaëtan Petit,petit.gaetan@gmail.com,1,0,0,2016-03-08,2016-03-08,2,2,0.0002,0.0
+Geoffrey Bauduin,geoffrey.bauduin@corp.ovh.com,1,0,0,2016-10-11,2016-10-11,1,1,0.0002,0.0
+George Waters,gwatersdev@gmail.com,1,0,0,2025-01-29,2025-01-29,5,1,0.0002,0.0
+Gerald Senarclens de Grancy,oss@senarclens.eu,1,0,0,2018-06-13,2018-06-13,2,0,0.0002,0.0
+Giles Thomas,giles@giles.net,1,0,0,2016-11-07,2016-11-07,1,0,0.0002,0.0
+Gilman Callsen,gilman.callsen@gmail.com,1,0,0,2014-10-13,2014-10-13,39,1,0.0002,0.0
+Grant Birkinbine,grant.birkinbine@gmail.com,1,0,0,2025-08-06,2025-08-06,16,3,0.0002,0.0
+Grant Wu,grantwwu@gmail.com,1,0,0,2017-06-02,2017-06-02,5,6,0.0002,0.0
+Gregory Pakosz,gregory.pakosz@gmail.com,1,0,0,2020-01-04,2020-01-04,1,3,0.0002,0.0
+GunWoo Choi,hardtack@users.noreply.github.com,1,0,0,2015-06-12,2015-06-12,1,1,0.0002,0.0
+Guriec Corbel,guirec.corbel@gmail.com,1,0,0,2014-01-24,2014-01-24,1,1,0.0002,0.0
+Gábor Lipták,gliptak@gmail.com,1,0,0,2016-12-28,2016-12-28,1,1,0.0002,0.0
+Hadley Rich,hads@nice.net.nz,1,0,0,2011-06-30,2011-06-30,1,1,0.0002,0.0
+Hampus Dunström,hampus@dunstrom.com,1,0,0,2018-04-27,2018-04-27,2,0,0.0002,0.0
+Harry Moreno,morenoh149@gmail.com,1,0,0,2017-12-08,2017-12-08,1,1,0.0002,0.0
+Hassam,hassamuddin20@gmail.com,1,1,0,2016-10-08,2016-10-08,1,1,0.0002,1.0
+Heisenberg,alimirmohammad.1386@gmail.com,1,0,0,2024-05-19,2024-05-19,1,1,0.0002,0.0
+Henry Chladil,henrycjc@users.noreply.github.com,1,0,0,2017-10-08,2017-10-08,4,0,0.0002,0.0
+Heungsub Lee,lee@heungsub.net,1,1,0,2010-08-20,2010-08-20,2,1,0.0002,1.0
+Hopsken,hopsken@users.noreply.github.com,1,0,0,2016-12-22,2016-12-22,7,3,0.0002,0.0
+Hugo Montenegro,hugo_montenegro@g.harvard.edu,1,0,0,2021-06-08,2021-06-08,1,1,0.0002,0.0
+Hynek Schlawack,hs@ox.cx,1,0,0,2025-10-14,2025-10-14,5,5,0.0002,0.0
+Hyunchel Kim,hyunchel@fashionmetric.com,1,0,0,2016-06-02,2016-06-02,2,0,0.0002,0.0
+Hyunchel Kim,hyunchel.inbox@gmail.com,1,0,0,2016-07-05,2016-07-05,14,11,0.0002,0.0
+Hyunjun Kim,kim@hyunjun.kr,1,0,0,2013-10-02,2013-10-02,1,1,0.0002,0.0
+INADA Naoki,songofacandy@gmail.com,1,0,0,2012-12-13,2012-12-13,4,5,0.0002,0.0
+Idris Raja,idris.raja@gmail.com,1,0,0,2015-02-19,2015-02-19,4,3,0.0002,0.0
+Ifiok Jr.,ifiokotung@gmail.com,1,0,0,2014-01-20,2014-01-20,1,1,0.0002,0.0
+Ignasi Bosch,me@ignasibosch.com,1,0,0,2018-10-18,2018-10-18,27,1,0.0002,0.0
+Igor Ghisi,igor@esss.com.br,1,0,0,2018-10-24,2018-10-24,154,145,0.0002,0.0
+Igor Kasianov,kasianov.igor@jiji.ng,1,0,0,2017-07-27,2017-07-27,2,2,0.0002,0.0
+Igor Mozharovsky,unix.nb@gmail.com,1,0,0,2013-06-23,2013-06-23,1,1,0.0002,0.0
+ImgBotApp,imgbothelp@gmail.com,1,0,0,2017-09-12,2017-09-12,0,0,0.0002,0.0
+Ioan Vancea,ionut@vioan.ro,1,0,0,2016-07-28,2016-07-28,1,1,0.0002,0.0
+Ionuț Arțăriși,mapleoin@users.noreply.github.com,1,0,0,2016-05-29,2016-05-29,1,1,0.0002,0.0
+Ionuț Ciocîrlan,jdxlark@gmail.com,1,0,0,2016-10-24,2016-10-24,1,1,0.0002,0.0
+Isaac Woodruff,47253116+isaacwoodruff@users.noreply.github.com,1,0,0,2022-09-02,2022-09-02,1,1,0.0002,0.0
+Ivan Sushkov,ivan.sushkov91@gmail.com,1,0,0,2022-05-02,2022-05-02,46,37,0.0002,0.0
+Ivan Velichko,mail4ostrovski@gmail.com,1,0,0,2015-11-20,2015-11-20,52,5,0.0002,0.0
+Ivo Danihelka,ivo@danihelka.net,1,0,0,2011-01-16,2011-01-16,1,1,0.0002,0.0
+Iyra Gaura,iyra72@gmail.com,1,0,0,2012-11-17,2012-11-17,1,1,0.0002,0.0
+Iztok Fister Jr,iztok@iztok-jr-fister.eu,1,0,0,2023-10-07,2023-10-07,1,1,0.0002,0.0
+Jaap Broekhuizen,mail@jaapbroekhuizen.nl,1,0,0,2017-09-06,2017-09-06,1,1,0.0002,0.0
+Jake Tanis,65047028+jaketanis@users.noreply.github.com,1,0,0,2024-05-21,2024-05-21,4,4,0.0002,0.0
+Jakub Stasiak,jakub@stasiak.at,1,0,0,2014-06-04,2014-06-04,26,24,0.0002,0.0
+James Addison,james@reciperadar.com,1,1,0,2025-03-10,2025-03-10,15,5,0.0002,1.0
+James Brewer,james@brwr.org,1,0,0,2014-08-25,2014-08-25,1,1,0.0002,0.0
+James Farrington,james@localhost.localdomain,1,1,0,2016-06-02,2016-06-02,10,1,0.0002,1.0
+James Farrington,jamestfarrington@gmail.com,1,0,0,2016-06-03,2016-06-03,13,1,0.0002,0.0
+James Warne,15948170+bebleo@users.noreply.github.com,1,0,0,2022-04-18,2022-04-18,11,1,0.0002,0.0
+JamesMRamm,105151517+jamesmramm@users.noreply.github.com,1,0,0,2024-05-02,2024-05-02,1,1,0.0002,0.0
+Jamie Grove,jamiegrove@gmail.com,1,0,0,2013-08-10,2013-08-10,15,0,0.0002,0.0
+Jamiu Salimon,salimonjamiu@yahoo.com,1,0,0,2020-10-15,2020-10-15,1,1,0.0002,0.0
+Jan Ferko,julyloov@gmail.com,1,0,0,2017-03-13,2017-03-13,4,4,0.0002,0.0
+Jason Brazeal,jsonbrazeal@users.noreply.github.com,1,0,0,2016-06-02,2016-06-02,9,3,0.0002,0.0
+Jason Davies,jason@jasondavies.com,1,0,0,2010-11-13,2010-11-13,17,17,0.0002,0.0
+Jason Moon,jsnmoon@me.com,1,0,0,2013-04-14,2013-04-14,1,1,0.0002,0.0
+Jeenu Viswambharan,jeenuv@gmail.com,1,0,0,2020-03-20,2020-03-20,3,3,0.0002,0.0
+Jeff Weber,jweber@cofront.net,1,0,0,2010-10-18,2010-10-18,2,1,0.0002,0.0
+Jeffrey D,literallyelvis@gmail.com,1,0,0,2014-07-29,2014-07-29,52,52,0.0002,0.0
+Jeremy Mayeres,jerr0328@gmail.com,1,0,0,2018-07-20,2018-07-20,6,4,0.0002,0.0
+Jeroendevr,jeroendevries@runbox.eu,1,0,0,2023-05-24,2023-05-24,2,2,0.0002,0.0
+Jerry Baker,jerry.baker@simpledove.com,1,0,0,2010-11-03,2010-11-03,1,1,0.0002,0.0
+Jesse Dubay,jesse@thefortytwo.net,1,0,0,2011-07-11,2011-07-11,1,1,0.0002,0.0
+Jesse Roberts,jesse@clearwateranalytics.com,1,0,0,2018-04-27,2018-04-27,1,1,0.0002,0.0
+Jesse Seldess,j_seldess@hotmail.com,1,0,0,2018-12-14,2018-12-14,2,2,0.0002,0.0
+Jet Sun,jet.joins.sun@gmail.com,1,0,0,2013-09-07,2013-09-07,1,1,0.0002,0.0
+Jihyeok Seo,me@limeburst.net,1,0,0,2014-07-06,2014-07-06,1,1,0.0002,0.0
+Jimmy Jia,tesrin@gmail.com,1,1,0,2018-11-01,2018-11-01,13,1,0.0002,1.0
+Jiri Kuncar,jiri.kuncar@gmail.com,1,0,0,2016-12-21,2016-12-21,10,1,0.0002,0.0
+Joe Esposito,joe.esposito@snapretail.com,1,0,0,2011-10-24,2011-10-24,4,0,0.0002,0.0
+Joe Friedl,stuff@joefriedl.net,1,0,0,2014-02-13,2014-02-13,1,1,0.0002,0.0
+Joel Perras,joel.perras@gmail.com,1,0,0,2011-09-14,2011-09-14,1,1,0.0002,0.0
+John Bodley,johnbodley@users.noreply.github.com,1,0,0,2017-03-11,2017-03-11,2,1,0.0002,0.0
+John Hobbs,john@velvetcache.org,1,0,0,2013-10-11,2013-10-11,7,7,0.0002,0.0
+John Still,john@jmsdvl.com,1,0,0,2016-07-02,2016-07-02,23,5,0.0002,0.0
+John Zeringue,jjz@twosigma.com,1,1,0,2019-05-31,2019-05-31,19,5,0.0002,1.0
+Jon Banafato,jon@jonafato.com,1,0,0,2015-05-09,2015-05-09,4,3,0.0002,0.0
+Jon Parise,jon@heartly.com,1,0,0,2012-03-19,2012-03-19,1,1,0.0002,0.0
+Josh,jowillia@gmail.com,1,0,0,2016-06-03,2016-06-03,21,0,0.0002,0.0
+Josh Holland,anowlcalledjosh@gmail.com,1,0,0,2018-02-12,2018-02-12,2,2,0.0002,0.0
+Josh Michael Karamuth,michael@confuzeus.com,1,1,0,2022-10-31,2022-10-31,56,0,0.0002,1.0
+Josh Rowe,josh@s-block.com,1,0,0,2017-02-23,2017-02-23,109,44,0.0002,0.0
+Josh Soref,jsoref@users.noreply.github.com,1,0,0,2016-08-29,2016-08-29,5,5,0.0002,0.0
+Joshua Bronson,jabronson@gmail.com,1,0,0,2021-05-02,2021-05-02,4,4,0.0002,0.0
+Joshua Carp,jm.carp@gmail.com,1,0,0,2015-06-02,2015-06-02,30,1,0.0002,0.0
+Josiah Philipsen,jphilipsen05@gmail.com,1,1,0,2016-06-02,2016-06-02,11,4,0.0002,1.0
+José Carlos García,quobit@users.noreply.github.com,1,0,0,2016-04-03,2016-04-03,18,18,0.0002,0.0
+José Oliveira,jose.j.p.oliveira.96@gmail.com,1,0,0,2016-12-04,2016-12-04,25,1,0.0002,0.0
+Joël Charles,joel.charles91@gmail.com,1,0,0,2016-09-26,2016-09-26,93,9,0.0002,0.0
+Juan Lara,jrltechwriting@gmail.com,1,0,0,2018-06-27,2018-06-27,1,1,0.0002,0.0
+Julen Ruiz Aizpuru,julenx@gmail.com,1,0,0,2014-05-07,2014-05-07,16,17,0.0002,0.0
+Junior Báez,juniorbaez01@gmail.com,1,0,0,2017-05-27,2017-05-27,5,2,0.0002,0.0
+Justin Bull,justin@wealthsimple.com,1,0,0,2022-05-19,2022-05-19,8,2,0.0002,0.0
+Justin Poehnelt,justin.poehnelt@gmail.com,1,0,0,2015-05-14,2015-05-14,1,1,0.0002,0.0
+Jürgen Gmach,juergen.gmach@googlemail.com,1,0,0,2021-12-16,2021-12-16,1,1,0.0002,0.0
+K900,me@0upti.me,1,0,0,2022-01-17,2022-01-17,15,6,0.0002,0.0
+Kai Chen,kaichen120@gmail.com,1,0,0,2020-05-31,2020-05-31,19,0,0.0002,0.0
+Kamil Kisiel,kamil@kamilkisiel.net,1,1,0,2012-03-24,2012-03-24,1,1,0.0002,1.0
+Kamil Wargula,kamil.wargula@allegro.pl,1,0,0,2018-06-20,2018-06-20,6,4,0.0002,0.0
+Kanak Kshetri,kanakkshetri@fastmail.fm,1,0,0,2011-03-31,2011-03-31,1,1,0.0002,0.0
+Karol Kuczmarski,karol.kuczmarski@gmail.com,1,0,0,2013-06-22,2013-06-22,23,1,0.0002,0.0
+Karuna Tata,karunatata63@gmail.com,1,0,0,2021-08-05,2021-08-05,5,1,0.0002,0.0
+Kasper Primdal Lauritzen,kplauritzen@users.noreply.github.com,1,0,0,2021-09-27,2021-09-27,1,1,0.0002,0.0
+Kevin Funk,k-funk@users.noreply.github.com,1,0,0,2014-09-19,2014-09-19,3,2,0.0002,0.0
+Kevin Kirsche,kev.kirsche+github@gmail.com,1,0,0,2021-09-14,2021-09-14,1,1,0.0002,0.0
+Kim Blomqvist,kblomqvist@iki.fi,1,0,0,2017-01-17,2017-01-17,1,1,0.0002,0.0
+Kristin Faner,seeksort@gmail.com,1,0,0,2019-10-05,2019-10-05,2,2,0.0002,0.0
+Kyle P. Johnson,kyle@kyle-p-johnson.com,1,0,0,2014-08-14,2014-08-14,4,4,0.0002,0.0
+Kyle Stevenson,kyle.stevenson94@gmail.com,1,0,0,2014-03-19,2014-03-19,1,1,0.0002,0.0
+Larivact,larivact@users.noreply.github.com,1,0,0,2017-03-17,2017-03-17,7,7,0.0002,0.0
+LarsMoons,lars.moons@student.uantwerpen.be,1,0,0,2022-04-08,2022-04-08,1,1,0.0002,0.0
+Latham Fell,latham@growers.ag,1,0,0,2020-02-10,2020-02-10,1,0,0.0002,0.0
+Laurens Van Houtven,_@lvh.cc,1,0,0,2012-07-01,2012-07-01,1,1,0.0002,0.0
+LeeW,weilee.rx@gmail.com,1,0,0,2019-05-06,2019-05-06,27,3,0.0002,0.0
+Leo Tindall,lfstindall@gmail.com,1,0,0,2016-06-14,2016-06-14,19,2,0.0002,0.0
+Levi Roth,levimroth@gmail.com,1,0,0,2017-05-23,2017-05-23,8,1,0.0002,0.0
+Lindsay Young,lindsay.n.young@gmail.com,1,0,0,2019-05-06,2019-05-06,76,0,0.0002,0.0
+Logan Wright,lwright.js@gmail.com,1,0,0,2019-06-12,2019-06-12,27,0,0.0002,0.0
+Lucas Werkmeister,mail@lucaswerkmeister.de,1,1,0,2023-04-25,2023-04-25,3,1,0.0002,1.0
+Luis Palacios,60991609+moondial-pal@users.noreply.github.com,1,0,0,2022-05-09,2022-05-09,4,112,0.0002,0.0
+Luit van Drongelen,me@luitvd.net,1,0,0,2011-06-29,2011-06-29,1,1,0.0002,0.0
+Makonede,61922615+makonede@users.noreply.github.com,1,0,0,2021-10-01,2021-10-01,1,1,0.0002,0.0
+Maksim Salau,maksim.salau@gmail.com,1,0,0,2022-09-14,2022-09-14,1,1,0.0002,0.0
+Marc Hernandez Cabot,noviluni@gmail.com,1,0,0,2019-12-19,2019-12-19,2,2,0.0002,0.0
+Marc Schlaich,marc.schlaich@googlemail.com,1,0,0,2014-04-29,2014-04-29,1,1,0.0002,0.0
+Marcus Fredriksson,drmegahertz@gmail.com,1,0,0,2010-07-02,2010-07-02,1,1,0.0002,0.0
+Maria Andrea Vignau,mavignau@gmail.com,1,0,0,2022-05-02,2022-05-02,8,9,0.0002,0.0
+Mark Amery,markamery@btinternet.com,1,0,0,2018-12-27,2018-12-27,18,9,0.0002,0.0
+Mark Hildreth,mark.k.hildreth@gmail.com,1,0,0,2013-12-24,2013-12-24,1,1,0.0002,0.0
+Mark Shannon,mark@hotpy.org,1,0,0,2017-05-23,2017-05-23,1,1,0.0002,0.0
+Mark Steve Samson,hello@marksteve.com,1,0,0,2013-06-12,2013-06-12,1,1,0.0002,0.0
+Martijn Pieters,github.com@zopatista.com,1,0,0,2016-11-01,2016-11-01,1,13,0.0002,0.0
+Martin Polden,martin.polden@bouvet.no,1,0,0,2014-02-07,2014-02-07,1,1,0.0002,0.0
+Martin Thoma,info@martin-thoma.de,1,0,0,2020-07-26,2020-07-26,0,13,0.0002,0.0
+Martín Gaitán,gaitan@gmail.com,1,0,0,2013-06-30,2013-06-30,1,1,0.0002,0.0
+Massimo Santini,santini@dsi.unimi.it,1,0,0,2012-06-13,2012-06-13,1,1,0.0002,0.0
+Mat Steininger,32316796+mhsmathew@users.noreply.github.com,1,0,0,2022-10-15,2022-10-15,45,45,0.0002,0.0
+Mathurshan Vimalesvaran,darcatron@gmail.com,1,0,0,2020-11-04,2020-11-04,20,3,0.0002,0.0
+Matt Chisholm,matt@theory.org,1,0,0,2011-03-14,2011-03-14,136,4,0.0002,0.0
+Matt Cooper,matt.cooper@microsoft.com,1,0,0,2019-05-16,2019-05-16,1,4,0.0002,0.0
+Matt Skone,matt.skone@gmail.com,1,0,0,2013-10-15,2013-10-15,1,1,0.0002,0.0
+Matt Wright,mdw1980@gmail.com,1,1,0,2012-06-18,2012-06-18,1,1,0.0002,1.0
+Matthew Preble,mpreble@indeed.com,1,0,0,2020-10-16,2020-10-16,28,3,0.0002,0.0
+Matthias Bussonnier,bussonniermatthias@gmail.com,1,0,0,2015-05-01,2015-05-01,4,4,0.0002,0.0
+Matthias Paulsen,matthias@mp42.de,1,1,0,2021-08-10,2021-08-10,105,26,0.0002,1.0
+Matthijs van der Vleuten,git@zr40.nl,1,0,0,2022-07-14,2022-07-14,15,1,0.0002,0.0
+Matěj Volf,mat.volfik@gmail.com,1,0,0,2020-10-07,2020-10-07,1,1,0.0002,0.0
+Max,maxim.suraev@here.com,1,0,0,2019-04-15,2019-04-15,1,1,0.0002,0.0
+Max Countryman,max.countryman@gmail.com,1,0,0,2013-01-17,2013-01-17,34,0,0.0002,0.0
+Maximilian Hils,git@maximilianhils.com,1,0,0,2013-08-19,2013-08-19,1,1,0.0002,0.0
+Mellcap Zhao,mellcap@163.com,1,0,0,2019-10-06,2019-10-06,2,2,0.0002,0.0
+Menghan,menghan412@gmail.com,1,0,0,2015-06-13,2015-06-13,5,5,0.0002,0.0
+Merlin,merlin@movieclips.com,1,0,0,2010-06-04,2010-06-04,12,11,0.0002,0.0
+Merlin,merlin@merlinsbox.net,1,0,0,2011-06-10,2011-06-10,65,1,0.0002,0.0
+Michael E. Karpeles,michael.karpeles@gmail.com,1,0,0,2019-04-26,2019-04-26,0,1,0.0002,0.0
+Michael Hall,mhall1@ualberta.ca,1,1,0,2014-12-24,2014-12-24,13,1,0.0002,1.0
+Michael Klich,michal@michalklich.com,1,0,0,2015-10-29,2015-10-29,6,0,0.0002,0.0
+Michael N. Gagnon,mikegagnon@gmail.com,1,0,0,2013-03-15,2013-03-15,1,1,0.0002,0.0
+Michał Górny,mgorny@gentoo.org,1,0,0,2026-07-14,2026-07-14,17,34,0.0002,0.0
+Mickaël Guérin,mickael.guerin@getalma.eu,1,0,0,2021-07-06,2021-07-06,33,1,0.0002,0.0
+Miles Richardson,milesrichardson@gmail.com,1,0,0,2014-07-15,2014-07-15,1,1,0.0002,0.0
+Mindiell,61205582+mindiell@users.noreply.github.com,1,0,0,2021-09-08,2021-09-08,1,1,0.0002,0.0
+Mitchel Humpherys,mitch@directangular.com,1,0,0,2018-05-08,2018-05-08,2,0,0.0002,0.0
+Mrn Om,31620258+mrnom@users.noreply.github.com,1,0,0,2017-10-11,2017-10-11,2,2,0.0002,0.0
+Nadav Geva,nadav.geva4@gmail.com,1,0,0,2015-10-15,2015-10-15,1,1,0.0002,0.0
+Nate Prewitt,nateprewitt@users.noreply.github.com,1,0,0,2016-08-12,2016-08-12,9,1,0.0002,0.0
+Nathan Brown,nathan.brown@annalect.com,1,0,0,2022-05-12,2022-05-12,4,2,0.0002,0.0
+Nathan Land,nland@dyn.com,1,0,0,2016-06-03,2016-06-03,29,0,0.0002,0.0
+Nathan McKinley-Pace,nmckinl3@gmu.edu,1,0,0,2019-09-02,2019-09-02,4,1,0.0002,0.0
+Nic Young,nryoung@gmail.com,1,0,0,2014-12-29,2014-12-29,1,1,0.0002,0.0
+Nicholas Zaccardi,nicholas.zaccardi@gmail.com,1,0,0,2014-01-24,2014-01-24,6,0,0.0002,0.0
+Nick Ficano,nficano@gmail.com,1,0,0,2017-02-15,2017-02-15,2,2,0.0002,0.0
+Nick Janetakis,nick.janetakis@gmail.com,1,0,0,2015-05-06,2015-05-06,8,0,0.0002,0.0
+Nick Kocharhook,nick@kocharhook.com,1,0,0,2022-06-01,2022-06-01,4,4,0.0002,0.0
+Nick Walker,nick@subtlepath.org,1,0,0,2010-10-11,2010-10-11,2,2,0.0002,0.0
+Nick Zaccardi,nicholas.zaccardi@ndus.edu,1,0,0,2013-07-22,2013-07-22,7,7,0.0002,0.0
+Nickatak,nickle87@gmail.com,1,0,0,2018-01-14,2018-01-14,1,1,0.0002,0.0
+Nico Revin,whois@nicorevin.ru,1,0,0,2014-07-24,2014-07-24,48,48,0.0002,0.0
+Nicola Iarocci,nicola@nicolaiarocci.com,1,0,0,2018-05-12,2018-05-12,1,4,0.0002,0.0
+Nils Philippsen,nils@redhat.com,1,0,0,2020-08-13,2020-08-13,1,1,0.0002,0.0
+Nina Zakharenko,nzakharenko@gmail.com,1,0,0,2017-05-23,2017-05-23,36,5,0.0002,0.0
+Noufal Ibrahim,noufal@nibrahim.net.in,1,0,0,2011-03-28,2011-03-28,8,1,0.0002,0.0
+Numerlor,numerlor@gmail.com,1,0,0,2022-06-05,2022-06-05,1,1,0.0002,0.0
+Oleksis Fraga Menéndez,44526468+oleksis@users.noreply.github.com,1,0,0,2021-05-21,2021-05-21,6,0,0.0002,0.0
+Olexander Yermakov,mannavard1611@gmail.com,1,0,0,2016-07-05,2016-07-05,18,29,0.0002,0.0
+Oliver Bestwalter,oliver@bestwalter.de,1,0,0,2018-12-21,2018-12-21,1,1,0.0002,0.0
+OrangeTux,orangetux24@gmail.com,1,0,0,2013-02-28,2013-02-28,4,4,0.0002,0.0
+Oğuzhan Çelikarslan,oguzhancelikarslan@gmail.com,1,0,0,2022-08-12,2022-08-12,1,1,0.0002,0.0
+PHeanEX,github@pheanex.de,1,0,0,2016-08-31,2016-08-31,1,1,0.0002,0.0
+Pablo Marti,pablo@albanta.eu,1,0,0,2016-09-12,2016-09-12,2,2,0.0002,0.0
+Parkayun,iamparkayun@gmail.com,1,0,0,2015-01-02,2015-01-02,48,48,0.0002,0.0
+Pascal Hartig,boyerchen@gmail.com,1,0,0,2012-03-28,2012-03-28,1,1,0.0002,0.0
+Paul Butler,paul.butler@twosigma.com,1,0,0,2019-05-31,2019-05-31,7,1,0.0002,0.0
+Paul Sanders,psanders1@gmail.com,1,0,0,2020-10-11,2020-10-11,15,15,0.0002,0.0
+Paulo Poiati,paulogpoiati@gmail.com,1,0,0,2013-02-27,2013-02-27,32,1,0.0002,0.0
+Pedro Algarvio,vampas@lgl.(none),1,1,0,2010-10-21,2010-10-21,26,0,0.0002,1.0
+Pedro Guilherme S. Moreira,pg1992@users.noreply.github.com,1,0,0,2023-05-18,2023-05-18,2,2,0.0002,0.0
+Pedro Lourenço,pedroob221@gmail.com,1,0,0,2020-11-17,2020-11-17,1,1,0.0002,0.0
+Pedro Lourenço,public@plourenco.com,1,0,0,2020-11-17,2020-11-17,1,1,0.0002,0.0
+Pengfei Xue,pengphy@gmail.com,1,0,0,2013-10-30,2013-10-30,1,1,0.0002,0.0
+Per Mortensen,per@permortensen.com,1,0,0,2017-11-22,2017-11-22,1,1,0.0002,0.0
+Pete Beardmore,pete.beardmore@msn.com,1,1,0,2019-03-18,2019-03-18,16,1,0.0002,1.0
+Peter G Kritikos,petergeorgekritikos@gmail.com,1,0,0,2020-03-04,2020-03-04,13,13,0.0002,0.0
+Peter Landoll,pwlandoll@gmail.com,1,0,0,2019-05-06,2019-05-06,1,0,0.0002,0.0
+Peter Manser,mail@petermanser.ch,1,0,0,2011-06-20,2011-06-20,7,7,0.0002,0.0
+Philip House,philiphouse2015@u.northwestern.edu,1,0,0,2015-02-01,2015-02-01,1,1,0.0002,0.0
+Philipp Rohde,philipp.rohde@tib.eu,1,0,0,2022-08-09,2022-08-09,2,2,0.0002,0.0
+Philippe Ombredanne,pombredanne@gmail.com,1,0,0,2016-11-01,2016-11-01,3,0,0.0002,0.0
+Ping Hu,ping_hu@brown.edu,1,0,0,2016-06-02,2016-06-02,6,1,0.0002,0.0
+Prakash Pandey,prakashpp.pandey@gmail.com,1,0,0,2014-12-09,2014-12-09,1,1,0.0002,0.0
+Prayag Verma,prayag.verma@gmail.com,1,0,0,2016-02-08,2016-02-08,1,1,0.0002,0.0
+Qingpeng Li,qingpeng9802@gmail.com,1,1,0,2022-04-29,2022-04-29,42,37,0.0002,1.0
+Quentin Roy,royque@gmail.com,1,1,0,2012-10-20,2012-10-20,1,1,0.0002,1.0
+Radoslav Gerganov,rgerganov@gmail.com,1,0,0,2017-10-13,2017-10-13,1,1,0.0002,0.0
+Radovan Bast,bast@users.noreply.github.com,1,0,0,2018-05-24,2018-05-24,1,1,0.0002,0.0
+Rafael Aviles,rafa.vfierro@outlook.com,1,0,0,2021-05-14,2021-05-14,2,2,0.0002,0.0
+Rafael Zimmer,rzimmerdev@gmail.com,1,0,0,2022-04-12,2022-04-12,8,1,0.0002,0.0
+Ralph Bean,rbean@redhat.com,1,0,0,2012-09-13,2012-09-13,2,2,0.0002,0.0
+RamiC,olokki@gmail.com,1,0,0,2016-06-04,2016-06-04,15,6,0.0002,0.0
+Randall Degges,rdegges@gmail.com,1,0,0,2012-07-20,2012-07-20,3,3,0.0002,0.0
+Redian,redian@users.noreply.github.com,1,0,0,2015-11-26,2015-11-26,1,0,0.0002,0.0
+Redian Ibra,redian@dred.com,1,0,0,2015-11-26,2015-11-26,12,13,0.0002,0.0
+Reece Dunham,me@rdil.rocks,1,0,0,2019-11-22,2019-11-22,2,4,0.0002,0.0
+Reetta Vaahtoranta,reetta@reetta-satellite-pro-c660.(none),1,0,0,2013-11-09,2013-11-09,13,20,0.0002,0.0
+Reisen,reisen@hellokitty.com,1,0,0,2011-07-08,2011-07-08,11,0,0.0002,0.0
+Reuven,reuvenpe2005@gmail.com,1,0,0,2016-03-04,2016-03-04,39,84,0.0002,0.0
+Robert Picard,mail@robert.io,1,1,0,2013-07-29,2013-07-29,0,5,0.0002,1.0
+Rohan Talip,rohantalip@users.noreply.github.com,1,0,0,2018-12-27,2018-12-27,1,1,0.0002,0.0
+Rohan salwan,rohansalwan23@gmail.com,1,1,0,2021-06-23,2021-06-23,16,8,0.0002,1.0
+Roman,r.y.t@yandex.ru,1,1,0,2016-09-05,2016-09-05,7,3,0.0002,1.0
+Ronny Pfannschmidt,opensource@ronnypfannschmidt.de,1,0,1,2016-05-09,2016-05-09,0,0,0.0002,0.0
+Ross Lawley,ross.lawley@gmail.com,1,0,0,2011-10-17,2011-10-17,1,1,0.0002,0.0
+Roy Crihfield,30845198+roysc2@users.noreply.github.com,1,0,0,2017-10-24,2017-10-24,1,1,0.0002,0.0
+Runar Trollet Kristoffersen,runartrollet@me.com,1,0,0,2017-03-19,2017-03-19,33,8,0.0002,0.0
+Ryan Macy,ryan@bitrot.io,1,0,0,2012-10-01,2012-10-01,1,1,0.0002,0.0
+Ryan Nevius,rnevius@users.noreply.github.com,1,0,0,2021-10-18,2021-10-18,1,1,0.0002,0.0
+Ryan Thielke,r.tilky@gmail.com,1,0,0,2019-05-31,2019-05-31,1,1,0.0002,0.0
+RyanSquared,vandor2012@gmail.com,1,0,0,2019-02-12,2019-02-12,1,1,0.0002,0.0
+Ryuichi Watanabe,ryucrosskey@gmail.com,1,0,0,2020-08-31,2020-08-31,2,2,0.0002,0.0
+Rémy Roy,remyroy@remyroy.com,1,0,0,2011-03-30,2011-03-30,4,1,0.0002,0.0
+Sam Anderson,coarse.sand@gmail.com,1,0,0,2011-03-13,2011-03-13,8,8,0.0002,0.0
+Sang Min Park,sangmin.park@gmail.com,1,0,0,2019-05-31,2019-05-31,2,0,0.0002,0.0
+Sarthak Vineet Kumar,sarthakchaudhary13@gmail.com,1,0,0,2020-11-05,2020-11-05,2,2,0.0002,0.0
+Sateesh,sateeshkumarb@yahoo.com,1,0,0,2014-12-30,2014-12-30,1,1,0.0002,0.0
+SaturnR,iraklisivsivadze@gmail.com,1,0,0,2016-08-20,2016-08-20,1,1,0.0002,0.0
+Saul  Urias,saulurias08@gmail.com,1,0,0,2018-05-29,2018-05-29,1,1,0.0002,0.0
+Scott Crosby,scrosby@twosigma.com,1,0,0,2019-05-31,2019-05-31,30,38,0.0002,0.0
+Sean Cronin,seancron@gmail.com,1,0,0,2013-10-15,2013-10-15,1,1,0.0002,0.0
+Sean Reifschneider,jafo@tummy.com,1,0,0,2011-02-06,2011-02-06,1,1,0.0002,0.0
+Sebastian Höffner,info@sebastian-hoeffner.de,1,0,0,2020-10-29,2020-10-29,1,1,0.0002,0.0
+Sebastian Jakubiak,jakseb.dev@gmail.com,1,0,0,2019-05-13,2019-05-13,1,1,0.0002,0.0
+Sebastian Kalinowski,sebastian@kalinowski.eu,1,0,0,2017-02-28,2017-02-28,2,2,0.0002,0.0
+Serge S. Koval,serge.koval+github@gmail.com,1,1,0,2013-06-14,2013-06-14,30,1,0.0002,1.0
+Sergei,9142081+stat1c-void@users.noreply.github.com,1,0,0,2020-07-02,2020-07-02,1,3,0.0002,0.0
+Sergey,vorobiov@gmail.com,1,0,0,2012-03-31,2012-03-31,1,1,0.0002,0.0
+Sergio Díaz Sánchez,sergio.diazbcn@gmail.com,1,0,0,2017-02-28,2017-02-28,2,2,0.0002,0.0
+Seth Rutner,sprutner@gmail.com,1,0,0,2021-09-21,2021-09-21,5,6,0.0002,0.0
+Shakib Hossain,shakib609@users.noreply.github.com,1,0,0,2016-07-16,2016-07-16,1,1,0.0002,0.0
+Shalabh Aggarwal,shalabh.aggarwal@openlabs.co.in,1,0,0,2014-05-14,2014-05-14,1,1,0.0002,0.0
+Shanavas M,shanavas.m2@gmail.com,1,0,0,2020-03-18,2020-03-18,1,1,0.0002,0.0
+Shandy Brown,github@ezide.com,1,0,0,2016-11-01,2016-11-01,1,1,0.0002,0.0
+Sharoon Thomas,sharoon.thomas@openlabs.co.in,1,1,0,2011-05-17,2011-05-17,2,1,0.0002,1.0
+Shawn McElroy,shawn@skift.io,1,0,0,2016-06-02,2016-06-02,19,0,0.0002,0.0
+Shuhrat Dehkanov,k@efir.uz,1,0,0,2015-05-06,2015-05-06,1,1,0.0002,0.0
+Sobolev Nikita,mail@sobolevn.me,1,0,0,2017-04-19,2017-04-19,1,1,0.0002,0.0
+Spittie,spittie@users.noreply.github.com,1,0,0,2014-01-12,2014-01-12,1,1,0.0002,0.0
+Stanislav Bushuev,s.bushuev@semrush.com,1,0,0,2022-05-02,2022-05-02,13,13,0.0002,0.0
+Stanislav Bushuev,citramon88@gmail.com,1,0,0,2022-05-31,2022-05-31,4,0,0.0002,0.0
+Static,staticfox@staticfox.net,1,0,0,2017-03-06,2017-03-06,8,8,0.0002,0.0
+Stefan Wójcik,wojcikstefan@gmail.com,1,0,0,2016-05-05,2016-05-05,1,1,0.0002,0.0
+Stefane Fermigier,sf@abilian.com,1,0,0,2022-01-27,2022-01-27,2,1,0.0002,0.0
+Stefano Costa,steko@iosa.it,1,0,0,2013-06-14,2013-06-14,1,1,0.0002,0.0
+Steffen Prince,steffen@sprin.io,1,0,0,2015-10-04,2015-10-04,7,2,0.0002,0.0
+Stephane Wirtel,stephane.wirtel@gmail.com,1,0,0,2010-05-18,2010-05-18,2,2,0.0002,0.0
+Stephon Harris,theonestep4@gmail.com,1,0,0,2018-10-27,2018-10-27,1,1,0.0002,0.0
+Steve Leonard,batman.xx@gmail.com,1,0,0,2013-04-04,2013-04-04,5,0,0.0002,0.0
+Steve Romanow,slestak989@gmail.com,1,0,0,2011-05-18,2011-05-18,7,1,0.0002,0.0
+Steven Loria,sloria1@gmail.com,1,0,0,2016-04-08,2016-04-08,16,1,0.0002,0.0
+Steven Osborn,osborn.steven@gmail.com,1,0,0,2011-10-16,2011-10-16,30,1,0.0002,0.0
+Stéphane Raimbault,stephane.raimbault@gmail.com,1,0,0,2015-11-28,2015-11-28,8,6,0.0002,0.0
+Sudheer Satyanarayana,sudheer.zzz@sudheer.net,1,0,0,2016-06-21,2016-06-21,2,2,0.0002,0.0
+Sundar Raman,cybertoast@gmail.com,1,0,0,2011-11-02,2011-11-02,34,2,0.0002,0.0
+Suraj Chafle,surajchafale@gmail.com,1,1,0,2018-06-13,2018-06-13,1,1,0.0002,1.0
+Suraj Patil,thewhitetulip@users.noreply.github.com,1,0,0,2014-07-03,2014-07-03,3,0,0.0002,0.0
+Sven Slootweg,jamsoftgamedev@gmail.com,1,0,0,2012-07-21,2012-07-21,1,1,0.0002,0.0
+Sviatoslav Sydorenko (Святослав Сидоренко),webknjaz@redhat.com,1,0,0,2024-02-27,2024-02-27,5,3,0.0002,0.0
+Swan Htet Aung,swanhtet1992@users.noreply.github.com,1,0,0,2017-02-09,2017-02-09,2,2,0.0002,0.0
+TehBrian,32250137+tehbrian@users.noreply.github.com,1,0,0,2022-10-04,2022-10-04,1,1,0.0002,0.0
+Tero Vuotila,tero.vuotila@falcony.io,1,0,0,2025-07-16,2025-07-16,2,1,0.0002,0.0
+Thiago J. Barbalho,thiagojobson@users.noreply.github.com,1,0,0,2019-11-02,2019-11-02,1,1,0.0002,0.0
+Thiago de Arruda,tpadilha84@gmail.com,1,1,0,2012-03-02,2012-03-02,3,1,0.0002,1.0
+Thibaud Morel,teebes@gmail.com,1,0,0,2012-03-12,2012-03-12,3,0,0.0002,0.0
+Thomas Rhines,tjrhines@gmail.com,1,0,0,2022-08-14,2022-08-14,3,2,0.0002,0.0
+Thomas Sanjurjo,sanjurjo7@gmail.com,1,0,0,2016-05-22,2016-05-22,16,1,0.0002,0.0
+Thomas Schranz,tosh@deck.cc,1,0,0,2010-07-08,2010-07-08,6,1,0.0002,0.0
+Tiago Coutinho,coutinhotiago@gmail.com,1,0,0,2018-05-21,2018-05-21,1,1,0.0002,0.0
+Ties Jan Hefting,hello@tiesjan.com,1,0,0,2022-07-06,2022-07-06,2,0,0.0002,0.0
+Tim Hoagland,tim.hoagalnd@gmail.com,1,0,0,2022-05-02,2022-05-02,55,1,0.0002,0.0
+Timothy John Perisho Eccleston,combinatorist@users.noreply.github.com,1,0,0,2017-02-18,2017-02-18,1,1,0.0002,0.0
+Tobias Bieniek,tobias.bieniek@gmx.de,1,0,0,2013-05-25,2013-05-25,1,1,0.0002,0.0
+Tobias Sette,me@tobias.ws,1,0,0,2020-03-16,2020-03-16,1,1,0.0002,0.0
+Tom Busby,tom@busby.ninja,1,0,0,2018-09-19,2018-09-19,4,4,0.0002,0.0
+Tom-McDonald,tommcdonald955@gmail.com,1,0,0,2019-04-07,2019-04-07,2,2,0.0002,0.0
+Tomasz Kalkosiński,tomasz.kalkosinski@gmail.com,1,0,0,2013-03-25,2013-03-25,2,0,0.0002,0.0
+Tony De La Nuez,tony.delanuez@gmail.com,1,0,0,2021-01-30,2021-01-30,22,8,0.0002,0.0
+Tony Huang,r04922101@ntu.edu.tw,1,1,0,2024-01-26,2024-01-26,10,1,0.0002,1.0
+ToolMoney,119289623+toolmoney@users.noreply.github.com,1,0,0,2023-06-29,2023-06-29,1,1,0.0002,0.0
+Trey Long,trey@ktrl.com,1,1,0,2013-04-04,2013-04-04,1,1,0.0002,1.0
+Trung Ly,trungly@gmail.com,1,0,0,2013-01-14,2013-01-14,1,1,0.0002,0.0
+Tushar Sadhwani,tushar.sadhwani000@gmail.com,1,0,0,2022-03-08,2022-03-08,13,8,0.0002,0.0
+Ustun Ozgur,ustunozgur@gmail.com,1,0,0,2011-07-18,2011-07-18,1,2,0.0002,0.0
+Vadim Pestovnikov,vadim.pestovnikov@gmail.com,1,0,0,2012-04-20,2012-04-20,57,3,0.0002,0.0
+Viet Hung Nguyen,hvn@familug.org,1,0,0,2020-11-01,2020-11-01,1,1,0.0002,0.0
+Vincent Driessen,me@nvie.com,1,0,0,2015-06-10,2015-06-10,1,1,0.0002,0.0
+Vladimir Kroz,vkroz@users.noreply.github.com,1,0,0,2017-12-05,2017-12-05,2,2,0.0002,0.0
+Wayne Ye,wei.ye@autodesk.com,1,0,0,2015-07-14,2015-07-14,2,2,0.0002,0.0
+Will Bowlin,wbowlin@gmail.com,1,0,0,2013-08-23,2013-08-23,2,2,0.0002,0.0
+William Horton,wdt.horton@gmail.com,1,0,0,2017-06-30,2017-06-30,0,1,0.0002,0.0
+Wing,steelywing@users.noreply.github.com,1,0,0,2014-05-17,2014-05-17,9,0,0.0002,0.0
+Winston Kouch,kwinston@users.noreply.github.com,1,0,0,2016-04-05,2016-04-05,6,0,0.0002,0.0
+WolframAlph,yyanchiy@gmail.com,1,0,0,2020-08-23,2020-08-23,1,1,0.0002,0.0
+Wxcafé (Clément Hertling),wxcafe@wxcafe.net,1,0,0,2014-06-16,2014-06-16,8,1,0.0002,0.0
+Xephyr826,xephyr826@gmail.com,1,0,0,2017-05-10,2017-05-10,34,118,0.0002,0.0
+Yang Yang,wdscxsj@gmail.com,1,0,0,2022-09-18,2022-09-18,1,1,0.0002,0.0
+Yao Long,leonardo_s@yeah.net,1,0,0,2018-04-27,2018-04-27,1,1,0.0002,0.0
+Yoav Ram,github@yoavram.com,1,0,0,2016-05-31,2016-05-31,1,1,0.0002,0.0
+Zachary Wright Heller,zack@uber.com,1,0,0,2013-12-24,2013-12-24,1,1,0.0002,0.0
+Zak Johnson,zakj@nox.cx,1,0,0,2014-04-21,2014-04-21,7,7,0.0002,0.0
+Zeb Palmer,zeb@zebpalmer.com,1,0,0,2017-05-25,2017-05-25,1,1,0.0002,0.0
+Zev Averbach,zev@avtranscription.com,1,0,0,2015-06-26,2015-06-26,12,12,0.0002,0.0
+abhiram kamini,84430900+abhiramk6@users.noreply.github.com,1,0,0,2025-05-01,2025-05-01,1,1,0.0002,0.0
+ahmedakef,aemed.akef.1@gmail.com,1,0,0,2016-07-28,2016-07-28,2,2,0.0002,0.0
+alatar-,alatar@alatar.eu,1,0,0,2016-06-02,2016-06-02,2,16,0.0002,0.0
+aligoren,goren.ali@yandex.com,1,0,0,2019-06-07,2019-06-07,5,1,0.0002,0.0
+asilversempirical,asilvers@empirical.com,1,0,0,2017-04-06,2017-04-06,4,5,0.0002,0.0
+asmith26,asmith26@users.noreply.github.com,1,0,0,2017-07-16,2017-07-16,1,1,0.0002,0.0
+atupal,atupalykl@gmail.com,1,0,0,2014-04-02,2014-04-02,2,2,0.0002,0.0
+augustusdsouza,augustus.dsouza@gmail.com,1,0,0,2013-06-15,2013-06-15,1,1,0.0002,0.0
+avborhanian,dobbybabee@gmail.com,1,0,0,2016-06-06,2016-06-06,1,1,0.0002,0.0
+bagratte,bagratte@live.com,1,0,0,2016-04-02,2016-04-02,32,37,0.0002,0.0
+bearnun,marina.nunamaker@gmail.com,1,0,0,2019-08-30,2019-08-30,3,0,0.0002,0.0
+bev-a-tron,beverly.a.lau@gmail.com,1,0,0,2012-06-25,2012-06-25,3,2,0.0002,0.0
+black,code@ares-macrotechnology.com,1,0,0,2025-03-24,2025-03-24,0,13,0.0002,0.0
+bool-dev,bool.dev@gmail.com,1,0,0,2014-01-04,2014-01-04,2,2,0.0002,0.0
+boreq,boreq@sourcedrops.com,1,0,0,2014-08-31,2014-08-31,2,0,0.0002,0.0
+bre-17387639,425026+bre-17387639@users.noreply.github.com,1,1,0,2024-08-06,2024-08-06,22,19,0.0002,1.0
+brettlangdon,brett.langdon@datadoghq.com,1,0,0,2021-05-13,2021-05-13,9,3,0.0002,0.0
+brunoais,brunoaiss@gmail.com,1,0,0,2019-04-14,2019-04-14,4,3,0.0002,0.0
+cktan98,cheekuantan@yahoo.com,1,0,0,2018-07-25,2018-07-25,1,1,0.0002,0.0
+consigliere,dhenken@gmail.com,1,0,0,2011-07-11,2011-07-11,1,1,0.0002,0.0
+cslecrone,cameronlecrone@gmail.com,1,0,0,2019-05-31,2019-05-31,21,1,0.0002,0.0
+d1ffuz0r,d1fffuz0r@gmail.com,1,1,0,2012-08-29,2012-08-29,1,1,0.0002,1.0
+d3spis3d,thedb317@hotmail.com,1,0,0,2013-10-30,2013-10-30,3,2,0.0002,0.0
+dataforger,chris.roberts@dataforge.com,1,0,0,2016-05-24,2016-05-24,1,1,0.0002,0.0
+dayiguizhen,a18768195675@gmail.com,1,0,0,2018-05-22,2018-05-22,30,15,0.0002,0.0
+dcfix,darren.fix@gmail.com,1,0,0,2016-06-16,2016-06-16,10,5,0.0002,0.0
+default-303,54715852+default-303@users.noreply.github.com,1,0,0,2021-05-30,2021-05-30,5,3,0.0002,0.0
+default-303,ajayds2001@gmail.com,1,0,0,2021-06-19,2021-06-19,16,1,0.0002,0.0
+dmackinnon,diana.mackinnon@gmail.com,1,0,0,2013-09-25,2013-09-25,1,1,0.0002,0.0
+domandinho,piotrjerzydomanski@gmail.com,1,0,0,2017-11-09,2017-11-09,1,1,0.0002,0.0
+doobeh,doobeh@thefort.org,1,0,0,2010-11-03,2010-11-03,1,1,0.0002,0.0
+dzcode,9089037+dzcode@users.noreply.github.com,1,0,0,2022-05-02,2022-05-02,92,1,0.0002,0.0
+emisargent,55098699+emisargent@users.noreply.github.com,1,0,0,2023-04-13,2023-04-13,75,38,0.0002,0.0
+enkore,public@enkore.de,1,0,0,2013-08-17,2013-08-17,1,1,0.0002,0.0
+erfanio,dev@erfan.io,1,0,0,2019-10-26,2019-10-26,13,13,0.0002,0.0
+esaurito,metallourlante@gmail.com,1,0,0,2012-07-02,2012-07-02,1,1,0.0002,0.0
+ezramorris,ezra.morris@smartcomptech.com,1,0,0,2016-11-17,2016-11-17,1,0,0.0002,0.0
+flowerhack,julia@flowerhack.com,1,0,0,2014-11-03,2014-11-03,5,6,0.0002,0.0
+fmw,fmw@vix.io,1,0,0,2011-02-04,2011-02-04,27,14,0.0002,0.0
+fphonor,wangxulin108@gmail.com,1,0,0,2018-03-19,2018-03-19,30,6,0.0002,0.0
+frostming,frostming@tencent.com,1,0,0,2019-12-26,2019-12-26,14,1,0.0002,0.0
+georgschoelly,git@gsch.ch,1,0,0,2016-06-26,2016-06-26,1,1,0.0002,0.0
+girst,girst@users.noreply.github.com,1,0,0,2020-09-15,2020-09-15,1,1,0.0002,0.0
+gokcegrbl,gokcegrbl@hotmail.com,1,0,0,2019-05-31,2019-05-31,2,0,0.0002,0.0
+grahamlutz,graham.lutz@gmail.com,1,0,0,2017-06-10,2017-06-10,1,1,0.0002,0.0
+gunbei,gunbei@10xengineers.org,1,0,0,2016-03-23,2016-03-23,1,1,0.0002,0.0
+gutianci,gutianci@pwrd.com,1,0,0,2020-03-05,2020-03-05,2,2,0.0002,0.0
+hallazzang,hallazzang@gmail.com,1,0,0,2017-08-06,2017-08-06,2,2,0.0002,0.0
+hauntsaninja,hauntsaninja@gmail.com,1,0,0,2023-08-08,2023-08-08,1,1,0.0002,0.0
+hharutyunyan,henrik.harutyunyan@vxsoft.com,1,0,0,2019-08-29,2019-08-29,3,1,0.0002,0.0
+hidavy,hidavy@users.noreply.github.com,1,0,0,2015-10-23,2015-10-23,1,1,0.0002,0.0
+hugovk,hugovk@users.noreply.github.com,1,0,0,2017-10-25,2017-10-25,0,7,0.0002,0.0
+huimingz,huimingz12@outlook.com,1,0,0,2021-01-03,2021-01-03,1,1,0.0002,0.0
+iammookli,henri@workforpizza.com,1,0,0,2012-03-15,2012-03-15,1,1,0.0002,0.0
+icreatedanaccount,pierluc.boudreau@gmail.com,1,0,0,2019-05-06,2019-05-06,27,0,0.0002,0.0
+iomintz,io@mintz.cc,1,0,0,2020-06-17,2020-06-17,4,8,0.0002,0.0
+jangjunha,jangjunha113@gmail.com,1,0,0,2018-10-25,2018-10-25,1,0,0.0002,0.0
+jaydarius,jayrey.go@gmail.com,1,0,0,2019-05-08,2019-05-08,1,1,0.0002,0.0
+jordan bonser,jordan_bonser@live.co.uk,1,0,0,2019-03-09,2019-03-09,9,11,0.0002,0.0
+jordivandooren,jordivandooren@gmail.com,1,0,0,2020-12-30,2020-12-30,2,2,0.0002,0.0
+jtsoi,jevgenij.tsoi@gmail.com,1,0,0,2012-03-16,2012-03-16,17,0,0.0002,0.0
+ka7,ka7@la-evento.com,1,0,0,2017-04-11,2017-04-11,1,1,0.0002,0.0
+kadai0308,kadai0308@gmail.com,1,0,0,2025-05-17,2025-05-17,272,23,0.0002,0.0
+kangetsu121,kangetsu121@gmail.com,1,0,0,2021-03-16,2021-03-16,1,1,0.0002,0.0
+karintou8710,karintou8710@gmail.com,1,0,0,2021-10-16,2021-10-16,4,4,0.0002,0.0
+kaushik kothiya,46051127+kaushikk25@users.noreply.github.com,1,0,0,2021-08-05,2021-08-05,1,1,0.0002,0.0
+kaveh,kaveh.ka@consbio.org,1,0,0,2017-05-23,2017-05-23,41,0,0.0002,0.0
+kekumu,kekumu@users.noreply.github.com,1,0,0,2014-05-19,2014-05-19,1,1,0.0002,0.0
+kevinanew,kevinanew@gmail.com,1,0,0,2020-02-23,2020-02-23,18,11,0.0002,0.0
+kotvkvante,kot-b-kbahte@yandex.ru,1,0,0,2025-01-26,2025-01-26,2,2,0.0002,0.0
+kracekumar,kracethekingmaker@gmail.com,1,0,0,2011-10-06,2011-10-06,1,1,0.0002,0.0
+kurtatter,3nc0m0s12@gmail.com,1,0,0,2024-11-23,2024-11-23,4,1,0.0002,0.0
+kylepollina,kylepollina@protonmail.com,1,0,0,2020-02-27,2020-02-27,1,1,0.0002,0.0
+lambdadi,lambdadi@gmail.com,1,0,0,2013-02-11,2013-02-11,1,1,0.0002,0.0
+lettow-humain,lettow@humain-labs.com,1,0,0,2023-03-17,2023-03-17,1,1,0.0002,0.0
+linchiwei123,306741005@qq.com,1,0,0,2019-07-24,2019-07-24,1,12,0.0002,0.0
+lizard,lizardwine@hotmail.com,1,1,0,2023-11-24,2023-11-24,4,1,0.0002,1.0
+lord63,me@lord63.com,1,0,0,2016-04-02,2016-04-02,4,0,0.0002,0.0
+makdon,makdon@makdon.me,1,0,0,2019-07-21,2019-07-21,1,1,0.0002,0.0
+martinamca,685486+gultas@users.noreply.github.com,1,0,0,2023-03-08,2023-03-08,1,1,0.0002,0.0
+miquelvir,41950283+miquelvir@users.noreply.github.com,1,0,0,2020-09-28,2020-09-28,7,8,0.0002,0.0
+mjfroehlich,martin.j.froehlich@googlemail.com,1,0,0,2014-04-13,2014-04-13,1,1,0.0002,0.0
+mohammad m. moniri,mmmoniri77@gmail.com,1,0,0,2023-06-21,2023-06-21,1,2,0.0002,0.0
+moraes,moraes@moraes.(none),1,0,0,2010-04-12,2010-04-12,4,4,0.0002,0.0
+moyosore,moyo@grit.systems,1,0,0,2018-10-13,2018-10-13,1,1,0.0002,0.0
+msiyaj,msiyaj@gmail.com,1,0,0,2015-08-27,2015-08-27,1,1,0.0002,0.0
+na2shell,nagafeltf7@gmail.com,1,0,0,2021-06-25,2021-06-25,26,12,0.0002,0.0
+nabbisen,n@bbisen.com,1,0,0,2021-08-29,2021-08-29,2,2,0.0002,0.0
+nathanbegbie,nathanbegbie@gmail.com,1,0,0,2018-07-27,2018-07-27,5,5,0.0002,0.0
+nick2202,42198955+nick2202@users.noreply.github.com,1,0,0,2023-09-22,2023-09-22,1,1,0.0002,0.0
+ning.xie,ning.xie@qunar.com,1,0,0,2015-04-19,2015-04-19,3,3,0.0002,0.0
+nivm,niv@emedgene.com,1,0,0,2016-01-10,2016-01-10,1,1,0.0002,0.0
+octopoulpe,hugouf@hotmail.fr,1,0,0,2022-03-22,2022-03-22,1,1,0.0002,0.0
+oleksis,oleksis.fraga@gmail.com,1,0,0,2021-05-13,2021-05-13,1,1,0.0002,0.0
+oliversong,oliversong@tumblr.com,1,0,0,2012-12-26,2012-12-26,8,8,0.0002,0.0
+olliemath,oliver.margetts@gmail.com,1,0,0,2021-11-20,2021-11-20,12,3,0.0002,0.0
+otherJL0,jonathanglopez@gmail.com,1,0,0,2022-01-11,2022-01-11,155,0,0.0002,0.0
+owgreen,satoshi.14ym@gmail.com,1,0,0,2023-02-03,2023-02-03,2,2,0.0002,0.0
+pavithra,pavithra.25cs@licet.ac.in,1,0,0,2023-08-13,2023-08-13,10,3,0.0002,0.0
+pinchsp,spappier@gmail.com,1,0,0,2012-09-04,2012-09-04,3,3,0.0002,0.0
+pkuphy,xiaowangzi61@gmail.com,1,0,0,2014-12-05,2014-12-05,1,1,0.0002,0.0
+raimu,ortwang@googlemail.com,1,0,0,2014-04-11,2014-04-11,2,2,0.0002,0.0
+rayanth,rayanth@gmail.com,1,0,0,2022-12-13,2022-12-13,1,1,0.0002,0.0
+raymond-devries,raymond.l.devries@gmail.com,1,0,0,2020-02-10,2020-02-10,3,2,0.0002,0.0
+rocambolesque,rocambolesquedev@gmail.com,1,1,0,2016-09-09,2016-09-09,4,0,0.0002,1.0
+root-11,bjorn.h.madsen@gmail.com,1,0,0,2014-07-01,2014-07-01,1,1,0.0002,0.0
+rsyring,rsyring@gmail.com,1,0,0,2013-10-11,2013-10-11,28,10,0.0002,0.0
+sanderl-mediamonks,sanderl@mediamonks.com,1,0,0,2016-08-22,2016-08-22,1,1,0.0002,0.0
+sblondon,sblondon@users.noreply.github.com,1,0,0,2020-09-28,2020-09-28,1,1,0.0002,0.0
+schneems,richard.schneeman@gmail.com,1,0,0,2013-01-24,2013-01-24,56,55,0.0002,0.0
+shidenggui,longlyshidenggui@gmail.com,1,0,0,2019-01-08,2019-01-08,9,1,0.0002,0.0
+skeuomorf,skeuomorf@gmail.com,1,0,0,2014-01-06,2014-01-06,1,1,0.0002,0.0
+streety,jonathan@jonathanstreet.com,1,0,0,2011-04-18,2011-04-18,1,1,0.0002,0.0
+subhajitsaha01,subhajitsaha.formal@gmail.com,1,0,0,2025-09-06,2025-09-06,1,1,0.0002,0.0
+talam,talam@users.noreply.github.com,1,0,0,2013-10-12,2013-10-12,3,3,0.0002,0.0
+tautv,60752171+tautv@users.noreply.github.com,1,0,0,2022-08-09,2022-08-09,1,1,0.0002,0.0
+tay-k,kelvintaywl@gmail.com,1,0,0,2014-09-18,2014-09-18,2,2,0.0002,0.0
+teichopsia-,anthomelanous@hotmail.com,1,0,0,2016-08-19,2016-08-19,7,7,0.0002,0.0
+trirpi,tristan.trouwen@gmail.com,1,0,0,2017-06-16,2017-06-16,1,1,0.0002,0.0
+uedvt359,54625981+uedvt359@users.noreply.github.com,1,0,0,2022-03-15,2022-03-15,9,2,0.0002,0.0
+ultimecia7,ultimecia7@gmail.com,1,0,0,2019-05-31,2019-05-31,5,6,0.0002,0.0
+vdanain,vdanain@student.42.fr,1,0,0,2019-06-02,2019-06-02,18,0,0.0002,0.0
+vojtekb,vojtekb@gmail.com,1,0,0,2017-02-09,2017-02-09,10,10,0.0002,0.0
+vorelq,vorelq@gmail.com,1,1,0,2018-09-29,2018-09-29,14,8,0.0002,1.0
+waffle-stomper,5958168+waffle-stomper@users.noreply.github.com,1,0,0,2022-09-14,2022-09-14,1,1,0.0002,0.0
+wangbing,wangbing@youzan.com,1,0,0,2017-05-10,2017-05-10,0,1,0.0002,0.0
+whiteUnicorn,bdh931101@gmail.com,1,0,0,2016-03-15,2016-03-15,1,1,0.0002,0.0
+wldtyp,wldtyp@users.noreply.github.com,1,0,0,2016-06-03,2016-06-03,19,6,0.0002,0.0
+wodim,neikokz@gmail.com,1,0,0,2015-11-04,2015-11-04,1,1,0.0002,0.0
+yingshaoxo,yingshaoxo@users.noreply.github.com,1,0,0,2020-01-03,2020-01-03,1,1,0.0002,0.0
+yk396,yk396@cornell.edu,1,0,0,2020-07-22,2020-07-22,473,495,0.0002,0.0
+zcchen,chen.bill.bill@gmail.com,1,0,0,2018-02-12,2018-02-12,2,0,0.0002,0.0
+zhuangzhuang,zhuangzhuang1988@gmail.com,1,0,0,2024-11-27,2024-11-27,1,1,0.0002,0.0
+Éloi Rivard,eloi@yaal.coop,1,0,0,2024-04-15,2024-04-15,6,0,0.0002,0.0
+小明,ciici123@hotmail.com,1,1,0,2016-09-26,2016-09-26,1,1,0.0002,1.0

@@ -1,0 +1,129 @@
+{
+  "overall": {
+    "first_commit_date": "2010-04-06",
+    "last_commit_date": "2026-10-30",
+    "total_commits": 5566,
+    "non_merge_commits": 3832,
+    "merge_commits": 1734,
+    "merge_ratio": 0.3115,
+    "type_counts": {
+      "merge": 1737,
+      "feature": 319,
+      "docs": 1832,
+      "other": 361,
+      "chore": 414,
+      "bugfix": 240,
+      "tests": 288,
+      "release": 72,
+      "refactor": 303
+    },
+    "type_counts_non_merge": {
+      "feature": 319,
+      "docs": 1832,
+      "other": 361,
+      "chore": 414,
+      "bugfix": 240,
+      "tests": 288,
+      "release": 72,
+      "refactor": 303,
+      "merge": 3
+    },
+    "non_merge_bugfix_ratio": 0.0626,
+    "has_issue_ref": 1800,
+    "has_issue_ref_ratio": 0.3234,
+    "n_releases": 62,
+    "first_release": "0.1.0",
+    "last_release": "3.1.3",
+    "years": 17,
+    "insertions_non_merge": 144569,
+    "deletions_non_merge": 107344,
+    "release_loc_first": 663,
+    "release_loc_last": 9199,
+    "release_funcs_first": 34,
+    "release_funcs_last": 339
+  },
+  "concentration": {
+    "n_authors": 873,
+    "total_commits": 5566,
+    "top1_share": 0.3351,
+    "top5_share": 0.6387,
+    "top10_share": 0.7023,
+    "authors_for_50pct": 2,
+    "authors_for_80pct": 49,
+    "gini": 0.8227
+  },
+  "lifetime": {
+    "reference_date": "2026-10-30",
+    "n_functions": 601,
+    "n_alive": 359,
+    "n_died": 242,
+    "died_ratio": 0.4027,
+    "median_lifetime_died_days": 865.5,
+    "mean_lifetime_died_days": 1553.6,
+    "median_age_alive_days": 4440.0,
+    "survival": [
+      {
+        "days": 30,
+        "eligible": 601,
+        "survived": 552,
+        "survival_rate": 0.9185
+      },
+      {
+        "days": 90,
+        "eligible": 600,
+        "survived": 540,
+        "survival_rate": 0.9
+      },
+      {
+        "days": 180,
+        "eligible": 600,
+        "survived": 534,
+        "survival_rate": 0.89
+      },
+      {
+        "days": 365,
+        "eligible": 592,
+        "survived": 495,
+        "survival_rate": 0.8361
+      },
+      {
+        "days": 730,
+        "eligible": 564,
+        "survived": 447,
+        "survival_rate": 0.7926
+      },
+      {
+        "days": 1095,
+        "eligible": 555,
+        "survived": 427,
+        "survival_rate": 0.7694
+      },
+      {
+        "days": 1825,
+        "eligible": 487,
+        "survived": 374,
+        "survival_rate": 0.768
+      },
+      {
+        "days": 3650,
+        "eligible": 356,
+        "survived": 217,
+        "survival_rate": 0.6096
+      }
+    ]
+  },
+  "table_counts": {
+    "repos": 1,
+    "commits": 5566,
+    "commit_files": 9494,
+    "releases": 62,
+    "functions": 601,
+    "function_versions": 3439,
+    "function_changes": 3681,
+    "breaking_changes": 361,
+    "release_metrics": 62,
+    "release_facts": 62,
+    "removals": 140,
+    "analysis_runs": 1
+  }
+}
