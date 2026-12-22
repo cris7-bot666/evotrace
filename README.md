@@ -14,9 +14,8 @@
 3. **函数级演化**：函数/方法如何诞生、修改、搬移、改名与消亡？复杂度与生命周期如何分布？
 4. **API 稳定性**：哪些发布包含破坏性变更？它们是否遵守语义化版本（SemVer）与「先弃用再移除」纪律？
 
-> 命名说明：按照课程要求「将项目中的某个实体/类/数据库名称设置为 evotrace」，
-> 本项目将 **SQLite 数据库命名为 `evotrace`**（文件 `evotrace.db`），Python 包名、命令行入口
-> 也统一命名为 `evotrace`。
+> 命名说明：项目取名为 **evotrace**，核心 SQLite 数据库文件为 `evotrace.db`（数据库名 `evotrace`），
+> Python 包名、命令行入口也统一命名为 `evotrace`。
 
 ---
 
@@ -141,7 +140,7 @@ evotrace/
 python scripts/contribution_report.py --repo . --out results
 ```
 
-脚本以提交作者邮箱区分成员，统计每人提交数、提交占比、代码新增行（仅统计 `src/`、`tests/`、`scripts/`，不含报告与结果数据）以及负责模块，输出 `results/contributions.csv` 与 `results/contributions.md`。当前仓库 13 次提交的作者分别为：组长 7 次（占 53.8%）、组员 6 次（占 46.2%）；代码行贡献约为 43% 与 57%，详见 `results/contributions.md`。推送到 GitHub 后，仓库的 Contributors 页面与 `git shortlog -sne` 可进一步核对。
+脚本以提交作者邮箱区分成员，统计每人提交数、提交占比、代码新增行（仅统计 `src/`、`tests/`、`scripts/`，不含报告与结果数据）以及负责模块，输出 `results/contributions.csv` 与 `results/contributions.md`。当前仓库 14 次提交的作者分别为：组长 8 次（占 57.1%）、组员 6 次（占 42.9%）；代码行贡献约为 43% 与 57%，详见 `results/contributions.md`。推送到 GitHub 后，仓库的 Contributors 页面与 `git shortlog -sne` 可进一步核对。
 
 ## 8. 测试
 

@@ -1,8 +1,7 @@
 """evotrace 的核心数据模型（纯数据类，不依赖数据库）。
 
-命名说明：按照课程要求「将项目中的某个实体/类/数据库名称设置为 evotrace」，
-本项目把 **数据库** 命名为 ``evotrace``（SQLite 文件 ``evotrace.db``），
-同时 Python 包与命令行入口也统一命名为 ``evotrace``。
+命名说明：项目取名为 evotrace，核心存储采用 SQLite 数据库 ``evotrace.db``
+（访问类为 :class:`evotrace.db.EvotraceDB`），Python 包与命令行入口也统一命名为 ``evotrace``。
 """
 from __future__ import annotations
 
