@@ -1,6 +1,9 @@
 # evotrace —— 开源 Python 项目演化规律分析工具
 
-> 2026 年《开源软件基础》课程大作业 · 凯赛尔·托合尼牙孜（20242081593）
+> 2026 年《开源软件基础》课程大作业 · 2 人小组
+>
+> - 组长：凯赛尔·托合尼牙孜（20242081593，GitHub：cris7-bot666）——总体架构、数据库设计、解析与追踪核心、可视化、报告与实证分析
+> - 组员：李铭浩（GitHub：kopry1，minghao@mail.dlut.edu.cn）——Git 挖掘与提交分类、z3 校验、指标与导出、CLI/脚本、pytest 测试、贡献度统计
 
 **evotrace** 是一个基于 **Git 历史挖掘 + libcst / ast 静态分析 + z3-solver 约束求解** 的
 开源软件仓库演化分析工具，并以流行开源 Web 框架 **Flask（pallets/flask）** 为实证对象，
@@ -123,14 +126,24 @@ evotrace/
 │   ├── report.py       # Markdown 摘要
 │   └── cli.py          # click 命令行入口
 ├── tests/              # pytest 测试（60 个用例，含微型合成仓库端到端测试，语句覆盖率 94%）
-├── scripts/            # 一键复现脚本（bash / PowerShell）
+├── scripts/            # 一键复现脚本（bash / PowerShell）与贡献度统计脚本 contribution_report.py
 ├── data/evotrace.db      # Flask 实证分析数据库（数据库名 evotrace）
 ├── results/            # Flask 实证分析结果（CSV/JSON/图/Markdown）
 ├── docs/               # 课程报告（docx / pdf）与设计图
 └── pyproject.toml
 ```
 
-## 7. 测试
+## 7. 组员贡献度统计
+
+组员贡献度由 Git 提交记录自动核算，不手工估算：
+
+```bash
+python scripts/contribution_report.py --repo . --out results
+```
+
+脚本以提交作者邮箱区分成员，统计每人提交数、提交占比、代码新增行（仅统计 `src/`、`tests/`、`scripts/`，不含报告与结果数据）以及负责模块，输出 `results/contributions.csv` 与 `results/contributions.md`。当前仓库 13 次提交的作者分别为：组长 7 次（占 53.8%）、组员 6 次（占 46.2%）；代码行贡献约为 43% 与 57%，详见 `results/contributions.md`。推送到 GitHub 后，仓库的 Contributors 页面与 `git shortlog -sne` 可进一步核对。
+
+## 8. 测试
 
 ```bash
 pytest --cov=evotrace --cov-report=term-missing
@@ -141,6 +154,6 @@ pytest --cov=evotrace --cov-report=term-missing
 方法迁移到基类（继承可达，非破坏性）、新增可选参数与新增公开函数等情节；
 并端到端验证 CLI、数据库内容、z3 校验结论、12 张图与全部导出文件。
 
-## 8. 许可证
+## 9. 许可证
 
 MIT License（见 `LICENSE`）。

@@ -9,7 +9,10 @@ description = "evotrace: 基于 Git 历史与 libcst 静态分析的开源 Pytho
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "凯赛尔·托合尼牙孜", email = "20242081593@edu.cn" }]
+authors = [
+    { name = "凯赛尔·托合尼牙孜", email = "341415985+cris7-bot666@users.noreply.github.com" },
+    { name = "李铭浩", email = "minghao@mail.dlut.edu.cn" },
+]
 keywords = ["open-source", "software-evolution", "libcst", "ast", "git", "z3"]
 dependencies = [
     "click>=8.1",

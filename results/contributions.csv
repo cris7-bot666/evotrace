@@ -1,0 +1,3 @@
+﻿author,email,commits,commit_share,code_commits,docs_commits,code_insertions,code_deletions,code_lines,code_line_share,files_touched,modules,main_dirs,first_commit,last_commit
+凯赛尔·托合尼牙孜,341415985+cris7-bot666@users.noreply.github.com,7,0.5385,5,2,2272,0,2272,0.4335,47,docs×2; chore×1; db×1; figures×1; parser×1; tracker×1,results×27; src/evotrace×8; docs×5; README.md×2; pyproject.toml×2; .gitignore×1,2026-12-21,2026-12-22
+李铭浩,minghao@mail.dlut.edu.cn,6,0.4615,6,0,2969,0,2969,0.5665,18,cli×1; metrics×1; miner×1; scripts×1; test×1; z3×1,tests×9; src/evotrace×6; scripts×3,2026-12-21,2026-12-22
